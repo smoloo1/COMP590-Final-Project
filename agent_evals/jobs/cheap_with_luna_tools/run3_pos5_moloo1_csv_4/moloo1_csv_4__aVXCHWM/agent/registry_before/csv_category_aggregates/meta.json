@@ -1,0 +1,7 @@
+{
+  "name": "csv_category_aggregates",
+  "description": "Filter CSV records by an inclusive date range, deduplicate by first-seen ID, clean prices and category labels, and write grouped count/total/mean JSON.",
+  "usage": "python tool.py --input /app/data/orders.csv --output /app/answer.json --date-column ordered --category-column category --id-column line_id --price-column price --start-date 2026-10-01 --end-date 2026-11-15",
+  "revision": 1,
+  "saved_at": "2026-12-03T16:40:58+00:00"
+}

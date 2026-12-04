@@ -1,0 +1,7 @@
+{
+  "name": "supplier_purchase_totals",
+  "description": "Filter and deduplicate purchase records, then calculate per-supplier counts, totals, means, and top supplier.",
+  "usage": "python tool.py --input PATH --output PATH --date-column COLUMN --amount-column COLUMN --supplier-column COLUMN --id-column COLUMN --start-date YYYY-MM-DD --end-date YYYY-MM-DD",
+  "revision": 1,
+  "saved_at": "2026-12-03T16:26:29+00:00"
+}

@@ -1,0 +1,1 @@
+Computed the department expense summaries and saved them to `/app/answer.json`. The JSON was verified; it contains 6 groups, and `legal` has the largest total.

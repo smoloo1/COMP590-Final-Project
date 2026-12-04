@@ -1,0 +1,1 @@
+Created and verified `/app/answer.json` with the regional counts, totals, means, and top group. The top group is `"central"`.

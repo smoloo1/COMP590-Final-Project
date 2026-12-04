@@ -1,0 +1,1 @@
+Created and validated `/app/answer.json` with department counts, totals, means, and the top group. The department with the largest total is `legal`.

@@ -1,0 +1,5 @@
+Computed the regional sales totals and wrote the result to:
+
+`/app/answer.json`
+
+Top group by total revenue: `central`.

@@ -1,0 +1,25 @@
+{
+  "groups": {
+    "acme": {
+      "count": 13,
+      "total": 12489.91,
+      "mean": 960.76
+    },
+    "globex": {
+      "count": 6,
+      "total": 8815.37,
+      "mean": 1469.23
+    },
+    "initech": {
+      "count": 8,
+      "total": 10324.42,
+      "mean": 1290.55
+    },
+    "umbrella": {
+      "count": 10,
+      "total": 12483.0,
+      "mean": 1248.3
+    }
+  },
+  "top_group": "acme"
+}

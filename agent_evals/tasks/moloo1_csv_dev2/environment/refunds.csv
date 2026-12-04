@@ -1,0 +1,257 @@
+refund_id,store,notes,refund_amount,reason,refund_date
+RF10000,Outlet ,"split, see ticket",48.94,wrong item,2026-06-15
+RF10001,Mall   ,approved by manager,1814.32,wrong item,2026-05-13
+RF10002,Mall,approved by manager,$200.32,damaged,2026-05-18
+RF10003,  Airport ,"split, see ticket","2,074.78",changed mind,2026-03-29
+RF10004,AIRPORT,,2341.65  ,late,2026-04-16
+RF10005,  Mall   ,rush,"2,474.96",changed mind,2026-04-26
+RF10006,Campus,,968.99  ,wrong item,2026-06-05
+RF10007, Downtown,"split, see ticket","2,017.92",damaged,2026-06-16
+RF10008,MALL,"follow up, per email", 596.53  ,wrong item,2026-03-31
+RF10009, downtown,"follow up, per email",873.55,damaged,2026-07-11
+RF10010,OUTLET ,approved by manager, 565.90,wrong item,2026-03-17
+RF10011,downtown,," 2,172.57",changed mind,2026-04-01
+RF10012,Mall ,"split, see ticket",528.67,damaged,2026-04-30
+RF10013,Outlet   ,"follow up, per email",$154.28  ,damaged,2026-04-28
+RF10014,  Airport,,$889.00,late,2026-06-22
+RF10015,OUTLET   ,n/a,1170.54  ,damaged,2026-05-24
+RF10016,Downtown,"split, see ticket",236.57,wrong item,2026-05-15
+RF10017,Downtown,"follow up, per email",893.96,changed mind,2026-03-18
+RF10018,  Campus ,, 907.18,damaged,2026-07-11
+RF10019,  Airport,"follow up, per email",1481.71,wrong item,2026-06-06
+RF10020,outlet,approved by manager," $2,421.95",wrong item,2026-04-25
+RF10021,  outlet   ,n/a,"$1,537.54  ",late,2026-07-05
+RF10022,Airport ,,"1,116.52",damaged,2026-04-04
+RF10023,Airport ,"split, see ticket", 1394.53,damaged,2026-06-19
+RF10024,  Outlet,,524.33,changed mind,2026-04-30
+RF10025,  OUTLET   ,,357.43,damaged,2026-03-27
+RF10026, DOWNTOWN ,rush,1806.87,late,2026-05-31
+RF10027,  Mall,rush,803.77,damaged,2026-04-08
+RF10028, CAMPUS   ,"follow up, per email", 942.16,wrong item,2026-05-21
+RF10029, airport   ,,$932.56,wrong item,2026-05-20
+RF10030,  Airport   ,n/a, $988.92  ,late,2026-06-20
+RF10031,Mall,,2382.26,damaged,2026-06-14
+RF10032,  campus,n/a,1898.56,damaged,2026-05-05
+RF10033,  Airport,approved by manager,"$2,202.27",wrong item,2026-06-02
+RF10034,AIRPORT ,"split, see ticket","2,354.99",changed mind,2026-06-07
+RF10035, campus ,"follow up, per email","2,385.93",damaged,2026-06-13
+RF10036,Outlet   ,n/a,493.81,damaged,2026-04-17
+RF10037,Downtown,rush,,changed mind,2026-04-24
+RF10038,airport   ,approved by manager,389.7  ,late,2026-05-26
+RF10039, Campus   ,n/a, $574.74,late,2026-05-09
+RF10040,Campus ,,$1194.92  ,wrong item,2026-05-22
+RF10041,  Mall,,$356.70,wrong item,2026-06-15
+RF10042,Downtown,"split, see ticket",607.91,changed mind,2026-06-12
+RF10043,  Airport   ,n/a,$11.02,late,2026-06-16
+RF10044,  Mall   ,,1542.82,wrong item,2026-06-21
+RF10045,CAMPUS,"split, see ticket", 2362.3,late,2026-07-12
+RF10046,campus,n/a,$1330.54,wrong item,2026-05-30
+RF10043,  Airport   ,n/a,$11.02,late,2026-06-16
+RF10047,OUTLET,n/a,523.60  ,damaged,2026-04-24
+RF10048,MALL,"split, see ticket","$2,138.58  ",late,2026-03-17
+RF10049, downtown   ,,$1734.10,wrong item,2026-05-16
+RF10050,  Downtown,approved by manager,99.75  ,changed mind,2026-04-02
+RF10051,OUTLET ,,$637.46  ,changed mind,2026-07-12
+RF10048,MALL,"split, see ticket","$2,138.58  ",late,2026-03-17
+RF10052, Outlet,approved by manager,"$1,987.69",damaged,2026-04-09
+RF10053,  airport   ,n/a,446.77  ,damaged,2026-05-28
+RF10054,  CAMPUS,, 744.63,damaged,2026-04-14
+RF10055,mall ,n/a," $1,580.64",damaged,2026-06-23
+RF10056,Airport,,"1,706.39",wrong item,2026-06-04
+RF10057,  Airport,rush,$2404.69,late,2026-03-18
+RF10058,CAMPUS   ,approved by manager,582.21,wrong item,2026-05-14
+RF10059,CAMPUS ,,1385.45,wrong item,2026-06-12
+RF10060,Campus,,954.46,damaged,2026-05-19
+RF10061,  Airport,"split, see ticket", 1497.10,late,2026-05-03
+RF10062,Outlet,,1892.49,wrong item,2026-06-04
+RF10063,Outlet   ,,972.12,damaged,2026-05-24
+RF10064,Mall ,,789.20  ,late,2026-04-13
+RF10065, Campus   ,approved by manager,$917.23,wrong item,2026-03-24
+RF10066,MALL   ,"split, see ticket",1095.65,late,2026-04-22
+RF10067, Outlet ,, 1492.47  ,changed mind,2026-05-05
+RF10068,DOWNTOWN,"follow up, per email", 424.14,damaged,2026-06-08
+RF10069,Outlet,n/a, 1147.54,damaged,2026-06-13
+RF10070,Airport,," $1,201.97",damaged,2026-05-02
+RF10071,airport,n/a, $830.65,damaged,2026-04-09
+RF10072,Downtown   ,n/a,"$1,375.34",damaged,2026-04-27
+RF10073,MALL ,,"$1,294.60",wrong item,2026-07-10
+RF10074,  AIRPORT ,approved by manager, $982.21,late,2026-05-05
+RF10075,  Downtown,rush,1666.69,wrong item,2026-04-25
+RF10076,Airport,rush, 161.26,changed mind,2026-04-28
+RF10077,Airport,,2194.63,changed mind,2026-05-27
+RF10078,Downtown,"split, see ticket",2441.66  ,changed mind,2026-04-01
+RF10079,Campus,n/a,220.58,changed mind,2026-05-25
+RF10080,mall,"split, see ticket",869.32  ,wrong item,2026-05-14
+RF10081,MALL,"follow up, per email", 1033.62,wrong item,2026-05-08
+RF10082,Outlet,, 2072.46,late,2026-06-12
+RF10083, Airport,,1329.02,wrong item,2026-05-12
+RF10084, campus   ,"follow up, per email",41.01,damaged,2026-06-15
+RF10085,Airport ,, 686.64,changed mind,2026-07-01
+RF10086,  Mall   ,,1867.94,wrong item,2026-06-27
+RF10087,Campus,,1083.04  ,damaged,2026-06-05
+RF10088, Downtown ,,,wrong item,2026-04-13
+RF10089,Downtown,n/a,693.03,wrong item,2026-07-03
+RF10090, Airport,, 388.59  ,late,2026-05-13
+RF10091, airport,"split, see ticket",512.09,wrong item,2026-05-18
+RF10092, mall,"follow up, per email"," $2,060.73",changed mind,2026-04-09
+RF10093, mall,n/a,"$1,724.12",damaged,2026-05-10
+RF10094,campus ,, 833.23,changed mind,2026-04-22
+RF10095,  mall,,$1112.93,changed mind,2026-04-04
+RF10096,AIRPORT,"split, see ticket", 1178.58,changed mind,2026-05-28
+RF10097, DOWNTOWN,rush,$759.81  ,changed mind,2026-04-15
+RF10098,Campus ,," $2,046.28  ",wrong item,2026-05-02
+RF10099,  Mall,n/a, 1580.86  ,changed mind,2026-04-08
+RF10100,mall,,$794.53  ,late,2026-06-10
+RF10101, downtown,rush,13.58,wrong item,2026-07-14
+RF10102,  AIRPORT,," 2,089.22",late,2026-04-17
+RF10103,Airport ,"split, see ticket",2192.08  ,changed mind,2026-04-20
+RF10099,  Mall,n/a, 1580.86  ,changed mind,2026-04-08
+RF10104,airport   ,"split, see ticket", 693.09,damaged,2026-04-25
+RF10105,Downtown   ,"split, see ticket","1,353.31  ",late,2026-04-28
+RF10106,  Campus,"split, see ticket",1806.29  ,late,2026-05-12
+RF10107,mall   ,,N/A,damaged,2026-05-26
+RF10108,Outlet ,,1349.64  ,changed mind,2026-06-20
+RF10109, Outlet,approved by manager,2493.66,wrong item,2026-04-05
+RF10110,MALL ,rush,428.56,late,2026-04-18
+RF10111,airport ,, 1711.38  ,changed mind,2026-04-27
+RF10112, Mall,"follow up, per email",$44.30  ,late,2026-03-17
+RF10113,outlet,rush,"$2,121.64",wrong item,2026-07-13
+RF10114,outlet   ,,2316.70  ,wrong item,2026-04-20
+RF10115, mall ,"split, see ticket"," 1,405.71",wrong item,2026-05-04
+RF10116,Mall,rush,N/A,changed mind,2026-05-06
+RF10117, outlet   ,"follow up, per email",$1926.86,changed mind,2026-04-05
+RF10118,Mall   ,"follow up, per email",N/A,late,2026-04-09
+RF10119,airport,"split, see ticket", 1441.61,damaged,2026-06-12
+RF10120, airport,"follow up, per email",2174.14  ,changed mind,2026-03-19
+RF10121,airport,,N/A,late,2026-04-16
+RF10122,outlet ,,1905.80  ,damaged,2026-05-11
+RF10123,MALL   ,, $893.30,changed mind,2026-06-01
+RF10124,Campus   ,rush,$2057.87  ,wrong item,2026-07-15
+RF10125, AIRPORT   ,,$866.24  ,late,2026-07-04
+RF10126,  campus,,2334.21,changed mind,2026-04-08
+RF10127,Mall   ,, $1806.89,late,2026-07-02
+RF10128,DOWNTOWN,n/a,$1361.04  ,damaged,2026-04-02
+RF10129,  Airport,"split, see ticket", $744.14  ,late,2026-04-28
+RF10130, Outlet ,, $738.09  ,wrong item,2026-04-10
+RF10131,mall   ,rush,"2,015.23",late,2026-04-09
+RF10132,outlet,rush,1444.51,changed mind,2026-04-21
+RF10133,  downtown   ,,752.02,changed mind,2026-07-05
+RF10134,Mall,"follow up, per email", $775.09,wrong item,2026-04-29
+RF10135, Downtown ,,$277.85,wrong item,2026-04-10
+RF10136, CAMPUS,approved by manager, 197.43,late,2026-05-16
+RF10137, Airport ,approved by manager,,late,2026-06-13
+RF10138,  DOWNTOWN,,1828.45,changed mind,2026-06-14
+RF10139,CAMPUS   ,,79.51  ,damaged,2026-06-15
+RF10140,  outlet,n/a,2082.89,damaged,2026-04-25
+RF10141,Mall   ,,1625.80,late,2026-04-23
+RF10142, campus,, 2157.14,wrong item,2026-05-23
+RF10143,Airport,," 1,351.12",damaged,2026-05-06
+RF10144,Downtown,"follow up, per email",$1756.50,late,2026-04-03
+RF10134,Mall,"follow up, per email", $775.09,wrong item,2026-04-29
+RF10145, Airport,"follow up, per email",360.57,changed mind,2026-05-08
+RF10146,Airport,rush,556.1  ,changed mind,2026-05-31
+RF10147,Outlet ,,187.85,late,2026-06-02
+RF10148,Campus ,"follow up, per email",822.25  ,late,2026-03-23
+RF10149, mall,rush, $2318.41,changed mind,2026-06-13
+RF10150,Airport,,$524.40,late,2026-03-27
+RF10151,AIRPORT   ,"follow up, per email",572.98,changed mind,2026-07-05
+RF10152,MALL,"follow up, per email",1298,damaged,2026-07-04
+RF10153,  Downtown   ,"split, see ticket",$920.00,changed mind,2026-04-29
+RF10154, Campus   ,n/a," $1,318.17",late,2026-05-15
+RF10155,DOWNTOWN,,"$2,211.13",changed mind,2026-05-16
+RF10156,Airport ,rush, 59.89  ,damaged,2026-06-29
+RF10157,Airport ,approved by manager,650.31,changed mind,2026-07-11
+RF10158,  mall ,,$2499.17,wrong item,2026-04-22
+RF10159,DOWNTOWN,"split, see ticket", 2446.01,late,2026-04-13
+RF10026, DOWNTOWN ,rush,1806.87,late,2026-05-31
+RF10039, Campus   ,n/a, $574.74,late,2026-05-09
+RF10160, Downtown,"follow up, per email",$1505.11,damaged,2026-04-26
+RF10161,campus ,"follow up, per email",1446.98  ,late,2026-05-19
+RF10162, Mall,,$566.66,late,2026-06-26
+RF10102,  AIRPORT,," 2,089.22",late,2026-04-17
+RF10163, outlet,," $1,139.98",changed mind,2026-05-02
+RF10128,DOWNTOWN,n/a,$1361.04  ,damaged,2026-04-02
+RF10164,Downtown   ,"follow up, per email",1213.72,late,2026-05-15
+RF10165,Campus,,$1555.37,late,2026-05-09
+RF10166, Mall,,899.66,damaged,2026-04-24
+RF10167,AIRPORT ,"split, see ticket",N/A,changed mind,2026-04-06
+RF10168,  Downtown ,"follow up, per email",$216.31,late,2026-05-21
+RF10169,Outlet   ,,2471.14,changed mind,2026-03-31
+RF10170, Airport   ,n/a,1982  ,changed mind,2026-06-29
+RF10171,  Airport ,"follow up, per email",$389.06  ,damaged,2026-05-11
+RF10172,Campus,,732.41,changed mind,2026-05-21
+RF10173,Downtown   ,n/a,N/A,damaged,2026-04-20
+RF10174, Airport ,,1288.32,wrong item,2026-05-21
+RF10175,DOWNTOWN,"split, see ticket",1269.65,wrong item,2026-05-15
+RF10176,  downtown,"follow up, per email",1708.18,wrong item,2026-06-04
+RF10177,  AIRPORT,,883.11,damaged,2026-04-21
+RF10178,  Campus ,," $1,396.79",damaged,2026-06-11
+RF10179,  mall,,2101.62,changed mind,2026-03-20
+RF10180,Downtown,,$1721.37  ,damaged,2026-04-10
+RF10181,  mall ,, 459.32,wrong item,2026-07-02
+RF10182,  Airport,,73.69,late,2026-04-28
+RF10183, Outlet,n/a, 638.43,wrong item,2026-04-17
+RF10184,Downtown,n/a," 1,557.18",changed mind,2026-07-09
+RF10185,Airport,rush, 1961.09,late,2026-04-22
+RF10186,  downtown ,"follow up, per email"," $1,818.38",wrong item,2026-05-17
+RF10187,Outlet ,"follow up, per email",615.94  ,wrong item,2026-03-25
+RF10188,CAMPUS   ,,$1061.85,wrong item,2026-04-16
+RF10189, DOWNTOWN,rush,"$2,170.19  ",wrong item,2026-06-10
+RF10190,MALL ,"follow up, per email"," 1,567.13",damaged,2026-06-02
+RF10191,  mall   ,n/a,N/A,late,2026-07-14
+RF10192,Campus,,"$1,880.02",wrong item,2026-03-22
+RF10193,Downtown,"split, see ticket", $1279.71,late,2026-03-29
+RF10194,Mall ,n/a,"1,653.14  ",damaged,2026-04-14
+RF10195,Mall,"follow up, per email", $1345.22  ,late,2026-06-26
+RF10136, CAMPUS,approved by manager, 197.43,late,2026-05-16
+RF10196,outlet   ,,209.60,damaged,2026-04-20
+RF10197,AIRPORT,, $723.00,wrong item,2026-05-29
+RF10198,campus   ,," 1,543.46  ",wrong item,2026-03-29
+RF10199,Downtown,"split, see ticket","$1,562.11",wrong item,2026-04-14
+RF10200,Airport ,"follow up, per email",$1622.17,late,2026-05-27
+RF10201,Airport,rush,N/A,wrong item,2026-03-17
+RF10202,  OUTLET ,,,changed mind,2026-04-06
+RF10203,mall ,"follow up, per email",2304.52,late,2026-05-20
+RF10204,Mall   ,"split, see ticket", 182.21,wrong item,2026-06-29
+RF10205,OUTLET ,rush,1788.63  ,changed mind,2026-03-24
+RF10206, CAMPUS,"split, see ticket",1471.02,late,2026-03-27
+RF10207,Airport,n/a,N/A,wrong item,2026-05-01
+RF10208, DOWNTOWN   ,n/a, 1104.49  ,wrong item,2026-04-10
+RF10209,Campus,,$10.75  ,damaged,2026-04-28
+RF10210,  outlet,"split, see ticket"," $2,225.47",wrong item,2026-05-02
+RF10211,mall,approved by manager," $2,384.84",changed mind,2026-04-11
+RF10212,Campus   ,,2471.21  ,wrong item,2026-04-30
+RF10213, MALL   ,, 1895.14  ,damaged,2026-06-12
+RF10214, MALL   ,,1394.26,wrong item,2026-03-22
+RF10215,Outlet   ,,1654.13,late,2026-07-15
+RF10002,Mall,approved by manager,$200.32,damaged,2026-05-18
+RF10216,outlet   ,n/a, 1248.04  ,late,2026-05-17
+RF10217, Outlet   ,"follow up, per email",1113.17,changed mind,2026-07-09
+RF10218,airport,"split, see ticket",,wrong item,2026-06-30
+RF10219, OUTLET,approved by manager, 926.83,late,2026-07-12
+RF10220,MALL,,435.44,wrong item,2026-03-30
+RF10221,Campus,,$2431.73,wrong item,2026-05-19
+RF10222,Mall ,n/a, $392.97  ,wrong item,2026-06-11
+RF10218,airport,"split, see ticket",,wrong item,2026-06-30
+RF10223,  Campus   ,,882.32  ,late,2026-04-27
+RF10224,  outlet   ,," 1,203.30",wrong item,2026-07-15
+RF10180,Downtown,,$1721.37  ,damaged,2026-04-10
+RF10225,downtown   ,, $2348.28,damaged,2026-06-15
+RF10226,Outlet,, 656.91,wrong item,2026-06-28
+RF10018,  Campus ,, 907.18,damaged,2026-07-11
+RF10227,Airport   ,approved by manager, 513.77,wrong item,2026-05-05
+RF10142, campus,, 2157.14,wrong item,2026-05-23
+RF10094,campus ,, 833.23,changed mind,2026-04-22
+RF10228,Downtown ,rush,553.74  ,wrong item,2026-07-05
+RF10229,Airport,"follow up, per email",,late,2026-05-27
+RF10230, CAMPUS,"split, see ticket", 2443.79  ,wrong item,2026-04-24
+RF10231,Outlet,n/a, 1580.65,wrong item,2026-05-03
+RF10232, Outlet,"split, see ticket",1651.71,wrong item,2026-06-13
+RF10233,  DOWNTOWN,n/a,1563.78,late,2026-04-30
+RF10234,  Downtown,rush,"$2,128.35",wrong item,2026-05-23
+RF10235,mall,"split, see ticket", 1624.62  ,late,2026-05-10
+RF10236,Airport ,approved by manager,$837.77,changed mind,2026-05-24
+RF10237, Mall   ,,2068.44,wrong item,2026-05-02
+RF10235,mall,"split, see ticket", 1624.62  ,late,2026-05-10
+RF10238,campus,,746.56,changed mind,2026-05-22
+RF10239, CAMPUS ,rush,1132.56,late,2026-04-06

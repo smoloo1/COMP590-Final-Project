@@ -1,0 +1,1 @@
+Created and verified `/app/answer.json` with the cleaned regional sales totals and `"top_group": "central"`.

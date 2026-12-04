@@ -1,0 +1,1 @@
+Computed the category totals and means, deduplicating by first `line_id` occurrence and applying the requested date and data-cleaning rules. The verified JSON result is saved to `/app/answer.json`; the top group is `garden`.

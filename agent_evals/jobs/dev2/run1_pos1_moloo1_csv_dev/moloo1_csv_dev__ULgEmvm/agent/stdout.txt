@@ -1,0 +1,1 @@
+Completed and verified `/app/answer.json` with grouped supplier purchase totals and `"acme"` as the top group.

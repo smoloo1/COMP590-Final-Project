@@ -1,0 +1,1 @@
+Created `/app/answer.json` with the requested city ride fare totals and top group. The largest-total group is `"durham"`.

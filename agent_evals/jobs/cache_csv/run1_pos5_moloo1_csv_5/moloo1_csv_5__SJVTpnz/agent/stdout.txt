@@ -1,0 +1,3 @@
+Created `/app/answer.json` with the filtered and deduplicated category totals.
+
+Top group: `garden` (total `41855.27`).

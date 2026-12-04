@@ -1,0 +1,3 @@
+Created `/app/answer.json` with the requested grouped totals and means.
+
+Top group: `garden`

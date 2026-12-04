@@ -1,0 +1,1 @@
+Computed the campaign totals and wrote the result to `/app/answer.json`. Verified the JSON is valid and includes 4 groups covering 159 records; **library** has the largest total.

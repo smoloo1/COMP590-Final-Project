@@ -1,0 +1,342 @@
+notes,revenue,order_id,region,sales_rep,order_date
+rush, 2386.25,SO-10000, South,quinn,2026-04-14
+n/a,$1820.14,SO-10001, West,avery,2026-01-29
+n/a,$507.29,SO-10002,East   ,riley,2026-04-03
+"split, see ticket",$295.45,SO-10003,South   ,avery,2026-02-02
+,$22.08,SO-10004,  WEST,morgan,2026-05-07
+approved by manager,$2152.95,SO-10005, central,riley,2026-01-23
+approved by manager,1250.53,SO-10006,Central,quinn,2026-05-03
+, 2203.27  ,SO-10007,West,riley,2026-04-02
+n/a," 2,323.59  ",SO-10008,South,morgan,2025-12-07
+"split, see ticket",735.51,SO-10009,South ,jordan,2025-12-01
+, $2102.83,SO-10010,Central,avery,2025-12-15
+approved by manager,$2250.83  ,SO-10011,west,jordan,2026-04-28
+," $2,461.22",SO-10012,North   ,jordan,2026-02-10
+approved by manager,1748.06  ,SO-10013,South ,jordan,2026-01-11
+rush,552.68,SO-10014,Central ,riley,2026-03-28
+,N/A,SO-10015,  east ,riley,2026-03-13
+,1867.22,SO-10016, central,morgan,2026-01-24
+approved by manager,98.33  ,SO-10017,  North,riley,2026-03-21
+,389.83,SO-10018,North ,jordan,2026-03-30
+rush,1712.19  ,SO-10019, SOUTH,quinn,2026-01-15
+," 1,387.81",SO-10020,  Central,jordan,2025-12-13
+"follow up, per email", 1180.32,SO-10021,north   ,avery,2025-12-15
+"split, see ticket", 167.04,SO-10022,Central,quinn,2026-05-11
+rush,N/A,SO-10023, East,jordan,2025-12-25
+,$1573.37,SO-10024, South,morgan,2026-03-01
+approved by manager," 1,383.04  ",SO-10025,East ,quinn,2026-01-13
+approved by manager,2452.70  ,SO-10026, central ,avery,2026-03-14
+n/a,2238.94,SO-10027,north,jordan,2026-03-20
+"follow up, per email", $2408.32,SO-10028, North ,quinn,2026-02-25
+," $1,991.69",SO-10029,South,avery,2026-02-26
+,754.79,SO-10030,  West ,jordan,2025-11-19
+"split, see ticket",1023.67,SO-10031,North,morgan,2026-03-10
+,1459.23,SO-10032, North,quinn,2025-12-29
+rush, 674.41,SO-10033,  SOUTH,quinn,2025-11-20
+,"1,922.00",SO-10034,CENTRAL,avery,2026-04-07
+approved by manager,$804.54,SO-10035,WEST   ,jordan,2026-03-20
+,662.48,SO-10036,central ,jordan,2025-12-06
+rush, $1677.81,SO-10037,South ,morgan,2026-03-01
+"split, see ticket",776.81,SO-10038,East,avery,2026-04-12
+,560.09  ,SO-10039,EAST,riley,2026-01-02
+rush,"1,625.42  ",SO-10040,South ,jordan,2026-02-02
+n/a,,SO-10041, east ,quinn,2026-04-08
+"follow up, per email", $611.28  ,SO-10042,SOUTH   ,jordan,2026-05-15
+, 186.29,SO-10043,East,riley,2026-03-09
+"follow up, per email",$916.25,SO-10044,east,jordan,2025-12-05
+approved by manager, $2215.66,SO-10045,  SOUTH ,jordan,2026-01-11
+"split, see ticket", $77.99,SO-10046,Central ,jordan,2026-05-13
+rush,1362.74,SO-10047, CENTRAL,jordan,2026-05-07
+,200.22,SO-10048,South ,morgan,2026-02-09
+approved by manager,,SO-10049,south   ,riley,2026-01-12
+"follow up, per email", 2165.77,SO-10050,West   ,morgan,2025-12-12
+,2029.70,SO-10051,West,jordan,2026-04-06
+approved by manager,"$2,080.57",SO-10052,Central   ,morgan,2025-12-08
+"split, see ticket", $230.29  ,SO-10053,South,avery,2026-05-10
+"split, see ticket",1110.35,SO-10054,  south,avery,2025-11-25
+, 466.97,SO-10055,  West,riley,2025-12-25
+n/a,1747.63,SO-10056,WEST   ,avery,2026-04-03
+,1847.80,SO-10057,south ,riley,2026-01-02
+rush, 1655.85,SO-10058, NORTH   ,avery,2025-12-18
+,,SO-10059,East ,avery,2026-02-06
+,196.69  ,SO-10060,North,jordan,2025-12-17
+rush, 1688.80,SO-10061, west ,riley,2026-03-24
+rush,393.02  ,SO-10062, Central ,jordan,2026-02-07
+"split, see ticket",$1173.80,SO-10063,South   ,morgan,2025-11-26
+n/a,$900.81,SO-10064,West,riley,2026-01-18
+"follow up, per email",665.38  ,SO-10065,east ,avery,2026-01-01
+, 28.40,SO-10066,  WEST   ,quinn,2026-01-01
+,2130.50,SO-10067,  NORTH,jordan,2026-04-06
+,"$2,024.33  ",SO-10068,East,riley,2026-02-17
+,1434.56,SO-10069,  East ,riley,2026-01-06
+approved by manager,$2275.11,SO-10070,East,morgan,2026-01-18
+"follow up, per email", 1525.11  ,SO-10071,CENTRAL,avery,2026-05-14
+, $2099.89,SO-10072, Central ,quinn,2025-12-25
+n/a,$615.02,SO-10073, NORTH ,morgan,2026-03-18
+"split, see ticket",$965.24,SO-10074,Central   ,quinn,2025-12-01
+n/a,1274.01,SO-10075,East,jordan,2026-03-23
+"follow up, per email", 2056.50,SO-10076,east,riley,2026-01-12
+n/a, 2322.01  ,SO-10077,east,avery,2026-04-16
+,2201.56  ,SO-10078,North,jordan,2025-12-24
+"split, see ticket",1419.39,SO-10079,SOUTH   ,avery,2026-05-15
+,$1307.98,SO-10080, CENTRAL   ,quinn,2026-01-12
+n/a, 910.05,SO-10081,  East ,quinn,2026-04-30
+approved by manager,143.79  ,SO-10082, west,riley,2026-01-05
+n/a,,SO-10083,SOUTH ,jordan,2026-02-28
+," $1,655.05",SO-10084,central ,quinn,2026-04-18
+,$130.37,SO-10085,  south ,avery,2025-12-31
+n/a, 2340.22  ,SO-10086, CENTRAL   ,avery,2026-02-17
+, $931.43,SO-10087, East,avery,2025-11-21
+"split, see ticket","1,176.58",SO-10088,South,riley,2026-04-12
+"split, see ticket",2104.13  ,SO-10089,central,jordan,2026-01-26
+,$2445.21,SO-10090,WEST,quinn,2026-05-05
+,1447.89,SO-10091, East,quinn,2025-12-14
+rush,$1984.35,SO-10092,  south,avery,2026-03-28
+n/a,1604.32,SO-10093,north ,avery,2026-05-11
+n/a,1014.47  ,SO-10094,central,avery,2025-11-20
+, $1187.22  ,SO-10095,  East ,riley,2026-02-10
+rush,$1142.65,SO-10096,NORTH,quinn,2026-03-09
+"split, see ticket"," 1,000.97",SO-10097,south ,morgan,2026-02-14
+, 864.37  ,SO-10098,South   ,jordan,2026-05-05
+,1426.64,SO-10099,West   ,avery,2026-02-06
+"split, see ticket", 958.38  ,SO-10100,North,avery,2025-11-21
+rush,$1164.81,SO-10101,south ,jordan,2026-04-16
+"split, see ticket",1627.73  ,SO-10102,East,morgan,2026-03-29
+," 2,202.36  ",SO-10103,West ,riley,2025-11-29
+"split, see ticket",$385.16  ,SO-10104,east   ,quinn,2026-05-14
+"split, see ticket","1,922.75  ",SO-10105, East,jordan,2026-03-29
+"split, see ticket",1292.76,SO-10106,NORTH   ,avery,2026-03-19
+rush,1477.14,SO-10107,North,avery,2025-12-29
+n/a,$195.01,SO-10108,  South,riley,2026-03-17
+,226.99  ,SO-10109, east ,jordan,2026-05-05
+n/a,,SO-10110,West,jordan,2025-12-14
+n/a,"2,492.75",SO-10111,West,avery,2026-04-17
+"follow up, per email", 933.00  ,SO-10112,North,riley,2026-03-28
+,1754.96  ,SO-10113,west ,morgan,2026-02-11
+,1249.49,SO-10114,east,riley,2026-01-13
+"split, see ticket", 248.03,SO-10115,north,quinn,2026-01-30
+n/a,72.01,SO-10116, West,jordan,2025-12-14
+,105.04,SO-10117,Central,quinn,2026-01-24
+, 570.28,SO-10118,EAST ,jordan,2026-03-29
+," $1,230.14",SO-10119,Central,jordan,2026-02-23
+,$870.97,SO-10120,WEST   ,morgan,2026-02-02
+approved by manager,$481.11,SO-10121,Central   ,quinn,2026-03-21
+"split, see ticket","$1,074.93",SO-10122,EAST,avery,2026-01-15
+n/a,2107.15  ,SO-10123,west ,avery,2026-01-29
+approved by manager,$466.52,SO-10124,East,jordan,2026-01-25
+, 467.42,SO-10125,Central ,riley,2025-12-13
+"follow up, per email"," $1,614.71  ",SO-10126,  SOUTH,quinn,2025-12-05
+, 212.47,SO-10127, NORTH,jordan,2026-01-16
+"split, see ticket",2184.39  ,SO-10128,  east   ,quinn,2026-05-12
+, $573.36,SO-10129,  WEST ,morgan,2025-12-01
+,$466.17,SO-10130,  EAST,morgan,2026-02-21
+"split, see ticket", 123.57,SO-10131,CENTRAL,morgan,2026-02-07
+n/a,$403.07,SO-10132, North,riley,2026-04-26
+"split, see ticket","$1,067.53  ",SO-10133,  North   ,morgan,2026-01-27
+"follow up, per email", 564.90,SO-10134,CENTRAL,avery,2026-03-11
+rush,"$1,064.99  ",SO-10135,central,quinn,2026-03-05
+"split, see ticket",$1065.08,SO-10136,North   ,jordan,2026-03-01
+,N/A,SO-10137,  East,quinn,2026-02-28
+,1692.95  ,SO-10138,EAST ,morgan,2026-04-12
+rush,594.26,SO-10139,North   ,morgan,2026-03-20
+"split, see ticket",2004.95,SO-10140,west ,jordan,2026-01-15
+rush,$377.64,SO-10141,South   ,morgan,2026-03-09
+"split, see ticket",212.05,SO-10142,SOUTH   ,avery,2025-11-25
+,"$2,281.68",SO-10143, West ,quinn,2025-12-07
+,N/A,SO-10144,  SOUTH,riley,2025-12-04
+,"$2,374.54",SO-10145,east,morgan,2025-12-21
+,$854.38  ,SO-10146,  West   ,riley,2026-05-13
+,$465.19,SO-10147,South   ,avery,2025-11-19
+,N/A,SO-10144,  SOUTH,riley,2025-12-04
+"split, see ticket",1290.93  ,SO-10148,CENTRAL,quinn,2026-03-10
+"split, see ticket",,SO-10149,West,jordan,2026-04-28
+"split, see ticket",2164.37,SO-10150,Central   ,riley,2026-01-24
+"follow up, per email", $1700.34,SO-10151, Central,avery,2026-02-15
+rush,$889.73,SO-10152,NORTH,quinn,2026-04-20
+approved by manager,"1,819.37",SO-10153,North   ,avery,2026-01-23
+rush," 1,923.39  ",SO-10154,North,jordan,2025-11-24
+,1719.23  ,SO-10155,CENTRAL,riley,2026-01-22
+,2307.65,SO-10156, SOUTH,jordan,2025-12-21
+, 90.59,SO-10157,WEST ,avery,2026-05-03
+"follow up, per email", $1700.34,SO-10151, Central,avery,2026-02-15
+rush,405.17,SO-10158,EAST ,quinn,2026-03-06
+rush, 2424.36,SO-10159, CENTRAL,riley,2025-12-10
+approved by manager, 145.13,SO-10160,SOUTH ,quinn,2025-12-20
+,"$1,956.08",SO-10161, north   ,avery,2026-03-23
+,$874.42,SO-10162,West,avery,2026-02-28
+n/a,549.44,SO-10163, SOUTH,morgan,2026-01-29
+,$734.17,SO-10164,South ,jordan,2025-12-22
+, $573.36,SO-10129,  WEST ,morgan,2025-12-01
+rush," 1,373.80",SO-10165,West ,morgan,2026-01-02
+"follow up, per email","1,028.78",SO-10166,WEST,morgan,2026-02-24
+n/a,"$1,028.31",SO-10167, South ,riley,2026-01-24
+"follow up, per email",$116.31,SO-10168,central,jordan,2026-01-22
+"split, see ticket", 1601.31  ,SO-10169,north,riley,2025-12-02
+n/a,1051.17,SO-10170, Central   ,jordan,2026-02-01
+"split, see ticket",1923.16,SO-10171,central,riley,2025-11-26
+approved by manager, 686.45,SO-10172,central ,morgan,2026-03-11
+"split, see ticket","2,402.81  ",SO-10173,South   ,morgan,2026-04-13
+n/a,"$1,878.55  ",SO-10174,east,riley,2026-04-02
+,$870.01,SO-10175,South,avery,2026-05-09
+n/a, 1098.55,SO-10176,Central ,jordan,2026-02-25
+, 93.26  ,SO-10177,West   ,riley,2026-04-09
+"follow up, per email",1249.69,SO-10178, North   ,quinn,2026-02-21
+,391.20  ,SO-10179,central ,morgan,2026-01-28
+, 1129.92,SO-10180,EAST ,jordan,2025-12-19
+"follow up, per email",1147.15,SO-10181,north   ,quinn,2026-03-09
+, 1629.63  ,SO-10182,  East ,jordan,2026-01-24
+rush, 1288.39  ,SO-10183,Central   ,jordan,2026-01-10
+, 606.67,SO-10184,south,quinn,2026-04-02
+"follow up, per email",$116.31,SO-10168,central,jordan,2026-01-22
+"split, see ticket",N/A,SO-10185,North,quinn,2025-12-06
+,N/A,SO-10186,East   ,riley,2026-01-17
+, $638.56  ,SO-10187,west,quinn,2026-03-20
+rush,$305.92,SO-10188,west,quinn,2026-02-03
+, 2212.07,SO-10189,North,morgan,2025-12-18
+,989.46,SO-10190,central,jordan,2026-01-14
+, 95.86,SO-10191,  CENTRAL ,morgan,2026-01-17
+,$874.80,SO-10192,Central ,morgan,2026-02-02
+"split, see ticket",$645.45,SO-10193,  West,jordan,2026-02-09
+,"2,134.02",SO-10194,NORTH   ,morgan,2025-11-22
+"follow up, per email",,SO-10195,  east,quinn,2026-03-11
+"follow up, per email",112.15  ,SO-10196, CENTRAL ,avery,2025-11-21
+"split, see ticket", 1780.02,SO-10197,East ,quinn,2025-12-25
+n/a,,SO-10198,West   ,jordan,2026-02-10
+,$2067.13,SO-10199,WEST,morgan,2026-05-13
+approved by manager, 1096.34  ,SO-10200,  south,riley,2026-04-03
+rush,1976.63,SO-10201,south,riley,2026-04-21
+rush, $663.74,SO-10202,SOUTH   ,quinn,2026-03-05
+,253.35,SO-10203,East,avery,2026-01-19
+rush,710.17,SO-10204,  East   ,avery,2025-12-24
+"split, see ticket",$2391.41,SO-10205,EAST,jordan,2026-02-09
+,1659.16,SO-10206,NORTH ,riley,2026-03-30
+"follow up, per email",874.53  ,SO-10207, NORTH ,riley,2026-01-16
+n/a,2267.45  ,SO-10208,NORTH ,avery,2026-01-07
+"split, see ticket",,SO-10209,west ,riley,2026-04-07
+, $358.75,SO-10210,west ,quinn,2025-12-02
+"follow up, per email",1500.79,SO-10211, South ,jordan,2026-04-23
+approved by manager, $42.23  ,SO-10212,South   ,riley,2026-01-29
+n/a, 826.60,SO-10213,  South,quinn,2026-01-06
+, $710.77  ,SO-10214,EAST   ,jordan,2025-12-24
+,$2453.29,SO-10215, east,riley,2026-01-31
+approved by manager,1748.06  ,SO-10013,South ,jordan,2026-01-11
+, 93.26  ,SO-10177,West   ,riley,2026-04-09
+,1895.18  ,SO-10216,Central,quinn,2025-12-25
+"split, see ticket",N/A,SO-10217,  Central ,morgan,2026-03-23
+, $308.38,SO-10218,CENTRAL ,jordan,2025-12-08
+,N/A,SO-10219,Central   ,jordan,2026-05-05
+rush,2231.26,SO-10220, East ,riley,2025-11-20
+approved by manager, 1167.50,SO-10221,  EAST   ,avery,2026-01-05
+rush,1954.75,SO-10222,  east,riley,2025-12-20
+n/a,413.94,SO-10223,North,riley,2026-02-04
+, 1227.82,SO-10224,Central,riley,2025-12-16
+,747,SO-10225,West,quinn,2026-01-16
+,2301.50  ,SO-10226,  West ,morgan,2025-12-26
+, 582.16,SO-10227,east,avery,2025-12-08
+," $1,320.81",SO-10228,West,riley,2026-04-21
+"split, see ticket","$1,074.93",SO-10122,EAST,avery,2026-01-15
+,718.82  ,SO-10229,  WEST ,quinn,2026-01-08
+"follow up, per email",911.95,SO-10230,East,quinn,2026-04-12
+approved by manager,"2,219.44",SO-10231,West   ,riley,2026-05-13
+approved by manager, 468.76,SO-10232, West,quinn,2026-03-01
+approved by manager,"1,637.28",SO-10233,Central   ,morgan,2026-02-22
+, 742.79,SO-10234,Central ,jordan,2025-12-12
+"split, see ticket",$2391.41,SO-10205,EAST,jordan,2026-02-09
+"split, see ticket", $1087.28,SO-10235,CENTRAL,avery,2025-12-27
+n/a, 297.77,SO-10236, West,jordan,2026-01-08
+,897.08  ,SO-10237,  South ,quinn,2026-02-06
+approved by manager,$188.71,SO-10238,  South,quinn,2026-03-17
+rush," 1,373.80",SO-10165,West ,morgan,2026-01-02
+"split, see ticket","1,131.71",SO-10239,WEST   ,avery,2026-03-12
+,$177.08,SO-10240,SOUTH ,riley,2025-11-18
+rush,"1,257.10",SO-10241,SOUTH,avery,2026-01-19
+approved by manager, 1852.76,SO-10242, Central,morgan,2026-05-03
+approved by manager,233.15,SO-10243,  South ,morgan,2026-04-20
+"follow up, per email",488.90  ,SO-10244,CENTRAL ,jordan,2025-12-30
+, $358.72  ,SO-10245,South ,jordan,2026-02-27
+,802.48,SO-10246,  East ,morgan,2026-02-02
+,,SO-10247,South,riley,2026-02-15
+,1052.26,SO-10248,east,riley,2026-02-26
+approved by manager,1163.61,SO-10249,Central,morgan,2026-02-18
+"follow up, per email",$764.31,SO-10250,  NORTH ,morgan,2026-04-23
+,2489.91,SO-10251,  South ,jordan,2025-12-08
+rush, 1247.84,SO-10252,North,jordan,2026-01-18
+n/a, $765.87  ,SO-10253,West ,riley,2026-03-11
+, 1536.58  ,SO-10254,North,riley,2026-01-11
+,1072.26,SO-10255, West   ,avery,2026-03-20
+rush," $2,086.69  ",SO-10256, NORTH ,avery,2026-02-27
+rush," $2,086.69  ",SO-10256, NORTH ,avery,2026-02-27
+approved by manager,N/A,SO-10257,west   ,avery,2026-03-11
+,1754.96  ,SO-10113,west ,morgan,2026-02-11
+n/a,2209.64,SO-10258,  central,avery,2026-04-22
+rush, $1938.81,SO-10259,NORTH   ,riley,2025-12-14
+,602.38  ,SO-10260,North   ,jordan,2026-01-24
+,$373.59,SO-10261,East,avery,2026-02-04
+n/a,48.54,SO-10262,East,jordan,2026-05-10
+"follow up, per email","$2,189.52  ",SO-10263,central,avery,2026-03-09
+,$350.16  ,SO-10264,  South   ,quinn,2026-03-04
+"split, see ticket",164.29  ,SO-10265,north   ,riley,2025-12-09
+,,SO-10266,WEST   ,riley,2026-05-09
+,,SO-10267, CENTRAL,riley,2025-12-18
+"split, see ticket",305.13,SO-10268,West   ,morgan,2026-03-10
+"follow up, per email",1620.27  ,SO-10269,East ,jordan,2026-01-31
+, $2316.69,SO-10270,CENTRAL   ,avery,2025-12-27
+approved by manager, $1871.22  ,SO-10271, CENTRAL,quinn,2026-01-25
+"split, see ticket",353.67  ,SO-10272,West   ,morgan,2026-01-13
+, 2154.99,SO-10273,east   ,morgan,2026-02-15
+,,SO-10266,WEST   ,riley,2026-05-09
+,1355.23,SO-10274,Central,quinn,2026-01-06
+,1668.95,SO-10275,EAST,riley,2026-01-04
+,1469.91,SO-10276,NORTH ,riley,2026-02-28
+"follow up, per email",70.47,SO-10277, North ,quinn,2025-11-20
+," $1,137.73  ",SO-10278,West,jordan,2026-03-26
+approved by manager, 1499.54,SO-10279, West   ,avery,2025-12-23
+,2471.54,SO-10280, South,morgan,2026-04-30
+rush," $1,897.99",SO-10281,SOUTH,avery,2026-05-09
+rush,1095.23,SO-10282,  SOUTH ,avery,2026-02-16
+, 770.64  ,SO-10283,South ,avery,2025-11-30
+rush,1099.41,SO-10284,central,riley,2025-12-16
+"split, see ticket",$768.33,SO-10285,WEST,riley,2026-04-01
+,1949.2,SO-10286,CENTRAL   ,riley,2026-02-25
+"follow up, per email",$581.43  ,SO-10287, CENTRAL   ,avery,2026-02-11
+"split, see ticket","$1,861.88  ",SO-10288,North   ,avery,2026-02-09
+, 2154.99,SO-10273,east   ,morgan,2026-02-15
+n/a, 498.32,SO-10289,  East,riley,2026-02-14
+n/a,,SO-10198,West   ,jordan,2026-02-10
+rush,1976.63,SO-10201,south,riley,2026-04-21
+approved by manager,202.70,SO-10290,CENTRAL   ,avery,2026-03-08
+approved by manager,1896.11,SO-10291, central ,riley,2026-01-18
+"split, see ticket",$468.07  ,SO-10292,Central,riley,2026-01-05
+rush, $901.20,SO-10293,central,quinn,2025-12-25
+,554.82  ,SO-10294,  West,jordan,2026-04-03
+rush,"$1,205.30",SO-10295,Central   ,morgan,2025-11-27
+approved by manager,2013.93,SO-10296,  north,quinn,2026-02-02
+rush,$39.61,SO-10297,East,morgan,2025-12-30
+approved by manager,$2312.05,SO-10298,Central ,riley,2026-04-09
+,2105.30,SO-10299,  north,jordan,2025-11-21
+n/a,$2475.40,SO-10300, East ,quinn,2026-04-08
+,590.88,SO-10301,West   ,morgan,2026-01-10
+n/a,1272.20,SO-10302,  South,riley,2026-03-15
+,$1417.88,SO-10303,West,avery,2026-01-14
+n/a, 608.34,SO-10304,  WEST ,quinn,2025-11-17
+,$426.64  ,SO-10305,north,morgan,2026-04-16
+"follow up, per email",963.29,SO-10306,West ,morgan,2026-04-15
+approved by manager,1896.11,SO-10291, central ,riley,2026-01-18
+approved by manager,31.18,SO-10307,  Central   ,avery,2026-03-06
+rush,2231.32,SO-10308,SOUTH   ,morgan,2026-02-25
+approved by manager," $1,759.53",SO-10309,west ,jordan,2026-05-09
+"follow up, per email","2,248.51",SO-10310,central   ,morgan,2025-12-18
+"follow up, per email", $528.18,SO-10311,Central ,jordan,2025-12-17
+,$475.08,SO-10312,  East,riley,2026-02-22
+n/a,"2,047.25",SO-10313,  west   ,jordan,2026-04-11
+,554.82  ,SO-10294,  West,jordan,2026-04-03
+,2349.76  ,SO-10314,North ,quinn,2026-02-09
+approved by manager, 468.76,SO-10232, West,quinn,2026-03-01
+"follow up, per email","1,552.29  ",SO-10315,South   ,avery,2026-02-24
+approved by manager,$399.30  ,SO-10316, CENTRAL ,morgan,2026-02-20
+rush, 810.42,SO-10317,east ,riley,2026-02-10
+rush,N/A,SO-10318,  EAST,morgan,2026-05-10
+,2349.76  ,SO-10314,North ,quinn,2026-02-09
+"follow up, per email",$581.43  ,SO-10287, CENTRAL   ,avery,2026-02-11
+"split, see ticket"," 2,092.29",SO-10319,Central ,riley,2025-12-21
+"split, see ticket"," 2,092.29",SO-10319,Central ,riley,2025-12-21

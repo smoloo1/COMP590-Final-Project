@@ -1,0 +1,1 @@
+Computed the category totals and saved the result to `/app/answer.json`. Verified the JSON contains six groups; the top group is `garden`.

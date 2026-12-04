@@ -1,0 +1,75 @@
+# battery costs between drone charging pads
+# format: node - node : weight
+
+ D03   - D31: 12
+  D13   -   D30   : 2  [closed]
+  D12   -   D20  :   16
+   D14 -D21 :  1    [closed]  # verify weight
+
+ D07   - D09   :   14
+D30- D07 :14
+ D18 -   D08: 10
+ D16 -D19 : 14
+ D14 -D12: 16
+ D26- D25: 11
+D03   - D04: 20
+# survey data
+ D04 - D29 :   15  # verify weight
+D26 - D17 : 9
+  D27- D14  :  3  [closed]
+  D30 -   D03 :   12
+
+  D14   - D28 : 5
+   D33-D31 :  20
+ D26 - D05: 10  # checked 2026-03
+  D02 -  D31 : 11
+   D04 - D30  : 19
+D19-  D11 :14  # legacy
+D15 - D04   : 8
+ D06 -D10 : 20  # verify weight
+ D30   -   D33 :5  # verify weight
+   D32 - D16 :  13
+D09 - D16 :3 [closed]
+   D19 -D22 : 14
+  D26 -   D20 :1    [closed]
+ D12 - D28 :  11
+ D23   -  D14 :  7  # checked 2026-03
+D32 - D08 :9
+  D33   - D14   : 6
+D07- D13 :  9
+   D07 - D30: 16
+  D22 - D03 : 18
+ D05   -  D23   : 3  [closed]
+   D13- D33: 7
+D31   - D02: 7
+ D27 -D17:   24
+   D23   -  D13 : 12
+  D05- D21: 13
+
+   D33 - D17   : 9
+  D11  -  D32 : 3  [closed]
+  D33  - D17: 17
+   D04   -   D02   : 14
+ D25 -D02  :  7  # survey data
+D12- D30: 15
+ D17 - D27  : 16
+ D04  - D22   : 10
+  D16-D19 : 16
+   D04   -  D24: 17
+ D17  - D03  :5
+ D22 - D19:5
+# verify weight
+   D07 -  D21   : 14
+  D04- D22 :13  # legacy
+ D20 -  D14   : 10
+   D06 - D01 :  15
+ D22- D18 :   9
+  D13- D04 : 9
+D08- D32 : 5
+D14 - D25: 9
+  D02  -  D16 : 6
+   D22   - D05  :  19
+   D02- D03: 9
+ D25 -   D26 : 14
+ D09  - D07: 10
+ D09 - D04 :18

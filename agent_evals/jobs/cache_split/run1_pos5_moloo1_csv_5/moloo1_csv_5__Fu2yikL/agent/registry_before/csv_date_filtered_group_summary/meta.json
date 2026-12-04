@@ -1,0 +1,7 @@
+{
+  "name": "csv_date_filtered_group_summary",
+  "description": "Deduplicates a CSV by first ID occurrence, cleans numeric and categorical fields, filters an inclusive date range, and writes grouped count, total, mean, and top-total JSON.",
+  "usage": "python tool.py --input /path/input.csv --output /path/output.json --id-column order_id --date-column order_date --start-date 2026-01-01 --end-date 2026-03-31 --value-column revenue --group-column region [--currency-symbol '$' --null-values 'N/A']",
+  "revision": 1,
+  "saved_at": "2026-12-03T17:01:06+00:00"
+}

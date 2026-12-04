@@ -1,0 +1,107 @@
+# fares in dollars between airports
+# format: node - node : weight
+
+ AP21 -  AP41: 12
+ AP09  -AP04  :  15
+ AP03  - AP24  :  16
+   AP03 -AP24 : 26
+AP35- AP16:   11
+   AP31   - AP45  :  20  # checked 2026-03
+ AP18 -   AP42   :   18  # legacy
+ AP35  - AP10   : 1   [closed]
+ AP46-  AP11 :   29
+  AP23 -  AP05  : 24
+   AP34 -   AP10: 15
+ AP40   -AP07 :   10
+ AP07   -   AP44  :   11
+ AP48 -  AP14: 18
+ AP16 - AP36  : 13
+   AP45 -  AP13 :2 [closed]  # verify weight
+AP47 -  AP04: 16
+ AP19- AP04: 20
+ AP27 -  AP39 : 5
+ AP39  -  AP18  : 5
+  AP05 -  AP17 :   13
+ AP37 - AP21 : 12
+   AP12 - AP40 : 23
+   AP21  - AP12 : 3  [closed]
+ AP27 -   AP39   : 15
+  AP45-  AP36:  15
+   AP03   -AP48   : 4
+AP12   -  AP37  :   4
+  AP38   -  AP06  :   16
+   AP28   - AP15 : 9
+   AP02 -AP29   :18
+   AP46- AP04 :14
+ AP04   - AP32  :6
+ AP30  -  AP39 : 18
+  AP21- AP43  : 11
+   AP44 -  AP24   : 15
+# verify weight
+ AP19 - AP08  :  9
+AP27 - AP31 :14
+AP19   -   AP01  : 8
+  AP25 -   AP02: 1   [closed]
+ AP43- AP23  :15  # survey data
+ AP20-   AP10 :  13
+ AP41 -AP04: 10
+ AP48 -  AP25   :  20
+  AP16-  AP19 : 20
+ AP45 -   AP31   :30
+  AP02  - AP18 : 4
+ AP08 -  AP36 :12
+ AP46   -AP42  :20
+AP45 - AP36:   16
+  AP12 - AP29 :  18  # legacy
+# verify weight
+ AP46  -AP45 : 18
+ AP16- AP19  :16
+AP09   - AP48 :13
+ AP11   - AP46 :  19  # survey data
+  AP29   - AP35 : 25
+ AP18   - AP39  :  8
+   AP27- AP01   : 2   [closed]
+   AP23 - AP16:17
+  AP32 -   AP20:  8
+   AP20-  AP19   :   11  # verify weight
+AP15 -  AP48: 15  # checked 2026-03
+ AP26 -   AP06: 19
+ AP40   - AP33 :1  [closed]
+AP12 - AP40:  16
+ AP43-AP35:  15
+  AP42  - AP47  :16
+  AP46 - AP13:  18
+ AP24 -  AP44   : 19
+   AP12  - AP37 : 6
+   AP37 - AP27 :4
+AP19 - AP14 : 13
+ AP02 -AP03   : 17
+ AP22  - AP34: 4
+  AP17 -AP05  : 10
+   AP19 - AP33 :9  # survey data
+   AP39 -AP17   : 15
+ AP03 -  AP40 :   15
+AP27 - AP09 : 20
+   AP35  -  AP23  : 10
+ AP21 -AP41   :  16
+ AP01 -   AP44:20
+  AP29 -AP23 : 3    [closed]
+# survey data
+  AP42 - AP34 :  10  # checked 2026-03
+  AP40-  AP04 : 4
+   AP05- AP48: 15
+   AP25  - AP46   :  9
+   AP47 - AP25: 11  # survey data
+AP21 - AP15 : 16
+   AP11-AP10 : 18
+ AP20 -AP18:   1  [closed]  # verify weight
+   AP35   -  AP39 : 3   [closed]
+   AP39  - AP44   : 18
+   AP29 -AP35:   15
+  AP23   -   AP05  : 14
+AP18 - AP21  : 3   [closed]
+ AP25 - AP48 :  25
+ AP27   -  AP05: 6
+AP14 - AP07: 1   [closed]
+# legacy
+   AP40  - AP15 : 16

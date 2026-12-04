@@ -1,0 +1,1 @@
+Wrote and verified `/app/answer.json`. The group with the largest total fare is `durham`.

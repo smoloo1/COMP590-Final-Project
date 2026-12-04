@@ -1,0 +1,64 @@
+EEEEE                                                                    [100%]
+==================================== ERRORS ====================================
+__________________ ERROR at setup of test_one_route_per_query __________________
+
+    @pytest.fixture(scope="module")
+    def routes():
+>       assert ANSWER.is_file(), "/app/answer.json was not written"
+E       AssertionError: /app/answer.json was not written
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/answer.json').is_file
+
+/tests/test_outputs.py:14: AssertionError
+_______________________ ERROR at setup of test_route[0] ________________________
+
+    @pytest.fixture(scope="module")
+    def routes():
+>       assert ANSWER.is_file(), "/app/answer.json was not written"
+E       AssertionError: /app/answer.json was not written
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/answer.json').is_file
+
+/tests/test_outputs.py:14: AssertionError
+_______________________ ERROR at setup of test_route[1] ________________________
+
+    @pytest.fixture(scope="module")
+    def routes():
+>       assert ANSWER.is_file(), "/app/answer.json was not written"
+E       AssertionError: /app/answer.json was not written
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/answer.json').is_file
+
+/tests/test_outputs.py:14: AssertionError
+_______________________ ERROR at setup of test_route[2] ________________________
+
+    @pytest.fixture(scope="module")
+    def routes():
+>       assert ANSWER.is_file(), "/app/answer.json was not written"
+E       AssertionError: /app/answer.json was not written
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/answer.json').is_file
+
+/tests/test_outputs.py:14: AssertionError
+_______________________ ERROR at setup of test_route[3] ________________________
+
+    @pytest.fixture(scope="module")
+    def routes():
+>       assert ANSWER.is_file(), "/app/answer.json was not written"
+E       AssertionError: /app/answer.json was not written
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/answer.json').is_file
+
+/tests/test_outputs.py:14: AssertionError
+=========================== short test summary info ============================
+ERROR ../tests/test_outputs.py::test_one_route_per_query - AssertionError: /a...
+ERROR ../tests/test_outputs.py::test_route[0] - AssertionError: /app/answer.j...
+ERROR ../tests/test_outputs.py::test_route[1] - AssertionError: /app/answer.j...
+ERROR ../tests/test_outputs.py::test_route[2] - AssertionError: /app/answer.j...
+ERROR ../tests/test_outputs.py::test_route[3] - AssertionError: /app/answer.j...
+5 errors in 0.05s

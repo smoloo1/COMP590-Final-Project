@@ -1,0 +1,4 @@
+Completed and verified `/app/answer.json` with the requested grouped totals and top group:
+
+- Top group: `garden`
+- JSON is valid and includes six category groups.

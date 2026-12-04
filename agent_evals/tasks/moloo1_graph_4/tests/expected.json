@@ -1,0 +1,58 @@
+{
+  "routes": [
+    {
+      "from": "AP35",
+      "to": "AP39",
+      "distance": 35,
+      "path": [
+        "AP35",
+        "AP23",
+        "AP05",
+        "AP27",
+        "AP39"
+      ]
+    },
+    {
+      "from": "AP10",
+      "to": "AP39",
+      "distance": 48,
+      "path": [
+        "AP10",
+        "AP34",
+        "AP42",
+        "AP18",
+        "AP39"
+      ]
+    },
+    {
+      "from": "AP41",
+      "to": "AP26",
+      "distance": null,
+      "path": []
+    },
+    {
+      "from": "AP17",
+      "to": "AP22",
+      "distance": 52,
+      "path": [
+        "AP17",
+        "AP39",
+        "AP18",
+        "AP42",
+        "AP34",
+        "AP22"
+      ]
+    },
+    {
+      "from": "AP19",
+      "to": "AP03",
+      "distance": 35,
+      "path": [
+        "AP19",
+        "AP14",
+        "AP48",
+        "AP03"
+      ]
+    }
+  ]
+}

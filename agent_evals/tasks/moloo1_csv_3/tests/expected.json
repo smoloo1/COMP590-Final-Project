@@ -1,0 +1,25 @@
+{
+  "groups": {
+    "alumni fund": {
+      "count": 35,
+      "total": 41308.83,
+      "mean": 1180.25
+    },
+    "library": {
+      "count": 47,
+      "total": 64853.57,
+      "mean": 1379.86
+    },
+    "scholarship": {
+      "count": 28,
+      "total": 27674.45,
+      "mean": 988.37
+    },
+    "spring drive": {
+      "count": 49,
+      "total": 62040.88,
+      "mean": 1266.14
+    }
+  },
+  "top_group": "library"
+}

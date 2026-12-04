@@ -1,0 +1,1 @@
+Completed `/app/answer.json` with grouped order counts, totals, means, and the top category.

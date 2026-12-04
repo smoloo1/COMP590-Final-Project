@@ -1,0 +1,235 @@
+amount,purchase_id,notes,supplier,purchase_date,buyer
+" $1,197.56",P10000,, UMBRELLA ,2026-01-05,kim
+N/A,P10001,,UMBRELLA,2026-03-22,lee
+" $2,345.56",P10002,,Globex   ,2026-01-05,garcia
+,P10003,,Acme,2026-04-06,lee
+"1,179.90  ",P10004,approved by manager,Globex,2026-04-13,patel
+1427.07,P10005,"follow up, per email", Initech   ,2026-02-23,garcia
+2015.53  ,P10006,,  Umbrella ,2026-01-17,patel
+ $1856.21  ,P10007,approved by manager,  initech,2025-12-24,lee
+ 37.83,P10008,"split, see ticket",Umbrella,2026-01-29,kim
+"1,055.17  ",P10009,,  ACME   ,2026-03-20,garcia
+2293.19,P10010,,UMBRELLA,2025-12-24,lee
+$180.11,P10011,rush,Initech   ,2026-01-02,garcia
+"1,100.14",P10012,, INITECH,2026-03-05,patel
+$129.12,P10013,rush,Globex ,2026-01-11,patel
+"1,718.59",P10014,,Acme,2026-02-07,garcia
+"2,375.87",P10015,,  globex ,2026-03-21,kim
+1334.98,P10016,, Initech   ,2026-03-18,patel
+1664.25,P10017,rush,  Umbrella,2026-03-08,kim
+2111.68,P10018,,Umbrella,2025-12-24,kim
+ 1811.27  ,P10019,,  acme,2026-02-17,lee
+ 1880.40,P10020,rush, umbrella ,2026-02-01,patel
+,P10021,n/a,initech,2026-03-22,lee
+ 1937.99  ,P10022,,Acme   ,2026-03-08,patel
+1809.91,P10023,, ACME,2026-03-05,patel
+$276.95,P10024,,  Initech,2026-03-08,patel
+ 219.69,P10025,,UMBRELLA ,2026-01-11,garcia
+$1243.14,P10026,,  globex   ,2026-01-13,garcia
+$411.62,P10027,"split, see ticket",UMBRELLA ,2026-02-10,garcia
+1427.07,P10005,"follow up, per email", Initech   ,2026-02-23,garcia
+ 77.15,P10028,approved by manager,  INITECH,2026-01-20,kim
+"$2,069.39",P10029,,Globex,2026-01-02,patel
+1569  ,P10030,"follow up, per email",umbrella,2026-01-20,garcia
+$958.59  ,P10031,rush,UMBRELLA ,2026-02-24,garcia
+1957.14,P10032,n/a,UMBRELLA,2026-03-25,patel
+1071  ,P10033,"follow up, per email", Initech ,2026-01-15,kim
+986.52,P10034,, GLOBEX   ,2026-04-07,kim
+ 1651.06  ,P10035,n/a,  Initech ,2026-04-02,kim
+483.02,P10036,"split, see ticket",  Initech,2026-03-15,lee
+ 1041.72  ,P10037,n/a,Acme   ,2026-02-20,kim
+760.20,P10038,n/a,  Acme ,2026-02-03,lee
+"$2,160.90  ",P10039,,Globex,2026-01-05,lee
+ $2177.74,P10040,"split, see ticket", GLOBEX ,2026-04-03,garcia
+ 309.30,P10041,"split, see ticket",UMBRELLA,2026-03-01,garcia
+ 302.22,P10042,approved by manager,Acme ,2026-01-15,garcia
+$923.06,P10043,approved by manager, initech,2026-03-13,kim
+$1084.53,P10044,, UMBRELLA ,2026-03-25,garcia
+ 2318.43,P10045,approved by manager,UMBRELLA,2026-02-22,garcia
+2400.8  ,P10046,"follow up, per email",  Acme,2026-04-12,lee
+ 831.64,P10047,rush,Initech,2026-02-22,garcia
+$889.39  ,P10048,rush, Globex,2026-01-16,lee
+" 1,880.68  ",P10049,approved by manager, Globex ,2026-03-07,patel
+"1,637.64  ",P10050,"split, see ticket", Umbrella ,2025-12-21,kim
+ 865.35,P10051,,Globex   ,2026-03-21,lee
+ $413.59  ,P10052,,  umbrella   ,2025-12-28,patel
+ 883.14  ,P10053,, Acme ,2026-02-06,kim
+"1,951.51  ",P10054,,acme,2025-12-26,kim
+"2,092.94",P10055,,initech,2025-12-29,garcia
+ $1853.63  ,P10056,,  acme ,2026-03-21,garcia
+ 1257.85,P10057,,Umbrella   ,2025-12-24,kim
+ 1812.11  ,P10058,"follow up, per email",globex   ,2026-01-22,lee
+ 375.68  ,P10059,rush,  acme ,2026-01-15,patel
+ 1533.01  ,P10060,rush,umbrella   ,2025-12-30,patel
+"$1,943.27",P10061,approved by manager,INITECH   ,2026-03-23,kim
+1468.42,P10062,approved by manager, INITECH,2026-03-13,kim
+ 792.56  ,P10063,n/a,ACME ,2026-02-27,lee
+"$1,211.38",P10064,n/a, acme,2025-12-31,garcia
+1781.90  ,P10065,,Initech   ,2026-03-03,lee
+ $869.41  ,P10066,"follow up, per email",  acme   ,2026-03-15,kim
+ $1560.03,P10067,,initech,2026-03-25,garcia
+ 734.08,P10068,,Umbrella   ,2026-02-28,patel
+ 1941.08  ,P10069,approved by manager,  Acme,2026-03-04,kim
+$1151.07,P10070,,Acme,2026-04-02,kim
+769.69,P10071,rush, Initech   ,2026-01-24,kim
+ 2460.91,P10072,,Initech,2026-03-20,lee
+ 277.33  ,P10073,n/a,  Globex   ,2025-12-22,patel
+"$1,043.18",P10074,"split, see ticket",umbrella ,2026-01-03,patel
+ $633.92,P10075,approved by manager,  GLOBEX,2026-03-30,lee
+329.14,P10076,rush, Umbrella,2026-02-09,patel
+" 1,277.44  ",P10077,,  UMBRELLA,2026-03-23,patel
+" $1,948.88  ",P10078,n/a,globex,2026-03-12,patel
+"$2,069.39",P10029,,Globex,2026-01-02,patel
+$2325.09  ,P10079,rush,  Umbrella ,2026-04-11,kim
+994.03,P10080,,ACME,2026-03-18,patel
+ 37.83,P10008,"split, see ticket",Umbrella,2026-01-29,kim
+ 138.96,P10081,,  initech,2026-01-21,patel
+628.44,P10082,"follow up, per email",  Initech   ,2026-02-24,kim
+1687.23  ,P10083,,Globex ,2026-03-13,patel
+1234.71,P10084,"follow up, per email",Umbrella,2026-03-08,lee
+2350.11,P10085,,  globex,2026-01-08,garcia
+ 1564.99,P10086,rush, globex,2026-01-24,garcia
+371.09,P10087,n/a,ACME ,2026-02-16,patel
+ 2003.19  ,P10088,approved by manager, INITECH   ,2026-02-07,garcia
+1468.42,P10062,approved by manager, INITECH,2026-03-13,kim
+917.03,P10089,"follow up, per email",ACME,2026-01-15,garcia
+ $2438.56,P10090,"follow up, per email",  globex ,2026-03-12,kim
+$308.43  ,P10091,"follow up, per email",Globex   ,2026-03-26,patel
+ $1106.81,P10092,, ACME ,2026-01-30,patel
+"$1,750.31",P10093,,Initech,2026-03-08,patel
+ $381.72,P10094,,Acme ,2026-02-12,lee
+ 2473.02,P10095,, globex   ,2026-03-04,lee
+"2,434.54",P10096,"follow up, per email",initech   ,2026-01-11,kim
+ 249.92,P10097,"split, see ticket",INITECH,2026-01-22,lee
+ $1616.69  ,P10098,"follow up, per email",globex,2026-01-22,garcia
+$2015.50  ,P10099,,Globex ,2026-03-28,lee
+2340.06,P10100,,acme ,2026-02-18,lee
+$2318.93  ,P10101,rush,initech,2026-02-10,kim
+"2,032.09",P10102,"follow up, per email",Acme,2026-03-16,kim
+"$1,924.50",P10103,approved by manager, ACME ,2026-03-02,lee
+1769.18  ,P10104,n/a,INITECH   ,2026-01-18,garcia
+329.14,P10076,rush, Umbrella,2026-02-09,patel
+2005.2  ,P10105,"follow up, per email",  Initech,2026-03-29,lee
+678.65  ,P10106,,initech ,2026-02-17,kim
+1074.26  ,P10107,,  UMBRELLA,2025-12-28,kim
+1151.46  ,P10108,"follow up, per email",Globex   ,2026-02-25,patel
+ 123.89,P10109,"split, see ticket",INITECH ,2026-01-23,patel
+703.07,P10110,,GLOBEX   ,2026-03-22,kim
+ 289.88  ,P10111,,ACME,2026-02-15,kim
+$587.19,P10112,"split, see ticket",acme,2026-04-10,patel
+ $2203.51,P10113,n/a,GLOBEX,2025-12-31,kim
+2371.76,P10114,,  Initech ,2026-03-16,patel
+ $25.66  ,P10115,rush,  initech,2025-12-30,garcia
+"1,221.01",P10116,"split, see ticket",initech ,2026-03-09,garcia
+493.32,P10117,, GLOBEX   ,2025-12-19,patel
+ 2164.71,P10118,approved by manager,Umbrella,2026-04-01,patel
+ 281.68  ,P10119,"follow up, per email",Acme   ,2026-01-25,lee
+"1,969.80  ",P10120,"split, see ticket",acme,2026-01-15,garcia
+,P10121,"follow up, per email",Initech ,2026-02-24,kim
+" $1,720.38",P10122,,globex,2026-03-16,garcia
+"1,068.22",P10123,approved by manager, Umbrella,2026-03-28,patel
+ 716.72  ,P10124,rush,Globex   ,2025-12-19,kim
+123.04  ,P10125,"follow up, per email",  Globex,2026-02-06,kim
+ 961.60,P10126,,Initech,2026-03-20,patel
+1357.03  ,P10127,rush,UMBRELLA   ,2026-04-05,patel
+"$1,139.42  ",P10128,, Acme ,2026-04-10,garcia
+" 1,685.18",P10129,approved by manager,  INITECH ,2026-03-16,kim
+2282.07,P10130,,  acme,2026-01-21,lee
+$1133.11,P10131,approved by manager,Globex   ,2026-01-01,lee
+" $1,794.25",P10132,,globex,2025-12-31,lee
+$1007.33,P10133,"split, see ticket",umbrella,2026-01-07,patel
+ 1325.83  ,P10134,,globex,2026-03-17,lee
+N/A,P10135,"split, see ticket",  Umbrella ,2026-01-21,kim
+$2094.35,P10136,"follow up, per email",INITECH   ,2026-03-17,lee
+749.23  ,P10137,"split, see ticket", Acme ,2026-03-04,garcia
+1072.51,P10138,, Globex,2026-01-23,patel
+$1816.75,P10139,, Initech,2025-12-28,kim
+769.03  ,P10140,, Initech ,2026-01-06,lee
+2249.09,P10141,n/a,Globex ,2026-02-22,patel
+"1,788.46",P10142,,  umbrella,2025-12-24,kim
+ 731.79  ,P10143,,Acme,2025-12-28,lee
+"$2,315.50  ",P10144,"follow up, per email", Globex ,2026-02-18,lee
+1412.35  ,P10145,"split, see ticket",UMBRELLA,2025-12-22,patel
+ 588.63  ,P10146,rush,  ACME ,2026-03-02,kim
+ $79.05,P10147,,  globex,2026-04-04,lee
+"1,624.06  ",P10148,,  Umbrella,2026-02-19,lee
+$698.60,P10149,,  Globex   ,2026-04-08,garcia
+$2232.38,P10150,,Acme   ,2026-03-17,garcia
+967.92,P10151,"split, see ticket",acme,2026-03-27,kim
+$379.07,P10152,n/a, Globex,2026-03-07,patel
+$1834.53  ,P10153,n/a, acme,2026-04-04,kim
+$1588.50,P10154,rush, Acme   ,2026-04-07,kim
+ 1130.06,P10155,rush,  Acme   ,2026-02-22,garcia
+648.21,P10156,rush,  Globex,2026-01-06,garcia
+ 1595.69  ,P10157,approved by manager, INITECH,2026-01-05,patel
+361.86  ,P10158,, GLOBEX   ,2026-01-14,lee
+$764.64  ,P10159,approved by manager, Globex,2026-03-28,garcia
+ $2203.51,P10113,n/a,GLOBEX,2025-12-31,kim
+$2043.39,P10160,n/a,INITECH ,2026-01-21,lee
+ 319.86,P10161,rush, Initech,2026-03-06,lee
+ 1115.05  ,P10162,rush,Globex   ,2025-12-24,patel
+ $1775.83,P10163,approved by manager,  Globex   ,2026-01-13,garcia
+ $1788.91  ,P10164,rush,  Globex,2026-03-01,garcia
+$2193.61,P10165,approved by manager, initech,2026-01-23,patel
+ 889.25  ,P10166,, Umbrella   ,2026-01-28,kim
+ 561.01  ,P10167,n/a,INITECH ,2026-03-11,kim
+"$1,575.09",P10168,rush,  globex   ,2026-01-14,lee
+" $2,071.80",P10169,n/a,  Umbrella,2026-02-17,patel
+" 2,031.38  ",P10170,rush, Globex,2026-02-11,garcia
+"2,046.60",P10171,,UMBRELLA ,2026-03-22,patel
+" $2,071.80",P10169,n/a,  Umbrella,2026-02-17,patel
+"1,902.47",P10172,n/a,  Globex,2026-01-02,patel
+1498.37  ,P10173,,INITECH ,2026-03-02,kim
+600.82,P10174,n/a,Globex,2026-03-26,lee
+1448.21,P10175,"follow up, per email",UMBRELLA,2025-12-21,lee
+$2094.35,P10136,"follow up, per email",INITECH   ,2026-03-17,lee
+ 363.04  ,P10176,n/a,initech ,2026-01-09,garcia
+1779.21,P10177,,GLOBEX ,2026-03-11,kim
+ $38.64,P10178,approved by manager,GLOBEX ,2026-01-18,garcia
+1451.53,P10179,approved by manager,umbrella,2026-04-04,patel
+,P10180,,  acme   ,2026-03-04,kim
+$1615.90,P10181,,Globex   ,2026-01-19,patel
+ 971.67,P10182,n/a,Acme,2026-04-02,garcia
+"1,266.27  ",P10183,, Acme,2026-03-15,garcia
+" $1,969.81",P10184,rush,  INITECH   ,2026-01-20,lee
+ $1185.43,P10185,rush, Umbrella   ,2025-12-25,lee
+ $754.92,P10186,"follow up, per email",Globex,2026-04-08,kim
+2091.45,P10187,, umbrella,2026-02-15,garcia
+642.59,P10188,"split, see ticket",Umbrella ,2025-12-18,kim
+"1,944.65",P10189,approved by manager,UMBRELLA,2026-03-20,lee
+ 2415.12,P10190,rush,acme,2026-01-04,patel
+$63.43  ,P10191,,umbrella,2026-02-27,patel
+ 1705.98,P10192,,Initech ,2026-02-10,garcia
+"1,893.02",P10193,,initech,2026-03-20,kim
+$484.46,P10194,,Globex,2026-01-13,patel
+ 883.23,P10195,n/a,Umbrella   ,2026-03-09,patel
+$1313.93,P10196,,Umbrella   ,2026-04-10,lee
+" 2,162.58  ",P10197,,Umbrella ,2026-03-17,patel
+" 1,303.80  ",P10198,rush,UMBRELLA,2026-01-20,garcia
+ 944.90,P10199,,GLOBEX   ,2026-02-11,lee
+$1776.28,P10200,approved by manager,  Acme   ,2026-04-04,lee
+"$1,550.27",P10201,,Initech,2026-01-02,kim
+ 865.76,P10202,,  initech   ,2026-03-14,lee
+ 944.90,P10199,,GLOBEX   ,2026-02-11,lee
+$1790.79,P10203,,Globex   ,2026-04-07,kim
+ 889.25  ,P10166,, Umbrella   ,2026-01-28,kim
+2496.97,P10204,,globex,2026-04-03,garcia
+$730.52  ,P10205,"follow up, per email", Initech   ,2026-02-11,patel
+1912.75,P10206,, Umbrella,2026-01-02,lee
+2183.58,P10207,"follow up, per email", Globex,2026-01-06,patel
+$1834.53  ,P10153,n/a, acme,2026-04-04,kim
+939.19,P10208,,acme,2026-02-02,lee
+2340.06,P10100,,acme ,2026-02-18,lee
+"1,542.11",P10209,"split, see ticket", Initech ,2026-01-27,lee
+2454.86  ,P10210,,Initech,2026-04-04,garcia
+946.15  ,P10211,"split, see ticket",  Umbrella   ,2026-01-01,kim
+$30.43,P10212,,  Acme,2026-02-18,lee
+$1748.89,P10213,"split, see ticket", Globex   ,2026-01-28,patel
+ 232.03,P10214,n/a,Globex ,2026-03-04,patel
+$1274.98,P10215,, globex ,2026-01-23,patel
+35.47,P10216,, Globex,2026-01-14,patel
+ 319.86,P10161,rush, Initech,2026-03-06,lee
+2469.26,P10217,"follow up, per email",GLOBEX ,2026-01-16,kim
+ $1802.33,P10218,"split, see ticket",initech,2026-03-14,garcia
+642.59,P10188,"split, see ticket",Umbrella ,2025-12-18,kim
+962.03  ,P10219,n/a,  INITECH   ,2026-03-30,garcia

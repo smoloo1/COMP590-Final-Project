@@ -1,0 +1,1 @@
+Computed the regional sales totals for 2026-01-01 through 2026-03-31 and saved the result to `/app/answer.json`. The region with the largest total revenue is `central`.

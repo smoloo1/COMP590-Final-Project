@@ -1,0 +1,88 @@
+EEEEEEE                                                                  [100%]
+==================================== ERRORS ====================================
+______________________ ERROR at setup of test_group_names ______________________
+
+    @pytest.fixture(scope="module")
+    def answer():
+>       assert ANSWER.is_file(), "/app/answer.json was not written"
+E       AssertionError: /app/answer.json was not written
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/answer.json').is_file
+
+/tests/test_outputs.py:15: AssertionError
+_________________ ERROR at setup of test_group_values[airport] _________________
+
+    @pytest.fixture(scope="module")
+    def answer():
+>       assert ANSWER.is_file(), "/app/answer.json was not written"
+E       AssertionError: /app/answer.json was not written
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/answer.json').is_file
+
+/tests/test_outputs.py:15: AssertionError
+_________________ ERROR at setup of test_group_values[campus] __________________
+
+    @pytest.fixture(scope="module")
+    def answer():
+>       assert ANSWER.is_file(), "/app/answer.json was not written"
+E       AssertionError: /app/answer.json was not written
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/answer.json').is_file
+
+/tests/test_outputs.py:15: AssertionError
+________________ ERROR at setup of test_group_values[downtown] _________________
+
+    @pytest.fixture(scope="module")
+    def answer():
+>       assert ANSWER.is_file(), "/app/answer.json was not written"
+E       AssertionError: /app/answer.json was not written
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/answer.json').is_file
+
+/tests/test_outputs.py:15: AssertionError
+__________________ ERROR at setup of test_group_values[mall] ___________________
+
+    @pytest.fixture(scope="module")
+    def answer():
+>       assert ANSWER.is_file(), "/app/answer.json was not written"
+E       AssertionError: /app/answer.json was not written
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/answer.json').is_file
+
+/tests/test_outputs.py:15: AssertionError
+_________________ ERROR at setup of test_group_values[outlet] __________________
+
+    @pytest.fixture(scope="module")
+    def answer():
+>       assert ANSWER.is_file(), "/app/answer.json was not written"
+E       AssertionError: /app/answer.json was not written
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/answer.json').is_file
+
+/tests/test_outputs.py:15: AssertionError
+_______________________ ERROR at setup of test_top_group _______________________
+
+    @pytest.fixture(scope="module")
+    def answer():
+>       assert ANSWER.is_file(), "/app/answer.json was not written"
+E       AssertionError: /app/answer.json was not written
+E       assert False
+E        +  where False = is_file()
+E        +    where is_file = PosixPath('/app/answer.json').is_file
+
+/tests/test_outputs.py:15: AssertionError
+=========================== short test summary info ============================
+ERROR ../tests/test_outputs.py::test_group_names - AssertionError: /app/answe...
+ERROR ../tests/test_outputs.py::test_group_values[airport] - AssertionError: ...
+ERROR ../tests/test_outputs.py::test_group_values[campus] - AssertionError: /...
+ERROR ../tests/test_outputs.py::test_group_values[downtown] - AssertionError:...
+ERROR ../tests/test_outputs.py::test_group_values[mall] - AssertionError: /ap...
+ERROR ../tests/test_outputs.py::test_group_values[outlet] - AssertionError: /...
+ERROR ../tests/test_outputs.py::test_top_group - AssertionError: /app/answer....
+7 errors in 0.05s

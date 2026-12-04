@@ -1,0 +1,1 @@
+Computed the campaign totals and saved the result to `/app/answer.json`. The top group is `library`.

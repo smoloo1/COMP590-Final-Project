@@ -1,0 +1,1 @@
+Created `/app/answer.json` with the grouped campaign donation totals, counts, means, and top campaign.

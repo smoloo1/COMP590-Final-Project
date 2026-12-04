@@ -1,0 +1,7 @@
+{
+  "name": "csv_group_aggregates",
+  "description": "Filter, clean, deduplicate, and compute count, sum, and mean aggregates by a CSV column.",
+  "usage": "python tool.py --input /path/in.csv --output /path/out.json --group-column region --value-column revenue --date-column order_date --id-column order_id --start-date 2026-01-01 --end-date 2026-03-31",
+  "revision": 2,
+  "saved_at": "2026-12-03T17:07:51+00:00"
+}

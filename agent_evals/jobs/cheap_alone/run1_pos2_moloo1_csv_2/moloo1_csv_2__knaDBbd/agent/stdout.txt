@@ -1,0 +1,1 @@
+Computed the department totals and verified that `/app/answer.json` contains valid JSON. The top group is `legal`.

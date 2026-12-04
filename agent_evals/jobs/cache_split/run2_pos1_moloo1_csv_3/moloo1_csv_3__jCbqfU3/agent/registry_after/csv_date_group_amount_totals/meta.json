@@ -1,0 +1,7 @@
+{
+  "name": "csv_date_group_amount_totals",
+  "description": "Deduplicates CSV rows by an ID, cleans currency amounts, filters an inclusive date range, and writes grouped count, total, mean, and largest-total group as JSON.",
+  "usage": "python tool.py --input /path/input.csv --output /path/output.json --id-column gift_id --date-column received --amount-column gift_amount --group-column campaign --start-date 2025-09-01 --end-date 2025-12-31",
+  "revision": 1,
+  "saved_at": "2026-12-03T17:04:04+00:00"
+}

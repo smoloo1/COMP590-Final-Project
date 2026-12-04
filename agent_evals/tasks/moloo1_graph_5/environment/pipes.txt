@@ -1,0 +1,142 @@
+# pumping costs between pipeline junctions
+# format: node - node : weight
+
+   J61  - J23   :20
+ J47 - J31 : 16  # checked 2026-03
+  J03-  J02 : 1   [closed]
+
+ J16  - J17 :9
+ J39 - J13 : 18
+ J12- J13 :  6
+   J45  -   J22 :  13  # verify weight
+ J52 -  J59:  16
+   J14 - J03 : 12
+ J22 - J45 :11
+ J21-  J14:   18
+  J53   - J21  :  8
+ J09 -  J39   :5  # verify weight
+ J39  -J49 : 9
+ J42  -J32:14
+ J38 - J39  : 20
+   J53 -   J11:15
+J26  - J11 :   18
+
+ J26 - J12   :11
+ J17  - J57:18
+  J09   - J12 : 10
+J21   - J50   :13
+ J05 -  J16:   21
+ J42- J08 : 19
+ J39  - J33   : 11  # checked 2026-03
+ J26  -  J06 : 6
+ J62 -  J57   :  15
+ J22-   J52 :   11
+ J25 -  J39 : 17  # verify weight
+  J26   - J12 :10
+J60 -J43   : 16
+J16 -   J17  :   10
+ J26  -   J07:13
+  J55 - J30   : 13
+J46  -J05   :   2  [closed]
+  J02 - J36: 18
+ J50  - J51 : 10
+   J57  - J61 : 13
+J08 -  J17  : 17
+J17- J50   : 16
+ J29- J04  :   9  # legacy
+ J27 -J32   : 2   [closed]  # checked 2026-03
+ J16 -  J05  : 15
+ J26 - J06 :4
+ J16   - J59   : 6
+ J24 - J08 : 19
+  J46- J16 : 14
+ J38   -  J55 :  19
+ J34-   J57 :6
+ J34 -   J62: 7
+   J56   - J11 :  6
+# survey data
+J13 -  J62   :   17
+  J02   - J39   : 16  # checked 2026-03
+ J39 - J33   :   10
+ J52   - J22  : 16
+ J24 - J11   : 14
+ J43 -   J18: 8
+J58 - J40   : 11
+  J14 -  J17 : 11
+J57 -  J06   : 9
+ J06  - J23 :19
+   J39   -  J25:  8
+J12  -   J46:   11
+ J41 - J62 :   19
+J44 - J42  : 11
+ J26   - J05 : 3   [closed]
+   J52  -  J37   : 15
+   J01 - J56   : 14
+ J06 -  J32 :   19
+  J30   - J05 : 9
+ J05 - J53 :  13
+   J38   - J13 :1    [closed]
+J10 - J43: 18
+ J29   - J40:9
+  J07 - J26 : 19  # verify weight
+ J17 - J50 :12
+  J14 -J29 :6
+J23 -   J52: 2  [closed]
+  J17  -J14: 21
+  J29   - J04   :11
+ J45 -   J41 :18
+   J44 - J33 :   10
+ J08 -   J29 : 15  # checked 2026-03
+# survey data
+ J04 -J13 :   3 [closed]
+  J39 -J50:  4
+ J57 -  J63 :  15
+ J37-  J32   :  1  [closed]
+J37 -J49 : 6
+  J51 - J61 : 11
+ J32   - J42 :  5
+ J23 -J02   : 5
+J57 -   J34 :12
+ J29   -J19  : 12
+ J30 - J16 :1    [closed]  # checked 2026-03
+J07 - J06:   7
+   J38   - J03 : 18
+ J48   -  J61   : 18
+ J27- J24 : 1    [closed]
+  J34 -   J14 : 19  # survey data
+ J59 - J20 :   8
+   J19 - J40   : 2    [closed]
+ J27  -   J03:   14
+  J33   -  J46   :  17
+ J07 - J06   : 17
+ J39 - J29  :   20
+# survey data
+ J43-J11   :12
+ J35 - J52 : 5
+ J04 -  J15   : 17
+ J57 - J37   :  1    [closed]
+J05  -   J54   : 7
+  J46 - J20   : 19
+ J43 -  J19 : 8
+# verify weight
+J29 - J60  :   6
+ J53 -  J18  : 13
+ J26-  J58  : 8
+  J26 -   J17  : 19
+  J07  -  J38  :   9
+ J54 - J05   : 12
+ J58- J39 :9
+  J49- J12  : 8
+  J20   - J03: 1    [closed]
+J16 -  J46  : 10
+ J35-J44 :  2   [closed]
+  J58   -   J37: 11
+ J61 - J15  :13
+  J43 -   J18   : 5
+  J20 - J12   :   16
+J39 - J50  : 11
+  J54 - J52 :  18
+J31  -J28 : 15
+ J09 - J37 :   17
+  J37- J09 : 7
+ J20 -   J01  :   3 [closed]

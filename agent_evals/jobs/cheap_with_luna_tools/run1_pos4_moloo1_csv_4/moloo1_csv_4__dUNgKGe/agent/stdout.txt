@@ -1,0 +1,1 @@
+Computed the July 2026 fare totals and wrote the grouped results to `/app/answer.json`. The top group is `durham`.

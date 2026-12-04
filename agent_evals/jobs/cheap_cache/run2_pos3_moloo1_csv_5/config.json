@@ -1,0 +1,25 @@
+{
+    "job_name": "run2_pos3_moloo1_csv_5",
+    "jobs_dir": "jobs/cheap_cache",
+    "n_concurrent_trials": 1,
+    "agents": [
+        {
+            "name": "eval_adapters.local:LocalCliAgent",
+            "model_name": "openai/gpt-6-luna",
+            "kwargs": {
+                "agent": "sophia_cache",
+                "package_path": "../590_agents",
+                "env_file": "../590_agents/.env",
+                "registry_dir": "registry/cheap_cache/run2"
+            }
+        }
+    ],
+    "datasets": [
+        {
+            "path": "tasks",
+            "task_names": [
+                "moloo1_csv_5"
+            ]
+        }
+    ]
+}

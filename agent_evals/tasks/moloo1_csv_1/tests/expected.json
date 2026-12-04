@@ -1,0 +1,30 @@
+{
+  "groups": {
+    "central": {
+      "count": 39,
+      "total": 43952.56,
+      "mean": 1126.99
+    },
+    "east": {
+      "count": 32,
+      "total": 38181.11,
+      "mean": 1193.16
+    },
+    "north": {
+      "count": 31,
+      "total": 40347.45,
+      "mean": 1301.53
+    },
+    "south": {
+      "count": 28,
+      "total": 30758.77,
+      "mean": 1098.53
+    },
+    "west": {
+      "count": 29,
+      "total": 27425.56,
+      "mean": 945.71
+    }
+  },
+  "top_group": "central"
+}

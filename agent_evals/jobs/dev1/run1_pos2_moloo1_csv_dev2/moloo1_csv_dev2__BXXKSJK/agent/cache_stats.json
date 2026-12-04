@@ -1,0 +1,11 @@
+{
+  "tools_at_start": [
+    "supplier_purchase_totals"
+  ],
+  "tools_run": [
+    "supplier_purchase_totals"
+  ],
+  "tools_saved": [],
+  "save_rejections": 0,
+  "finished": true
+}

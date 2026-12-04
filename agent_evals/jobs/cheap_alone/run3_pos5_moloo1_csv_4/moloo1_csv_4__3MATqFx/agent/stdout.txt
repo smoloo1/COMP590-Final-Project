@@ -1,0 +1,1 @@
+Computed the fare totals and means and saved the result to `/app/answer.json`. The JSON file was validated; the top group is `durham`.

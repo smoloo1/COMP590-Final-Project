@@ -1,0 +1,3 @@
+Created `/app/answer.json` with the requested city-level fare totals.
+
+Top group: `durham`

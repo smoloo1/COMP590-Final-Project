@@ -1,0 +1,427 @@
+warehouse,ordered,category,line_id,price,notes
+rdu1,2026-11-14,grocery ,L10000,$2077.83,
+rdu1,2026-09-11, APPAREL   ,L10001,"$1,043.11  ",
+rdu1,2026-11-04,  Grocery,L10002, $2409.67  ,"split, see ticket"
+clt1,2026-12-24,  Grocery   ,L10003,"1,998.36  ",
+rdu1,2026-12-02,GARDEN   ,L10004,$766.99  ,rush
+clt1,2026-10-08, Books   ,L10005," 1,603.22",
+rdu2,2026-09-05,Apparel,L10006,1669.53,
+rdu2,2026-09-14,  Books ,L10007,1295.09,rush
+clt1,2026-10-16,  BOOKS ,L10008,$2265.19,n/a
+rdu2,2026-08-19,GROCERY,L10009, 439.47,rush
+rdu1,2026-11-14, Garden ,L10010,,rush
+clt1,2026-10-23,BOOKS,L10011,"2,123.72",
+rdu1,2026-11-05,Apparel   ,L10012,1165.10  ,"follow up, per email"
+clt1,2026-12-10,APPAREL,L10013,$467.13,
+clt1,2026-12-01,  Books,L10014,"$1,435.97  ",approved by manager
+clt1,2026-12-13,GROCERY,L10015," 1,482.27  ",
+clt1,2026-08-23,Toys   ,L10016,$1294.51,
+rdu2,2026-10-23,Apparel,L10017,$550.84,"split, see ticket"
+rdu1,2026-11-26,Toys,L10018,"2,198.19","follow up, per email"
+clt1,2026-12-03, Toys ,L10019, 1263.53,
+rdu2,2026-09-05, Toys,L10020,$39.26,"split, see ticket"
+clt1,2026-10-04,BOOKS,L10021," $1,434.70  ",
+rdu2,2026-09-26, grocery,L10022,123.75,
+rdu1,2026-11-02,ELECTRONICS   ,L10023,885.25,approved by manager
+rdu2,2026-10-20,Garden   ,L10024,"$1,970.77",rush
+rdu1,2026-11-15,Garden   ,L10025,1897.69  ,
+rdu2,2026-09-19,garden   ,L10026, 345.25,"follow up, per email"
+clt1,2026-12-02,electronics ,L10027,"2,133.14",
+clt1,2026-10-29,garden ,L10028," 1,369.43",rush
+clt1,2026-10-09,  TOYS   ,L10029,506.15  ,"split, see ticket"
+rdu2,2026-09-27,Electronics,L10030,1319.34,
+rdu2,2026-10-05,Toys,L10031, $1219.88  ,"follow up, per email"
+clt1,2026-08-18, books,L10032, 1423.88,approved by manager
+clt1,2026-08-19,Books,L10033,"1,049.25  ",n/a
+clt1,2026-12-27,ELECTRONICS ,L10034,433.91,
+rdu1,2026-10-08, TOYS   ,L10035,$2017.16  ,
+rdu1,2026-11-19, Grocery,L10036,39.77,
+rdu1,2026-09-20,Garden,L10037, $429.09  ,
+rdu1,2026-10-13,Electronics,L10038," $2,044.16",n/a
+clt1,2026-10-28, toys,L10039,$757.05,"split, see ticket"
+clt1,2026-10-12,Electronics   ,L10040,"1,587.78  ","follow up, per email"
+rdu2,2026-10-14,Grocery,L10041,$1224.86  ,
+rdu2,2026-10-07,Toys ,L10042,$2150.30,"split, see ticket"
+rdu2,2026-09-24,Electronics,L10043,"2,403.64",
+rdu1,2026-09-14,Garden,L10044,291.02  ,
+rdu1,2026-12-05,Apparel,L10045,$1079.41,
+rdu1,2026-11-08,Garden,L10046, $811.87,approved by manager
+clt1,2026-09-20, ELECTRONICS,L10047,1173.14,
+rdu2,2026-11-29,Toys   ,L10048,1321.29,
+clt1,2026-09-21,  Apparel,L10049,287.70,
+rdu1,2026-10-22,Garden   ,L10050,1605.78,
+clt1,2026-12-13,Apparel,L10051, 1386.05,approved by manager
+rdu1,2026-12-20,  APPAREL,L10052,329.99  ,"follow up, per email"
+clt1,2026-11-05,BOOKS,L10053,1700.27  ,n/a
+clt1,2026-12-19, GARDEN,L10054,788.98,"follow up, per email"
+rdu2,2026-08-23,BOOKS,L10055, $2444.83,rush
+rdu2,2026-11-24,  Toys   ,L10056,773.63,
+rdu2,2026-09-23,Books   ,L10057,$92.67,rush
+rdu2,2026-09-19,Grocery,L10058,,
+clt1,2026-09-15,Books,L10059,1387.27  ,
+rdu2,2026-09-07,ELECTRONICS   ,L10060,1407.96,"split, see ticket"
+rdu2,2026-12-01,Toys,L10061,"$1,237.56",
+rdu1,2026-09-22,  toys ,L10062, 2027.92  ,approved by manager
+rdu1,2026-11-05,Apparel   ,L10012,1165.10  ,"follow up, per email"
+rdu1,2026-10-20, Books   ,L10063,811.60,n/a
+rdu2,2026-11-02,Garden,L10064,$1752.87,approved by manager
+rdu2,2026-12-12,Toys,L10065,1429.68,
+rdu1,2026-11-23, toys   ,L10066,792.43,"split, see ticket"
+rdu1,2026-10-13, garden ,L10067,$1476.53  ,
+clt1,2026-11-14,Electronics,L10068,175.94,n/a
+rdu1,2026-09-05, electronics,L10069,1873.75,
+rdu1,2026-11-26,ELECTRONICS   ,L10070,2137.44,n/a
+rdu2,2026-11-22,books,L10071,1953.55,"split, see ticket"
+clt1,2026-08-20,garden   ,L10072, 1572.83,
+rdu1,2026-11-16, toys,L10073,"1,411.32",approved by manager
+clt1,2026-11-29, Grocery ,L10074,609.72,n/a
+rdu1,2026-12-27,  ELECTRONICS ,L10075,"1,124.80","follow up, per email"
+rdu2,2026-11-19,grocery,L10076, 28.32  ,"follow up, per email"
+rdu1,2026-08-17,Electronics,L10077, 2137.83,rush
+rdu2,2026-12-07,APPAREL,L10078," 1,208.55",n/a
+clt1,2026-10-04,  Electronics,L10079,2477.36,
+rdu2,2026-12-22,Books ,L10080,"$1,378.98",rush
+clt1,2026-09-13,GARDEN   ,L10081,$624.61  ,approved by manager
+rdu1,2026-08-21,books ,L10082,$314.51,"follow up, per email"
+rdu1,2026-10-30,Toys,L10083,$156.13  ,n/a
+clt1,2026-08-17, Electronics   ,L10084,2148.14,
+rdu2,2026-12-30,  apparel   ,L10085,"1,275.86","follow up, per email"
+clt1,2026-09-18,Toys   ,L10086,716.08,"split, see ticket"
+clt1,2026-12-23,electronics   ,L10087, 2049.91  ,
+rdu1,2026-10-22,electronics   ,L10088,2487.45,"split, see ticket"
+rdu1,2026-12-15, garden   ,L10089, $1006.74  ,approved by manager
+clt1,2026-10-16, Grocery,L10090, 717.04,rush
+rdu1,2026-09-18,Toys,L10091,"$2,391.42  ",
+clt1,2026-09-30,Electronics,L10092, 33.74  ,
+clt1,2026-12-08,Garden,L10093,1189.47  ,rush
+rdu1,2026-08-25,electronics,L10094," 1,305.61  ",
+clt1,2026-09-06,Books,L10095,"$1,947.53","split, see ticket"
+rdu2,2026-12-08,  GROCERY ,L10096,1860.51  ,
+rdu1,2026-10-12,  Toys   ,L10097,702.04,
+clt1,2026-09-06, Books ,L10098,2451.14  ,"follow up, per email"
+rdu1,2026-08-23,grocery ,L10099,508.72,
+rdu1,2026-10-06,Electronics,L10100, 530.42,rush
+rdu2,2026-10-30,Toys,L10101, $1575.89,
+clt1,2026-10-16,Garden,L10102, 2089.11,rush
+rdu2,2026-10-20,apparel,L10103," 2,258.77","split, see ticket"
+rdu1,2026-11-22, Apparel,L10104,$1337.72,
+rdu1,2026-09-25, Toys,L10105,"$1,953.80  ",
+rdu2,2026-10-01,Garden,L10106,$2426.73,
+clt1,2026-08-26,grocery ,L10107, 151.39,
+clt1,2026-08-24,  Apparel   ,L10108, 381.16  ,
+rdu2,2026-10-19,  grocery   ,L10109,904.81  ,n/a
+rdu1,2026-11-15,electronics,L10110,"$1,569.26","split, see ticket"
+rdu2,2026-10-06,Garden   ,L10111,"2,430.00  ",
+rdu2,2026-10-15,Toys ,L10112,62.65,
+rdu1,2026-11-05,  Toys,L10113, 1291.40,"split, see ticket"
+rdu2,2026-09-08,Electronics,L10114,$1648.59,rush
+rdu2,2026-09-20,Books   ,L10115,109.93  ,n/a
+clt1,2026-10-25,apparel ,L10116,$1919.22,n/a
+clt1,2026-11-23,Garden,L10117,181.53,
+rdu1,2026-12-17,Books,L10118," $1,637.60  ",
+clt1,2026-08-28, Books,L10119, 559.11,n/a
+rdu1,2026-10-19,Electronics ,L10120,942.95,"follow up, per email"
+rdu1,2026-09-18,toys   ,L10121,130.42,"split, see ticket"
+rdu1,2026-11-18,Toys ,L10122,1290.10,"split, see ticket"
+rdu1,2026-10-05,TOYS,L10123,$217.38,
+clt1,2026-12-03,  Toys,L10124,915.61  ,"follow up, per email"
+clt1,2026-11-15,  toys,L10125,"$2,061.27",rush
+clt1,2026-12-11,ELECTRONICS ,L10126,$781.15  ,"follow up, per email"
+clt1,2026-12-26, toys,L10127, 1670.96,
+rdu1,2026-12-06, Electronics,L10128,970.05,approved by manager
+rdu1,2026-10-02,  toys,L10129,2131.45,n/a
+rdu2,2026-09-20,apparel ,L10130,1426.83  ,"split, see ticket"
+clt1,2026-11-29, Books,L10131, 1324.24,"follow up, per email"
+rdu1,2026-11-05,electronics ,L10132,$2311.60  ,n/a
+rdu1,2026-10-12,Electronics   ,L10133,"1,982.79","follow up, per email"
+rdu2,2026-08-26,BOOKS   ,L10134,"$1,757.07  ",n/a
+rdu1,2026-12-13,Electronics   ,L10135,1603.03,approved by manager
+rdu2,2026-11-26, Apparel,L10136,"1,394.51",n/a
+rdu2,2026-10-17,Toys,L10137,$101.23,"split, see ticket"
+rdu1,2026-08-28,Toys   ,L10138,1544.23  ,
+rdu2,2026-09-01,  Electronics   ,L10139, $1329.87,n/a
+rdu2,2026-12-16, Electronics,L10140, 1560.4  ,
+rdu2,2026-12-27,  BOOKS ,L10141,"$1,857.27",
+clt1,2026-09-04,  APPAREL,L10142,939.69  ,
+rdu1,2026-11-20,apparel ,L10143,$306.55  ,
+clt1,2026-09-08,Garden,L10144,718.22,"follow up, per email"
+clt1,2026-09-10,  Electronics,L10145, 2173.71,rush
+rdu1,2026-12-22,books   ,L10146,1508.52  ,approved by manager
+rdu2,2026-09-28,apparel   ,L10147,1024.94,"split, see ticket"
+clt1,2026-11-02,books,L10148,2360.32,n/a
+clt1,2026-12-08,Electronics,L10149, $840.94,
+clt1,2026-09-15,apparel ,L10150,1985.13,n/a
+rdu1,2026-10-14, grocery,L10151,$1515.33,
+rdu1,2026-08-25,Books,L10152, $713.99,n/a
+rdu2,2026-12-27, Toys,L10153,1718.25  ,"follow up, per email"
+clt1,2026-11-02,books,L10148,2360.32,n/a
+rdu2,2026-09-07,Toys,L10154, 2226.4,n/a
+clt1,2026-10-13,  Electronics   ,L10155, 348.77  ,
+rdu2,2026-11-16,  Electronics   ,L10156, 1851.72  ,
+clt1,2026-11-19,BOOKS ,L10157,"$1,504.16  ",
+rdu2,2026-08-23,BOOKS,L10055, $2444.83,rush
+rdu2,2026-10-02,BOOKS   ,L10158, 1218.21,
+clt1,2026-10-28,Books,L10159, 195.79,approved by manager
+rdu1,2026-12-13, Grocery,L10160,1849.28,
+rdu2,2026-09-13,Apparel   ,L10161,2325.36,rush
+rdu2,2026-10-22,Toys   ,L10162," $1,857.48  ",
+rdu2,2026-12-23,Garden,L10163,526.93  ,rush
+rdu2,2026-12-21,ELECTRONICS,L10164," $1,666.74  ","split, see ticket"
+rdu1,2026-09-25,  Grocery,L10165,42.83  ,rush
+rdu2,2026-11-21,Garden ,L10166, 1352.97,
+clt1,2026-12-20,Books,L10167,211.63,"split, see ticket"
+rdu2,2026-12-28,TOYS ,L10168,2420.66  ,
+clt1,2026-12-28,Garden ,L10169,"1,230.59  ","follow up, per email"
+rdu1,2026-11-11,grocery,L10170,"1,274.42",
+rdu2,2026-12-24,BOOKS,L10171," $2,192.45",
+rdu2,2026-09-05,garden ,L10172,1607.87,rush
+rdu2,2026-12-18,books   ,L10173, 389.84  ,rush
+rdu2,2026-09-10, Garden   ,L10174, 1125.72  ,approved by manager
+rdu1,2026-10-17,GARDEN,L10175,"1,131.57  ","follow up, per email"
+rdu1,2026-12-11, Grocery,L10176, 1565.06,
+clt1,2026-12-10,Apparel,L10177,"2,085.27  ",
+rdu2,2026-08-29,TOYS ,L10178,$1549.45,rush
+rdu2,2026-09-29,Garden ,L10179, $1912.18,"split, see ticket"
+rdu2,2026-11-15, Electronics ,L10180,145.42  ,approved by manager
+rdu2,2026-09-07,garden ,L10181,1008.65,
+rdu2,2026-10-25,Garden,L10182,N/A,approved by manager
+rdu2,2026-12-25,  apparel,L10183, 882.02  ,
+rdu1,2026-09-03,Electronics,L10184,"2,340.97",
+rdu1,2026-12-07,GROCERY,L10185,2023.75,"split, see ticket"
+rdu1,2026-11-01,Books,L10186, 558.84,"split, see ticket"
+rdu2,2026-10-12,Apparel,L10187, 198.91,"follow up, per email"
+rdu1,2026-11-20,  TOYS,L10188,"1,169.55",rush
+rdu2,2026-10-23,  Grocery ,L10189, 1597.95,"split, see ticket"
+clt1,2026-10-15,garden   ,L10190,1354.46,n/a
+rdu2,2026-11-12,Toys ,L10191, 143.27  ,"follow up, per email"
+rdu2,2026-12-09, Electronics,L10192, $184.87  ,
+clt1,2026-12-30, ELECTRONICS,L10193,323.46,approved by manager
+rdu1,2026-08-19, TOYS   ,L10194, 1365.67,approved by manager
+rdu2,2026-10-26,TOYS ,L10195,"1,740.07",approved by manager
+clt1,2026-09-05,apparel,L10196, 1025.67,
+rdu1,2026-11-13,Electronics,L10197, 2171.42,approved by manager
+rdu1,2026-12-11,  books,L10198,1723.44,n/a
+clt1,2026-10-20,toys   ,L10199, 697.55  ,"follow up, per email"
+rdu1,2026-08-18,Grocery   ,L10200,"$1,469.19  ",
+rdu1,2026-10-29,Garden   ,L10201,655.22,"follow up, per email"
+rdu1,2026-11-04,books   ,L10202, 273.18,rush
+rdu2,2026-12-09, Grocery,L10203,$638.89,rush
+rdu1,2026-11-18,BOOKS   ,L10204,N/A,
+rdu2,2026-10-14,Electronics,L10205,314.72  ,"split, see ticket"
+clt1,2026-12-05,Toys ,L10206,,"follow up, per email"
+rdu2,2026-12-05,apparel   ,L10207,N/A,"split, see ticket"
+rdu1,2026-11-02,Electronics   ,L10208,1423.41  ,
+rdu1,2026-10-07,Toys ,L10209, $881.06  ,"follow up, per email"
+rdu2,2026-11-21,Garden,L10210,$1863.33,
+rdu2,2026-12-25,Grocery,L10211, 318.50,"split, see ticket"
+rdu1,2026-10-16, Toys ,L10212," $2,074.73",
+rdu1,2026-09-04,  GARDEN,L10213,687.39,"follow up, per email"
+rdu1,2026-10-01,Apparel,L10214,1318.61  ,approved by manager
+clt1,2026-10-13,  Electronics   ,L10155, 348.77  ,
+rdu2,2026-08-19, Grocery,L10215," 1,413.17",n/a
+clt1,2026-09-28,ELECTRONICS,L10216, $364.43,"split, see ticket"
+rdu2,2026-11-25,apparel,L10217,1936.55,"split, see ticket"
+rdu1,2026-11-27,Grocery ,L10218,N/A,
+rdu1,2026-11-09,Electronics ,L10219,"$1,934.70  ",n/a
+rdu1,2026-10-12,GROCERY,L10220,$629.76  ,
+rdu2,2026-09-27,GARDEN ,L10221, $1856.80  ,"follow up, per email"
+rdu2,2026-11-02,garden ,L10222, 1811.03,
+clt1,2026-10-11,Electronics,L10223,1162.2  ,
+clt1,2026-11-08,GARDEN,L10224, $1036.30,approved by manager
+clt1,2026-09-19,Books ,L10225,N/A,
+clt1,2026-12-25,  Garden,L10226,"$2,201.66",approved by manager
+clt1,2026-12-13,GARDEN ,L10227, 1504.62,"follow up, per email"
+rdu1,2026-12-05,grocery,L10228,389.65,rush
+rdu1,2026-09-27, apparel   ,L10229,273.32,"follow up, per email"
+rdu2,2026-08-30,Electronics,L10230, 807.70  ,"split, see ticket"
+rdu2,2026-10-05,  Garden,L10231,871.51,rush
+clt1,2026-12-12,apparel   ,L10232,"2,459.18",n/a
+rdu1,2026-09-28, ELECTRONICS,L10233,262.17  ,
+rdu2,2026-10-21,books,L10234,$884.76  ,"follow up, per email"
+rdu2,2026-12-14, books   ,L10235,132.42,
+rdu2,2026-10-12,Electronics   ,L10236,"$1,857.28  ",
+clt1,2026-09-22, Apparel ,L10237, 2188.64  ,"split, see ticket"
+clt1,2026-12-02,Garden ,L10238,1678.23  ,rush
+rdu2,2026-09-17,Books   ,L10239,"1,791.97  ",
+rdu2,2026-08-27, TOYS ,L10240,1194.85  ,
+rdu2,2026-12-28,garden   ,L10241,"$1,357.09  ",approved by manager
+rdu1,2026-12-24,  GROCERY ,L10242,$1844.66,
+rdu1,2026-08-29, apparel,L10243,$790.95,n/a
+rdu2,2026-12-23,Garden,L10163,526.93  ,rush
+clt1,2026-10-21,Books,L10244,"$1,226.85",n/a
+rdu2,2026-08-22,ELECTRONICS   ,L10245,$252.78,approved by manager
+rdu1,2026-12-04, electronics   ,L10246,"$2,241.98  ","split, see ticket"
+rdu1,2026-08-19,  GARDEN,L10247,,
+rdu2,2026-11-30,  garden   ,L10248,N/A,
+rdu2,2026-09-05,  Garden ,L10249, $48.95,n/a
+rdu1,2026-11-26,  ELECTRONICS,L10250,"2,469.49  ","follow up, per email"
+clt1,2026-09-13,BOOKS,L10251,1933.09  ,approved by manager
+rdu2,2026-12-04, Books   ,L10252,558.17  ,n/a
+rdu1,2026-09-28,Books,L10253,227.59,rush
+rdu1,2026-11-24,Grocery   ,L10254,$1171.94,approved by manager
+rdu1,2026-09-06,Books,L10255, 31.60,
+rdu1,2026-10-17,APPAREL ,L10256, $522.43,rush
+rdu2,2026-12-26, Garden,L10257, 859.97  ,
+rdu1,2026-10-01, garden,L10258,"2,250.75",n/a
+clt1,2026-11-08,Apparel   ,L10259,$1385.50  ,
+rdu1,2026-11-28,  Apparel   ,L10260, 1044.61  ,rush
+clt1,2026-12-26, toys,L10127, 1670.96,
+rdu1,2026-11-19, Books   ,L10261,$1081.22,n/a
+rdu2,2026-10-25, Grocery,L10262,$1741.04,"split, see ticket"
+rdu2,2026-08-22, GARDEN,L10263,2372.78,
+rdu1,2026-11-29,Grocery   ,L10264, 1105.47  ,n/a
+rdu2,2026-11-24,  Toys   ,L10056,773.63,
+clt1,2026-11-18,Electronics,L10265," $1,786.65",
+rdu1,2026-09-29,Apparel   ,L10266,1574.57,n/a
+clt1,2026-08-28,  Grocery,L10267,817.79,"follow up, per email"
+clt1,2026-09-16,  Grocery,L10268,1981.39,rush
+rdu1,2026-10-22,Electronics   ,L10269, 447.85,approved by manager
+rdu2,2026-09-25,  Books   ,L10270,"$1,662.82",rush
+rdu2,2026-10-02,electronics   ,L10271,2274.68  ,rush
+rdu2,2026-11-24,garden ,L10272,1307.71,n/a
+clt1,2026-12-19,  Books,L10273,$757.28,rush
+rdu2,2026-10-08, ELECTRONICS,L10274," 1,827.61",
+rdu2,2026-10-17,garden   ,L10275,2230.02  ,"split, see ticket"
+rdu1,2026-10-04,Books,L10276, 132.05,
+clt1,2026-11-12,BOOKS ,L10277,,
+rdu2,2026-11-09,Grocery,L10278,1041.65  ,rush
+rdu2,2026-10-08,garden,L10279,548.48  ,rush
+clt1,2026-12-25,Apparel   ,L10280,$469.92,rush
+rdu1,2026-11-29,Books ,L10281,1094.55,
+clt1,2026-10-10,Garden,L10282,"1,011.93  ",approved by manager
+clt1,2026-10-10,Garden,L10282,"1,011.93  ",approved by manager
+rdu2,2026-10-22,Toys   ,L10162," $1,857.48  ",
+rdu1,2026-08-21,  apparel ,L10283,2253.10,rush
+rdu1,2026-09-18,Grocery,L10284,"1,510.97","follow up, per email"
+clt1,2026-08-28,  Grocery   ,L10285,"1,254.71  ",n/a
+rdu2,2026-08-26,Toys ,L10286,1727.63,
+rdu1,2026-10-02,  ELECTRONICS   ,L10287,366.13  ,n/a
+rdu2,2026-11-14,Garden,L10288,$14.98  ,n/a
+rdu1,2026-11-03,grocery ,L10289, 2366.05  ,"follow up, per email"
+rdu1,2026-12-15, BOOKS,L10290, 1792.44  ,
+rdu1,2026-10-12,APPAREL,L10291,1137.74  ,approved by manager
+rdu2,2026-10-27,electronics,L10292,$155.81,
+rdu2,2026-12-25,  grocery   ,L10293,872.65,rush
+clt1,2026-09-23,  TOYS,L10294,2487.05,approved by manager
+rdu1,2026-11-04, grocery   ,L10295,,
+rdu2,2026-08-27,apparel ,L10296,$1704.18,"follow up, per email"
+rdu2,2026-12-22,Grocery ,L10297, 663.06,
+clt1,2026-10-11,Electronics   ,L10298,1740.63,
+clt1,2026-10-23,Books ,L10299,$307.22,rush
+clt1,2026-09-23,  Grocery   ,L10300,2455.70,
+rdu2,2026-10-25,  garden,L10301,504.41,
+rdu2,2026-10-25, Books,L10302, 830.85  ,"follow up, per email"
+rdu2,2026-11-20,electronics,L10303," $1,388.48  ",
+clt1,2026-10-13, Electronics,L10304, 2136.33,n/a
+rdu2,2026-09-19, toys,L10305, 527.84  ,
+rdu1,2026-09-23, toys,L10306,$330.13  ,
+rdu1,2026-11-14,  toys   ,L10307,2349.11  ,rush
+rdu1,2026-11-08,Books,L10308,1064.89,n/a
+rdu1,2026-10-11,Garden   ,L10309, 2412.45,
+rdu1,2026-09-06,BOOKS,L10310, $2398.51,approved by manager
+clt1,2026-11-19,Garden   ,L10311, 1691.96  ,approved by manager
+rdu1,2026-11-25,Apparel,L10312,,"follow up, per email"
+rdu2,2026-10-23,TOYS ,L10313,$493.49,"split, see ticket"
+rdu2,2026-09-20,electronics   ,L10314,1476.52,
+clt1,2026-09-08,Garden,L10144,718.22,"follow up, per email"
+clt1,2026-11-14,Electronics,L10068,175.94,n/a
+clt1,2026-09-09,Garden ,L10315,$196.27  ,n/a
+rdu2,2026-10-28,apparel   ,L10316,N/A,approved by manager
+rdu2,2026-12-10,Toys,L10317,630.66,approved by manager
+rdu1,2026-08-23,apparel   ,L10318, $1617.91,"split, see ticket"
+rdu1,2026-12-27, books,L10319, 1229.41,
+rdu1,2026-10-14, Toys,L10320,1373.90,
+rdu1,2026-12-30,Grocery ,L10321, $194.46,
+rdu2,2026-11-17,TOYS   ,L10322,,"follow up, per email"
+rdu1,2026-12-02,GARDEN,L10323, 90.69,
+rdu1,2026-12-24,Books,L10324,1901.90  ,"follow up, per email"
+rdu2,2026-11-02,garden ,L10222, 1811.03,
+rdu1,2026-09-26, APPAREL,L10325, 192.81  ,rush
+clt1,2026-10-20,Toys,L10326," 2,085.56",
+rdu1,2026-08-21,electronics   ,L10327,2412.59,rush
+rdu2,2026-09-12,GROCERY ,L10328, 1096.02  ,"follow up, per email"
+rdu2,2026-10-20,ELECTRONICS   ,L10329,$237.38,
+clt1,2026-11-26, grocery,L10330,"$1,501.42","split, see ticket"
+clt1,2026-09-03, GROCERY   ,L10331, 745.37  ,approved by manager
+rdu2,2026-10-25, Grocery,L10262,$1741.04,"split, see ticket"
+rdu2,2026-11-11, Grocery   ,L10332,"1,570.97",
+rdu2,2026-10-07, TOYS ,L10333,77.17  ,n/a
+rdu2,2026-08-17,  grocery   ,L10334,$449.53,"follow up, per email"
+rdu2,2026-11-14,  Apparel,L10335, 843.48,approved by manager
+clt1,2026-09-17,Books ,L10336,N/A,
+rdu1,2026-11-15,BOOKS ,L10337,$2452.70,rush
+clt1,2026-10-02,  GROCERY   ,L10338,599.84  ,"split, see ticket"
+clt1,2026-10-31,  books ,L10339,$548.87,"split, see ticket"
+clt1,2026-12-30, ELECTRONICS,L10193,323.46,approved by manager
+clt1,2026-12-29, electronics,L10340," 1,155.84",approved by manager
+rdu2,2026-11-22,Electronics   ,L10341,"$1,021.92",rush
+rdu1,2026-09-05,Grocery   ,L10342, 1387.74,rush
+clt1,2026-10-22,  Apparel   ,L10343, 1127.79,
+clt1,2026-08-21,Electronics,L10344,1104.83,
+rdu1,2026-08-28,  Apparel,L10345, 440.53  ,
+clt1,2026-11-11,Apparel   ,L10346,$1869.88,
+rdu1,2026-09-15,Electronics,L10347, 1992.51  ,
+rdu1,2026-10-07,Books,L10348,603.28,n/a
+clt1,2026-09-17,Books ,L10336,N/A,
+clt1,2026-12-04,  Grocery,L10349,$916.64,
+rdu2,2026-11-14,grocery,L10350,112.46,rush
+clt1,2026-12-07,Books,L10351," 2,152.90",approved by manager
+rdu2,2026-12-04, Books   ,L10252,558.17  ,n/a
+clt1,2026-10-01,Garden,L10352,128.42,rush
+rdu2,2026-12-19,Apparel   ,L10353,312.22,
+rdu1,2026-08-17,GARDEN,L10354,528.38  ,
+rdu2,2026-09-20,electronics   ,L10314,1476.52,
+rdu2,2026-08-31, books   ,L10355, $446.06,approved by manager
+rdu1,2026-10-22,Electronics   ,L10269, 447.85,approved by manager
+clt1,2026-10-27,  ELECTRONICS,L10356,1491.32  ,"follow up, per email"
+clt1,2026-10-22,TOYS,L10357,$775.73  ,n/a
+clt1,2026-12-18, electronics,L10358,"2,474.03",rush
+rdu2,2026-11-04, TOYS   ,L10359,1052.71  ,approved by manager
+clt1,2026-08-28,TOYS,L10360, $580.61  ,n/a
+rdu1,2026-12-12,Electronics,L10361," 1,434.10",approved by manager
+rdu2,2026-11-25,Electronics   ,L10362,137.26  ,
+clt1,2026-12-13,GARDEN ,L10227, 1504.62,"follow up, per email"
+rdu2,2026-09-12, TOYS   ,L10363,906.59,
+rdu1,2026-08-28,  Books,L10364, $727.32,rush
+rdu2,2026-09-04,Garden,L10365,$1661.67,"follow up, per email"
+clt1,2026-12-08,Electronics,L10149, $840.94,
+rdu1,2026-08-25,Garden   ,L10366, $1971.53,"split, see ticket"
+rdu2,2026-10-21,  BOOKS   ,L10367,"$1,454.12",
+clt1,2026-10-05,garden   ,L10368,2301.72  ,
+rdu1,2026-10-16,Apparel   ,L10369, $2316.45,
+rdu2,2026-11-25,Electronics   ,L10362,137.26  ,
+rdu1,2026-12-02,TOYS ,L10370,580.64,
+rdu2,2026-10-19, APPAREL,L10371, 1160.40  ,
+clt1,2026-10-10,Garden ,L10372,2218.28,n/a
+rdu1,2026-11-18,BOOKS ,L10373,720.16  ,
+clt1,2026-12-08, APPAREL   ,L10374, $497.51,rush
+rdu1,2026-11-01,electronics   ,L10375,,
+rdu1,2026-10-26,Apparel,L10376,"$2,221.50  ",n/a
+clt1,2026-12-04,  Grocery,L10349,$916.64,
+rdu2,2026-10-04,GARDEN   ,L10377, 1817.49,n/a
+rdu2,2026-09-14,GROCERY   ,L10378, $1613.59,
+rdu1,2026-10-19,toys,L10379,$33.81,
+rdu2,2026-12-10, apparel ,L10380," $1,755.65",rush
+rdu2,2026-11-20,APPAREL,L10381,198.34,
+rdu1,2026-11-30,  Toys,L10382, 363.66  ,
+rdu2,2026-09-30,electronics ,L10383,1660.71,approved by manager
+rdu2,2026-10-17, apparel   ,L10384,$2325.19,rush
+clt1,2026-09-07,books,L10385,"$1,623.73  ",approved by manager
+rdu1,2026-08-27,ELECTRONICS,L10386,$134.29  ,approved by manager
+rdu1,2026-12-18,Apparel ,L10387,2034.21,
+rdu1,2026-09-01,Books,L10388, 1774.23,"follow up, per email"
+clt1,2026-12-12, apparel,L10389, $1549.20,approved by manager
+rdu1,2026-11-27,  Apparel,L10390,,"follow up, per email"
+rdu1,2026-09-23, toys,L10306,$330.13  ,
+rdu1,2026-10-07,  books,L10391, 2471.03,"follow up, per email"
+clt1,2026-08-28,garden,L10392,1247.99  ,
+rdu2,2026-12-13,  Apparel,L10393,$149.37,n/a
+clt1,2026-12-06,  Books,L10394,"$1,463.33",
+rdu2,2026-10-24,GARDEN,L10395,1725.47,"follow up, per email"
+rdu1,2026-12-18,Apparel ,L10387,2034.21,
+clt1,2026-08-28,garden,L10392,1247.99  ,
+rdu1,2026-10-09,  books ,L10396, 77.21,"follow up, per email"
+clt1,2026-08-27,  Books,L10397,918.43,approved by manager
+clt1,2026-08-26, Electronics,L10398, 1667.74,approved by manager
+clt1,2026-09-13,GARDEN   ,L10081,$624.61  ,approved by manager
+rdu2,2026-11-16,Books,L10399,2186.58,rush

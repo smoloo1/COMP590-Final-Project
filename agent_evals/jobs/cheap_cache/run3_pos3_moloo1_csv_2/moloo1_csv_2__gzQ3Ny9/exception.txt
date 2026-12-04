@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/Users/sophiamoloo/Desktop/AI_engineering/agent_evals/.venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 500, in run
+    await self._run()
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/sophiamoloo/Desktop/AI_engineering/agent_evals/.venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1876, in _stop_agent_environment
+    await asyncio.shield(
+          ^^^^^^^^^^^^^^^
+  File "/Users/sophiamoloo/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 898, in shield
+    inner = ensure_future(arg)
+            ^^^^^^^^^^^^^^^^^^
+  File "/Users/sophiamoloo/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/asyncio/tasks.py", line 693, in ensure_future
+    loop = events.get_event_loop()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sophiamoloo/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/asyncio/events.py", line 702, in get_event_loop
+    raise RuntimeError('There is no current event loop in thread %r.'
+RuntimeError: There is no current event loop in thread 'MainThread'.

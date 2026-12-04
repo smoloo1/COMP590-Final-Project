@@ -1,0 +1,1 @@
+Computed and verified the results in `/app/answer.json`. The campaign with the largest total is `library`.

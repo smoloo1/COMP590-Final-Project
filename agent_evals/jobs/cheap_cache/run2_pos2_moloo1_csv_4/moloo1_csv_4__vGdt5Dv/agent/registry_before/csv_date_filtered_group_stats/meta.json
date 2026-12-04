@@ -1,0 +1,7 @@
+{
+  "name": "csv_date_filtered_group_stats",
+  "description": "Deduplicate CSV records, filter them by an inclusive date range, and write grouped count, total, mean, and top-group statistics as JSON.",
+  "usage": "python csv_date_filtered_group_stats.py --input /app/data/donations.csv --output /app/answer.json --group-column campaign --date-column received --value-column gift_amount --dedupe-column gift_id --start-date 2025-09-01 --end-date 2025-12-31",
+  "revision": 1,
+  "saved_at": "2026-12-03T17:47:46+00:00"
+}

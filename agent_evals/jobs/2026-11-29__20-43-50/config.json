@@ -1,0 +1,11 @@
+{
+    "job_name": "2026-11-29__20-43-50",
+    "datasets": [
+        {
+            "path": "tasks",
+            "task_names": [
+                "moloo1_csv_*"
+            ]
+        }
+    ]
+}

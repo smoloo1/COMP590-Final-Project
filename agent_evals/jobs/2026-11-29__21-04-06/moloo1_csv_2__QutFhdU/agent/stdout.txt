@@ -1,0 +1,1 @@
+Created `/app/answer.json` with the requested department expense totals and summary. The top group is `legal`.

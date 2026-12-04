@@ -1,0 +1,7 @@
+{
+  "name": "csv_group_date_totals",
+  "description": "Filter a CSV by an inclusive date range, clean numeric and text fields, deduplicate records, and write grouped count/total/mean JSON.",
+  "usage": "python tool.py --input /app/data/sales.csv --output /app/answer.json --group-column region --value-column revenue --date-column order_date --id-column order_id --start-date 2026-01-01 --end-date 2026-03-31",
+  "revision": 1,
+  "saved_at": "2026-12-03T16:34:19+00:00"
+}

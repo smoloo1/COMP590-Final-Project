@@ -1,0 +1,1 @@
+Wrote `/app/answer.json` with the category totals and means. The category with the largest total is `garden`.

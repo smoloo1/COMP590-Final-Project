@@ -1,0 +1,24 @@
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__8a338aa1fb107204c1a8958010fb5f8b: docker inspect returned 1
+Collecting main service artifacts
+Skipping image OS validation for hb__a029104854d31a9411ac1963ec9957b4: docker inspect returned 1
+Skipping image OS validation for hb__c55c8678263bd147c1c5654e41daa14d: docker inspect returned 1
+Skipping image OS validation for hb__85b8c58d69e8b6e7b59e052ed2b99783: docker inspect returned 1
+Collecting main service artifacts
+Collecting main service artifacts
+Collecting main service artifacts
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__9ef78c30f46d7ed8c87d41079e43a43d: docker inspect returned 1
+Collecting main service artifacts
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Agent 'oracle' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__a500c0ede5114322b4ceea11a72ac8a6: docker inspect returned 1
+Skipping image OS validation for hb__7b3523d9b7fdc778c7250f9de971f6fe: docker inspect returned 1
+Skipping image OS validation for hb__8c7cbd47da2715fcaaffad8bda284c7c: docker inspect returned 1
+Collecting main service artifacts
+Collecting main service artifacts
+Collecting main service artifacts

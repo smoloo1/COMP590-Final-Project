@@ -1,0 +1,97 @@
+# road distances in miles between towns
+# format: node - node : weight
+
+ T34-T24:  10
+ T16 - T19 :   1   [closed]
+  T32   -T38   : 27
+ T18   - T12 : 4  # survey data
+  T37-  T14   :  12
+ T10 -  T17   : 12
+ T04-   T32 : 9
+   T43 -   T20  :   10
+ T38- T20  : 12
+ T38   -   T22  :   14
+T26   -   T15:20
+ T03 -T14 : 12  # verify weight
+ T36   - T17 :4
+T37 - T28 :  15
+ T15 - T26 :  23
+ T34  - T17   : 4
+   T19 - T01: 8  # legacy
+   T40 -   T37 :  4
+   T38   - T32:  20
+ T40  - T31 :  10
+ T03  - T35 :  6
+   T12 - T17 :10
+ T06- T19 : 11
+T06 -   T24: 17
+  T06 -T02:   8
+ T22 - T04 :   15
+  T07 - T24  :  19  # checked 2026-03
+# survey data
+ T16   - T08 : 17
+   T42 -   T04   :   20  # verify weight
+  T27 -   T21  : 14
+T12 - T20   : 15
+ T16- T10  : 3    [closed]
+T16- T20:3   [closed]
+   T30   -T22   : 17
+ T16 -   T13 :   1  [closed]
+
+ T19  - T03 : 17  # survey data
+T38 -  T43 : 9  # survey data
+  T05 -   T21  : 20
+  T27 -  T21 :23
+T15 - T02 :   15
+ T23   -  T42 : 1 [closed]  # survey data
+ T03   - T20 : 17  # survey data
+ T31-T04 :  10
+
+ T16 -  T39: 9
+T35 - T03  :5  # checked 2026-03
+  T26 -  T08  :2  [closed]
+T43 - T11 :  13
+ T40 -T12 :   15
+  T13 - T35   :   5
+ T20 -  T36  : 16
+ T29   -   T25 :   17
+  T26  -  T25   : 2 [closed]
+ T12 - T32 :   19  # survey data
+T26 -T29   : 12  # checked 2026-03
+ T06 -   T25 :18
+ T32  -   T07 :3  [closed]
+ T30   -T12: 9
+T18  -  T11 : 4  # checked 2026-03
+ T20-   T41   : 6  # legacy
+ T30 -T43  :   19
+   T38 -T19 : 16
+  T12  - T40  :  24  # checked 2026-03
+ T04 -   T34 : 8
+
+  T29   -T34 :6
+  T04 - T31: 9
+  T14 - T20 : 3   [closed]
+T25- T06  :   27
+ T28 -  T03 : 20
+ T36 - T26 : 22
+ T34 - T33: 12
+T08 -T15 : 18
+ T40 -   T31:20
+ T38 - T43 : 12
+  T31  -T14   :10
+ T17 - T10: 10
+T24   - T03   :  8
+ T14 -T33   : 10
+ T40-  T04 :   11
+T43  - T07 : 17
+ T15 -   T12   :  12
+ T26   - T36   : 20
+   T11 -   T33  : 9
+ T23 -  T20 :5
+ T11 -T09 : 4
+   T07 -  T08 : 18
+ T15 -T12: 22
+ T30 - T10   :   1   [closed]
+T19 - T15  :5  # verify weight
+
+ T31  - T14 :14

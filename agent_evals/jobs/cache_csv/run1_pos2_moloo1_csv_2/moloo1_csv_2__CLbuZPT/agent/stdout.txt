@@ -1,0 +1,1 @@
+Created `/app/answer.json` with department expense counts, totals, means, and the top department for the specified date range.

@@ -1,0 +1,1 @@
+Created and validated `/app/answer.json`. The department with the largest total is `legal`.

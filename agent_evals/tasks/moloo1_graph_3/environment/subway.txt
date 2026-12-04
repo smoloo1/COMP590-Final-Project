@@ -1,0 +1,87 @@
+# travel times in minutes between subway stations
+# format: node - node : weight
+
+   S02-  S38 :  20  # verify weight
+S29   -  S33 :  19
+   S38 -S13:   9
+
+ S13 -   S11 :   1  [closed]
+   S23 -S33 : 2  [closed]
+   S36- S27 : 4
+  S23 - S38  : 14
+ S38   -S10 :  5
+   S24 -S10:27
+ S04 - S33 :   9
+S29- S17: 27
+ S30  - S29 : 6
+   S04 - S33: 4
+  S18 - S21 :  7  # survey data
+ S27  - S05   :17
+   S35  - S36 :5
+ S05  - S16: 10
+ S24 - S03  : 2    [closed]
+  S05   -S28   :  9
+ S16   -   S07 : 5
+  S04 - S17:  17
+S32 -  S26 :14
+ S03 - S28: 14
+ S11 - S25: 18  # verify weight
+ S03 - S06 : 30
+ S13 -  S18: 9
+ S22 -   S01: 11
+ S29 - S38 : 21
+   S25 -  S12 :   15
+  S03 -  S02 : 14
+S37  -S36 :11
+S15 -S02: 17
+ S21  -S20  :   7
+ S02- S27  : 12
+  S10 -   S24 : 17
+  S07 - S22 : 20
+ S03 - S09 :  11  # verify weight
+S36- S01: 6
+S05 -  S26 :  16
+ S01 -  S35 :  1   [closed]
+ S21 - S16 :14
+   S15 - S21 :   12  # legacy
+ S05  - S27   : 15
+ S33-S29:   23
+ S22 - S17 : 10
+ S32 - S24 :   18  # legacy
+S01   - S31 :   11  # survey data
+ S31 - S23 : 21
+   S32 -   S02   : 16
+  S19-   S21: 21
+ S22 -  S03 :   8
+ S14   -  S39 : 11
+ S06  -   S15   :  1  [closed]
+ S31 - S23: 13  # legacy
+ S20 -S38:   4
+   S06   - S03: 20
+# legacy
+ S36 -S12 :  10  # survey data
+ S32   -  S10 : 8  # legacy
+  S15-S08   : 1  [closed]
+S25  - S13 :   11  # verify weight
+ S14-  S34: 6
+ S35 -S19 :   15
+ S03-S33 : 3 [closed]
+  S11 -   S18: 20  # legacy
+  S12  - S32  :  15  # survey data
+   S22-S02 :  2  [closed]
+ S29 -S38 : 14
+ S15   - S33   : 4
+   S02 -S27 :   22
+  S24 - S32 :  21
+ S09 - S20  : 2  [closed]
+ S21 - S36   :8
+   S20 -S19 : 15
+ S11  -S05  :  17
+ S17 - S29 :  20
+   S18 -S08 : 12
+ S10 - S32 :  12
+
+ S21  - S19   :   12
+ S06 - S02 : 12
+ S36 -   S13:14
+

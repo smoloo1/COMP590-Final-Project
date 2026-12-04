@@ -1,0 +1,11 @@
+{
+  "tools_at_start": [
+    "csv_grouped_sales_summary"
+  ],
+  "tools_run": [
+    "csv_grouped_sales_summary"
+  ],
+  "tools_saved": [],
+  "save_rejections": 0,
+  "finished": true
+}

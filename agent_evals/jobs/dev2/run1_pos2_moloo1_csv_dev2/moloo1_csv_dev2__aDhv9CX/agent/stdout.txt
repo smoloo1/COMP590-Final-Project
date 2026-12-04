@@ -1,0 +1,1 @@
+Created `/app/answer.json` with refund counts, totals, means, and the top group. The store with the largest total is `"campus"`.

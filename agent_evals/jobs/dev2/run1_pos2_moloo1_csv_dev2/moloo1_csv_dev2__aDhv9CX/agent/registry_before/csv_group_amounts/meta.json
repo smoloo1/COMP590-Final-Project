@@ -1,0 +1,7 @@
+{
+  "name": "csv_group_amounts",
+  "description": "Deduplicate CSV records, filter by date, clean monetary and grouping fields, and write grouped count/total/mean JSON.",
+  "usage": "python tool.py --input /app/data/purchases.csv --output /app/answer.json --date-column purchase_date --amount-column amount --group-column supplier --id-column purchase_id --start-date 2026-02-01 --end-date 2026-02-28",
+  "revision": 1,
+  "saved_at": "2026-12-03T16:30:10+00:00"
+}

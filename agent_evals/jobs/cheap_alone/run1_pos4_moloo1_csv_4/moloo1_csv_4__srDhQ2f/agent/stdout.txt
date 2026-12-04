@@ -1,0 +1,1 @@
+Computed the July 2026 fare totals and means, deduplicating by `trip_id` and applying the requested cleaning rules. Wrote and verified the result at `/app/answer.json`; the top group is `durham`.

@@ -1,0 +1,7 @@
+{
+  "name": "csv_group_amounts",
+  "description": "Filter, deduplicate, normalize, and aggregate monetary records from a CSV by group.",
+  "usage": "python tool.py --input /app/data/donations.csv --output /app/answer.json --group-column campaign --amount-column gift_amount --date-column received --id-column gift_id --start-date 2025-09-01 --end-date 2025-12-31",
+  "revision": 1,
+  "saved_at": "2026-12-03T16:37:18+00:00"
+}

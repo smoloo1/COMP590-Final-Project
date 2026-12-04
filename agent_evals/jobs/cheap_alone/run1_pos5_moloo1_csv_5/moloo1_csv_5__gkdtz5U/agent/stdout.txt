@@ -1,0 +1,1 @@
+Wrote and validated `/app/answer.json`. It contains six category groups; **garden** has the largest total.

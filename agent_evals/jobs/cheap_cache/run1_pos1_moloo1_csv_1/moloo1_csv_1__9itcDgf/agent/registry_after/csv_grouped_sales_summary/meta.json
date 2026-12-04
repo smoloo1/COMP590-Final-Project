@@ -1,0 +1,7 @@
+{
+  "name": "csv_grouped_sales_summary",
+  "description": "Clean and deduplicate CSV records, filter by an inclusive date range, and write grouped count, sum, and mean summaries as JSON.",
+  "usage": "python csv_grouped_sales_summary.py --input /app/data/sales.csv --output /app/answer.json --group-column region --value-column revenue --date-column order_date --start-date 2026-01-01 --end-date 2026-03-31 --dedupe-column order_id --normalize-group-case lower --currency-clean --missing-values '' N/A --top-group",
+  "revision": 1,
+  "saved_at": "2026-12-03T17:44:22+00:00"
+}

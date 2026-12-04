@@ -1,0 +1,1 @@
+Wrote the cleaned, deduplicated category totals to `/app/answer.json` and verified it is valid JSON. The top group is `garden`.

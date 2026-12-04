@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "tasks/moloo1_graph_3",
+        "source": "tasks"
+    },
+    "trial_name": "moloo1_graph_3__DE2pGks",
+    "trials_dir": "jobs/2026-12-03__11-17-13",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "af844554-da76-4ca2-8f6b-178666df345b"
+}

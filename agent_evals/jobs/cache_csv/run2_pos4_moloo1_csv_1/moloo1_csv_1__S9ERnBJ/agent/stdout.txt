@@ -1,0 +1,1 @@
+Created `/app/answer.json` with regional counts, revenue totals, means, and the top group. The top group is `"central"`.

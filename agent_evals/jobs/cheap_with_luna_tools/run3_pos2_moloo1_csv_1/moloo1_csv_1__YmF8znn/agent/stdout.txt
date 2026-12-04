@@ -1,0 +1,1 @@
+Computed and verified the regional sales totals in `/app/answer.json`. The top group is `central`.

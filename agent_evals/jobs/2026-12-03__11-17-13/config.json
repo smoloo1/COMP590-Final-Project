@@ -1,0 +1,16 @@
+{
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "datasets": [
+        {
+            "path": "tasks",
+            "task_names": [
+                "moloo1_graph_*",
+                "moloo1_csv_dev2"
+            ]
+        }
+    ]
+}

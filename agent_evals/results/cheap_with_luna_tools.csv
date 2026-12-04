@@ -1,0 +1,16 @@
+job,task,agent,model,started,success,input_tokens,output_tokens,agent_seconds,turns,hit_cap,tools,inline,error,cached_tokens,run,position,registry_at_start,saved,reused,cost
+run1_pos1_moloo1_csv_1,moloo1_csv_1,sophia_cache,gpt-6-luna,2026-12-03T17:33:31.579726Z,1.0,3334,259,6.7,3,False,0,0,,1077,1,1,1,0,1,0.00036597
+run1_pos2_moloo1_csv_2,moloo1_csv_2,sophia_cache,gpt-6-luna,2026-12-03T17:34:05.811071Z,1.0,3528,281,7.7,3,False,0,0,,1172,1,2,1,0,1,0.00038782000000000004
+run1_pos3_moloo1_csv_3,moloo1_csv_3,sophia_cache,gpt-6-luna,2026-12-03T17:34:41.586241Z,1.0,7908,536,12.6,6,False,0,1,,4225,1,3,1,0,1,0.00067855
+run1_pos4_moloo1_csv_4,moloo1_csv_4,sophia_cache,gpt-6-luna,2026-12-03T17:35:24.621586Z,1.0,3326,365,8.8,3,False,0,0,,1092,1,4,1,0,1,0.00041682
+run1_pos5_moloo1_csv_5,moloo1_csv_5,sophia_cache,gpt-6-luna,2026-12-03T17:36:00.078362Z,1.0,5283,480,13.9,4,False,0,1,,1549,1,5,1,0,1,0.0006288900000000001
+run2_pos1_moloo1_csv_3,moloo1_csv_3,sophia_cache,gpt-6-luna,2026-12-03T17:36:48.559216Z,1.0,4480,294,6.5,3,False,0,0,,1658,2,1,1,0,1,0.00044577999999999995
+run2_pos2_moloo1_csv_4,moloo1_csv_4,sophia_cache,gpt-6-luna,2026-12-03T17:37:26.677026Z,1.0,4286,236,7.1,4,False,0,0,,1091,2,2,1,0,1,0.00044841000000000005
+run2_pos3_moloo1_csv_5,moloo1_csv_5,sophia_cache,gpt-6-luna,2026-12-03T17:38:05.741293Z,1.0,6511,494,11.4,4,False,0,1,,3483,2,3,1,0,1,0.00058463
+run2_pos4_moloo1_csv_1,moloo1_csv_1,sophia_cache,gpt-6-luna,2026-12-03T17:38:43.177886Z,1.0,3594,336,7.4,3,False,0,0,,1220,2,4,1,0,1,0.0004176
+run2_pos5_moloo1_csv_2,moloo1_csv_2,sophia_cache,gpt-6-luna,2026-12-03T17:39:17.229198Z,1.0,6984,361,9.4,5,False,0,0,,3026,2,5,1,0,1,0.0006065599999999999
+run3_pos1_moloo1_csv_5,moloo1_csv_5,sophia_cache,gpt-6-luna,2026-12-03T17:39:53.658817Z,1.0,4221,171,7.6,4,False,0,0,,1079,3,1,1,0,1,0.00041049000000000006
+run3_pos2_moloo1_csv_1,moloo1_csv_1,sophia_cache,gpt-6-luna,2026-12-03T17:40:47.092144Z,1.0,6542,526,14.8,5,False,0,1,,3847,3,2,1,0,1,0.0005709700000000001
+run3_pos3_moloo1_csv_2,moloo1_csv_2,sophia_cache,gpt-6-luna,2026-12-03T17:41:35.565856Z,1.0,5255,547,11.2,4,False,0,1,,2617,3,3,1,0,1,0.00056347
+run3_pos4_moloo1_csv_3,moloo1_csv_3,sophia_cache,gpt-6-luna,2026-12-03T17:42:24.845244Z,1.0,4277,266,7.4,4,False,0,0,,1117,3,4,1,0,1,0.00046017000000000003
+run3_pos5_moloo1_csv_4,moloo1_csv_4,sophia_cache,gpt-6-luna,2026-12-03T17:43:01.482126Z,1.0,5075,443,10.9,4,False,0,1,,2542,3,5,1,0,1,0.00050022

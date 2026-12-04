@@ -1,0 +1,35 @@
+{
+  "groups": {
+    "apparel": {
+      "count": 16,
+      "total": 22321.81,
+      "mean": 1395.11
+    },
+    "books": {
+      "count": 23,
+      "total": 26598.87,
+      "mean": 1156.47
+    },
+    "electronics": {
+      "count": 28,
+      "total": 37030.62,
+      "mean": 1322.52
+    },
+    "garden": {
+      "count": 28,
+      "total": 41855.27,
+      "mean": 1494.83
+    },
+    "grocery": {
+      "count": 15,
+      "total": 19783.68,
+      "mean": 1318.91
+    },
+    "toys": {
+      "count": 28,
+      "total": 30585.62,
+      "mean": 1092.34
+    }
+  },
+  "top_group": "garden"
+}

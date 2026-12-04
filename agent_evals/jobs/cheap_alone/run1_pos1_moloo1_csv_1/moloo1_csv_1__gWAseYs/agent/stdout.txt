@@ -1,0 +1,1 @@
+Computed the regional totals and saved the result to `/app/answer.json`. The file is valid JSON; `central` has the largest total.

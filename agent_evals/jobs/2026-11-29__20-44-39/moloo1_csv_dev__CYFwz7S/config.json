@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "tasks/moloo1_csv_dev",
+        "source": "tasks"
+    },
+    "trial_name": "moloo1_csv_dev__CYFwz7S",
+    "trials_dir": "jobs/2026-11-29__20-44-39",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "a56e2ead-3fcd-4332-b755-f24695b97640"
+}

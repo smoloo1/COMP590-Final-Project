@@ -1,0 +1,1 @@
+Created `/app/answer.json` with the requested category counts, totals, means, and top group. The top group is `garden`.

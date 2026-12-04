@@ -1,0 +1,55 @@
+{
+    "id": "7ff79dcc-85ee-4db7-bffd-795a3a5c4cad",
+    "started_at": "2026-11-29T21:04:06.756546",
+    "updated_at": "2026-11-29T21:11:55.391402",
+    "finished_at": "2026-11-29T21:11:55.391402",
+    "n_total_trials": 15,
+    "stats": {
+        "n_completed_trials": 15,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "local-cli-agent__gpt-5.6-luna__tasks": {
+                "n_trials": 15,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 1.0
+                    }
+                ],
+                "pass_at_k": {
+                    "2": 1.0
+                },
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "moloo1_csv_1__NsBNGhs",
+                            "moloo1_csv_2__SjL7gut",
+                            "moloo1_csv_3__KaLTLTD",
+                            "moloo1_csv_4__HDnLiti",
+                            "moloo1_csv_5__JqwmgLR",
+                            "moloo1_csv_1__UH4nEof",
+                            "moloo1_csv_2__QutFhdU",
+                            "moloo1_csv_3__HssRHiK",
+                            "moloo1_csv_4__AU7D73Y",
+                            "moloo1_csv_5__XomNJBh",
+                            "moloo1_csv_1__59SqC8b",
+                            "moloo1_csv_2__Y68M7nT",
+                            "moloo1_csv_3__S8VcoZn",
+                            "moloo1_csv_4__qscLDLm",
+                            "moloo1_csv_5__NWgGZ72"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 83891,
+        "n_cache_tokens": 26010,
+        "n_output_tokens": 14869,
+        "cost_usd": null
+    }
+}

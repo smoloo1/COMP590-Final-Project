@@ -1,0 +1,43 @@
+{
+    "id": "e3aefb57-fe26-485a-934b-e1fa7aa813a0",
+    "started_at": "2026-12-03T12:06:35.922689",
+    "updated_at": "2026-12-03T12:07:20.836775",
+    "finished_at": "2026-12-03T12:07:20.836775",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 1,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "local-cli-agent__gpt-5.6-terra__tasks": {
+                "n_trials": 1,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "moloo1_csv_5__Kc5EhsT"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "NonZeroAgentExitCodeError": [
+                        "moloo1_csv_5__Kc5EhsT"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 681,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 86,
+        "cost_usd": null
+    }
+}

@@ -1,0 +1,6 @@
+sophia_cache frozen 2026-12-03 11:33 EST after dev runs dev1, dev2
+0b963de6048c9d3e22169790e0695b33d554064662c7997cee3931bfb98ac72f  590_agents/src/agents590/sophia_cache/__init__.py
+90efbc197688b484535590cc1ba2c9d25893537bc14750a599b2b5f373c9c561  590_agents/src/agents590/sophia_cache/registry.py
+ee0688bf0ae97ede3a8937c7bf6273bff2d83c2f2fe60af2ef7ebee2b2a3e82a  590_agents/src/agents590/sophia/__init__.py
+6b6923c30ceaa4ff1d3f32dbccc9db09f8a51dd96ca739a297db7d7fa5580cb3  590_agents/src/agents590/sophia/skills.py
+ff3d731057d7ee952443ea329810fc3141d91f6de50da2b8b0e83ff1b0ce9a5c  agent_evals/src/eval_adapters/local.py

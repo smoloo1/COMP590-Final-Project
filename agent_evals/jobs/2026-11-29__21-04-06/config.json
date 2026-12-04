@@ -1,0 +1,23 @@
+{
+    "n_attempts": 3,
+    "n_concurrent_trials": 1,
+    "agents": [
+        {
+            "name": "eval_adapters.local:LocalCliAgent",
+            "model_name": "openai/gpt-5.6-luna",
+            "kwargs": {
+                "agent": "sophia",
+                "package_path": "../590_agents",
+                "env_file": "../590_agents/.env"
+            }
+        }
+    ],
+    "datasets": [
+        {
+            "path": "tasks",
+            "task_names": [
+                "moloo1_csv_[1-5]"
+            ]
+        }
+    ]
+}

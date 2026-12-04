@@ -1,0 +1,60 @@
+# walking distances between aisle junctions in a warehouse
+# format: node - node : weight
+
+ A08  -  A02 : 16
+ A10 -A24 :  3  [closed]
+ A27-A16 : 14
+ A28  -A16 : 20
+ A09   -A23 : 6
+   A12- A13   : 2  [closed]
+   A01   -  A07:   19
+ A05- A02  :7
+ A07 -   A06  :6
+ A07 -   A05 : 12  # verify weight
+  A20 -   A01: 2   [closed]  # verify weight
+  A21- A01 : 4  # verify weight
+  A24 - A23 : 16
+ A14 -   A19:2    [closed]
+ A05 -  A26  :  7
+ A27 - A13  : 7
+  A04- A11 :   27
+   A06  -  A17 : 14
+   A09 - A16   : 7
+ A17 -   A18 :19
+ A15  -  A07 :6  # verify weight
+   A24  -A15 :  4
+ A15   -   A12 :  5
+ A07   -  A03:  27  # legacy
+ A24 - A27  : 20
+ A18 - A22  :  15
+ A06   - A23 :18
+A20  -   A24 :15
+ A24 - A19 : 14  # verify weight
+ A05 - A17 : 18
+A21 - A14   : 3  [closed]
+  A08 - A23 : 16
+  A13  -  A22:   4
+  A18 -A08:   19
+   A27-  A14   :10
+  A29  -  A02 : 9
+ A12 -   A07  : 9  # verify weight
+ A14-   A27:  19
+   A17  - A16   : 6
+   A06 -   A23   : 9  # checked 2026-03
+ A22 - A18: 14
+ A04 - A11 : 18
+A06  -   A03   :  6
+ A07  - A03 :   19
+   A08- A02 : 25
+ A29 -  A13: 3  [closed]
+  A25 -   A04:10  # survey data
+  A14   -A02 : 9
+A03 -   A13  : 10
+   A15  - A28: 16
+ A10 - A22:  14  # survey data
+ A07   -  A10 :5  # checked 2026-03
+   A09-  A01  :8
+ A15  - A19 : 6
+ A08 - A23: 8
+ A10 - A22: 10
+A26 - A13   : 9

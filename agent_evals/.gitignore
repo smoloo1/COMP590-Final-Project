@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Local credentials and evaluation output
+.env
+.env.*
+!.env.example
+# jobs/ is committed in this project: it holds the Harbor results of every
+# experiment run (see the top-level README). Delete scratch runs before committing.
+.harbor/
+.DS_Store

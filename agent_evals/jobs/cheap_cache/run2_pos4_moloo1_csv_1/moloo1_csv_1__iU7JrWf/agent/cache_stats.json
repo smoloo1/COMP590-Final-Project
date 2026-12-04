@@ -1,0 +1,11 @@
+{
+  "tools_at_start": [
+    "csv_date_filtered_group_stats"
+  ],
+  "tools_run": [
+    "csv_date_filtered_group_stats"
+  ],
+  "tools_saved": [],
+  "save_rejections": 0,
+  "finished": true
+}

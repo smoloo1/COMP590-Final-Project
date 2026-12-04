@@ -1,0 +1,1 @@
+Wrote the regional sales summary to `/app/answer.json`. The group with the largest total is `central`.

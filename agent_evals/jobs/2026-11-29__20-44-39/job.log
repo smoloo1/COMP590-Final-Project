@@ -1,0 +1,18 @@
+Agent 'nop' does not declare an options_model; leftover kwargs are ignored
+Agent 'nop' does not declare an options_model; leftover kwargs are ignored
+Agent 'nop' does not declare an options_model; leftover kwargs are ignored
+Agent 'nop' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__57000c2ad73ec42552faab758585e12e: docker inspect returned 1
+Skipping image OS validation for hb__ecf592994548154058197afc122c1478: docker inspect returned 1
+Skipping image OS validation for hb__51ca501db6d503557a75ff6a27b6e9b1: docker inspect returned 1
+Skipping image OS validation for hb__69636908d9d5dbaf466e72f334afa581: docker inspect returned 1
+Collecting main service artifacts
+Collecting main service artifacts
+Collecting main service artifacts
+Collecting main service artifacts
+Agent 'nop' does not declare an options_model; leftover kwargs are ignored
+Agent 'nop' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__1232590215ed4e3abf9c248aa88bfd99: docker inspect returned 1
+Skipping image OS validation for hb__0524d8485f8f66abcf46583067a211a8: docker inspect returned 1
+Collecting main service artifacts
+Collecting main service artifacts

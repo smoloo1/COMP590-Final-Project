@@ -1,0 +1,35 @@
+{
+  "groups": {
+    "engineering": {
+      "count": 34,
+      "total": 43950.78,
+      "mean": 1292.67
+    },
+    "finance": {
+      "count": 33,
+      "total": 42831.91,
+      "mean": 1297.94
+    },
+    "legal": {
+      "count": 33,
+      "total": 44492.01,
+      "mean": 1348.24
+    },
+    "marketing": {
+      "count": 25,
+      "total": 30427.54,
+      "mean": 1217.1
+    },
+    "sales": {
+      "count": 22,
+      "total": 27331.28,
+      "mean": 1242.33
+    },
+    "support": {
+      "count": 24,
+      "total": 33446.73,
+      "mean": 1393.61
+    }
+  },
+  "top_group": "legal"
+}

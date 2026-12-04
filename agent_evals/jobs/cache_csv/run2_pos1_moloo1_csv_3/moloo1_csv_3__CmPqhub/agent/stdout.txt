@@ -1,0 +1,1 @@
+Created `/app/answer.json` with the requested campaign donation totals and verified it is valid JSON.

@@ -1,0 +1,30 @@
+{
+  "groups": {
+    "airport": {
+      "count": 20,
+      "total": 18695.1,
+      "mean": 934.76
+    },
+    "campus": {
+      "count": 18,
+      "total": 22136.53,
+      "mean": 1229.81
+    },
+    "downtown": {
+      "count": 9,
+      "total": 12635.08,
+      "mean": 1403.9
+    },
+    "mall": {
+      "count": 9,
+      "total": 13044.99,
+      "mean": 1449.44
+    },
+    "outlet": {
+      "count": 8,
+      "total": 11735.07,
+      "mean": 1466.88
+    }
+  },
+  "top_group": "campus"
+}

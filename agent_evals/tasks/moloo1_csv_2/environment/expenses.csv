@@ -1,0 +1,385 @@
+employee,expense_id,department,posted_on,cost,notes
+e537,EXP10000, LEGAL ,2026-03-24,"1,619.71  ",
+e101,EXP10001, FINANCE   ,2026-06-30, 1629.39,
+e640,EXP10002,  MARKETING,2026-08-10," $1,602.28",n/a
+e537,EXP10003, Engineering,2026-08-05,651.02  ,"split, see ticket"
+e318,EXP10004,Marketing,2026-05-27,"2,384.15  ","split, see ticket"
+e640,EXP10005,Finance   ,2026-03-19, 1617.15,rush
+e101,EXP10006,  MARKETING ,2026-05-26,"1,952.76",n/a
+e318,EXP10007,Sales   ,2026-03-31,194.84,n/a
+e204,EXP10008,Legal,2026-04-04,416.06  ,
+e318,EXP10009,marketing,2026-03-07,1025.14,"follow up, per email"
+e422,EXP10010,SUPPORT,2026-06-08,1952.08,rush
+e318,EXP10011, LEGAL   ,2026-07-29,599.67,"split, see ticket"
+e101,EXP10012,MARKETING,2026-04-12,1706.47,
+e422,EXP10013,LEGAL,2026-04-26,2045.73,"split, see ticket"
+e204,EXP10014,  Legal,2026-06-18,"$2,309.94  ",
+e204,EXP10015, SALES,2026-02-17,1532.49  ,n/a
+e640,EXP10016, SALES ,2026-02-22,$1333.18  ,
+e204,EXP10017,finance,2026-04-22,2377.80  ,"split, see ticket"
+e204,EXP10018, Legal ,2026-04-14,$2322.40,rush
+e640,EXP10019,legal ,2026-06-18, $542.77  ,
+e537,EXP10020,ENGINEERING   ,2026-07-17,2023.47,
+e640,EXP10021, support,2026-03-01," $2,227.56",rush
+e101,EXP10022,SALES,2026-04-21, $483.82,"follow up, per email"
+e204,EXP10023,LEGAL,2026-04-30,1352.38  ,rush
+e537,EXP10024,finance   ,2026-08-08,"2,158.06  ",rush
+e318,EXP10025, Finance,2026-07-18,"1,836.44",
+e422,EXP10026,Marketing   ,2026-06-28,879.41,rush
+e640,EXP10027,engineering,2026-05-19,$2345.57  ,
+e537,EXP10028,Marketing,2026-04-02,544.51,"follow up, per email"
+e640,EXP10029, Legal ,2026-07-17,"$2,023.29",n/a
+e204,EXP10030,Finance,2026-05-14,1431.40,
+e318,EXP10031,Marketing,2026-05-19,1023.37  ,
+e318,EXP10032, Sales ,2026-04-29, 1406.56,approved by manager
+e204,EXP10033,ENGINEERING,2026-04-02, $320.61,
+e204,EXP10034,Finance   ,2026-03-14, 1436.57,
+e318,EXP10035, LEGAL ,2026-06-01,$517.22  ,n/a
+e318,EXP10036,marketing ,2026-03-20, 1449.67,
+e204,EXP10037,SALES ,2026-07-18, 2173.17,n/a
+e318,EXP10038,  Sales,2026-06-20,"$1,734.10","follow up, per email"
+e101,EXP10039,Sales   ,2026-07-09,2243.89,
+e204,EXP10040,support,2026-08-06, 890.97  ,n/a
+e422,EXP10041,FINANCE,2026-07-16,2229.81  ,n/a
+e422,EXP10042,Engineering,2026-03-18,2237.63,"split, see ticket"
+e422,EXP10043,sales,2026-03-04,"1,266.97",
+e537,EXP10044,SUPPORT   ,2026-07-15,"1,630.23  ","split, see ticket"
+e204,EXP10045,Marketing   ,2026-04-02, 2472.31  ,
+e318,EXP10046,Legal   ,2026-04-15," $1,612.83  ",n/a
+e537,EXP10047,ENGINEERING   ,2026-04-28, 659.86  ,
+e204,EXP10048,Engineering,2026-08-02," $2,464.74","split, see ticket"
+e204,EXP10049,marketing,2026-07-31,1652.15  ,
+e101,EXP10050, SUPPORT,2026-04-10,1947.98,"follow up, per email"
+e318,EXP10051,Marketing ,2026-05-08,$2471.48,"split, see ticket"
+e422,EXP10052,  Finance   ,2026-04-05,1931.95  ,n/a
+e640,EXP10053,support ,2026-07-13,"$2,234.49","split, see ticket"
+e422,EXP10054, Legal   ,2026-07-18,"1,654.76",rush
+e318,EXP10055,support ,2026-07-18,580.01,"split, see ticket"
+e318,EXP10056,marketing ,2026-03-28,$1418.76  ,approved by manager
+e537,EXP10057,Support ,2026-07-08, 1210.71,"split, see ticket"
+e101,EXP10058,Legal,2026-04-13,2337.91,n/a
+e537,EXP10059, Support   ,2026-05-24,"1,928.97","split, see ticket"
+e101,EXP10060,  Finance,2026-06-17, $679.94,rush
+e537,EXP10061, Legal,2026-05-19, 2155.91  ,"split, see ticket"
+e640,EXP10062,Legal,2026-03-22, 1619.2,
+e537,EXP10063,sales ,2026-05-17,"$2,124.83",approved by manager
+e318,EXP10064,Engineering,2026-07-13,,
+e204,EXP10065, SALES ,2026-06-27,600.06,
+e422,EXP10066,FINANCE,2026-03-22,909.68,
+e204,EXP10067, Engineering,2026-08-10, 2288.85  ,n/a
+e318,EXP10068,legal   ,2026-04-10,1379.59  ,"follow up, per email"
+e640,EXP10069,FINANCE,2026-05-03,475.75,"follow up, per email"
+e537,EXP10070,ENGINEERING   ,2026-07-09,1032.99  ,n/a
+e318,EXP10071,  sales,2026-06-06,876.19,
+e640,EXP10072,  Finance,2026-05-22,820.44,
+e640,EXP10073,ENGINEERING,2026-08-10,1029.24  ,
+e422,EXP10074,legal ,2026-03-21, $173.79,"split, see ticket"
+e537,EXP10075, engineering   ,2026-06-02, 1819.55,
+e537,EXP10076, marketing,2026-04-03,$275.77,"split, see ticket"
+e422,EXP10077,  Engineering,2026-03-03, 291.83  ,"split, see ticket"
+e640,EXP10078,  Marketing ,2026-03-02,$890.97  ,rush
+e101,EXP10079,  Engineering,2026-07-05," 1,079.42",
+e318,EXP10080,  sales,2026-03-30,$2497.54,
+e318,EXP10081,Finance,2026-06-01," 1,050.39",n/a
+e422,EXP10074,legal ,2026-03-21, $173.79,"split, see ticket"
+e537,EXP10082,  Support,2026-03-11,"1,130.01  ",approved by manager
+e318,EXP10083,Sales ,2026-05-21, $45.54  ,approved by manager
+e537,EXP10084, Sales   ,2026-05-17,1292.03,"split, see ticket"
+e101,EXP10085,support,2026-04-03, 1777.02,
+e204,EXP10086,marketing   ,2026-07-29,,
+e318,EXP10087,SUPPORT,2026-05-04,34.14  ,
+e422,EXP10088,SUPPORT,2026-04-02," 1,541.08",rush
+e537,EXP10089,  legal,2026-03-29, $897.97  ,
+e422,EXP10090,SUPPORT   ,2026-06-06,,n/a
+e640,EXP10091,Support,2026-05-23," 1,764.26",
+e537,EXP10092,  MARKETING,2026-04-06, 622.45,
+e204,EXP10093, Marketing ,2026-03-14, 274.20,"split, see ticket"
+e101,EXP10094,Finance,2026-08-06,$254.96,"split, see ticket"
+e537,EXP10095,Sales   ,2026-02-25,1183.89,rush
+e318,EXP10096,Engineering ,2026-07-20, 2110.61,n/a
+e640,EXP10097,finance   ,2026-05-13,"1,522.58",
+e640,EXP10098,engineering,2026-06-13,$2254.86,"split, see ticket"
+e537,EXP10099,Finance   ,2026-06-03,1794.80,
+e640,EXP10100,Legal   ,2026-07-09,83.59,
+e422,EXP10101,support,2026-03-08, $1816.65  ,rush
+e101,EXP10102, sales ,2026-07-09, 477.03,rush
+e537,EXP10103, engineering ,2026-06-02,"$1,074.24",n/a
+e204,EXP10104,LEGAL,2026-06-07,675.33,"split, see ticket"
+e537,EXP10105,marketing ,2026-04-23, 1871.18  ,"follow up, per email"
+e204,EXP10106,engineering   ,2026-02-23," $2,399.95","split, see ticket"
+e640,EXP10107, Engineering,2026-04-11, 926.06,approved by manager
+e537,EXP10108,Engineering,2026-08-05, 1190.35,"follow up, per email"
+e422,EXP10109,Legal   ,2026-06-22,$1781.80,approved by manager
+e640,EXP10110, Engineering,2026-04-14," $1,875.96",
+e537,EXP10111,  Support   ,2026-04-23,N/A,
+e101,EXP10112,  support,2026-06-02,"$2,162.62  ",
+e422,EXP10113, FINANCE,2026-08-05, 2499.41,"split, see ticket"
+e640,EXP10114,engineering,2026-05-12,495.42,
+e204,EXP10115, FINANCE,2026-07-03,,
+e101,EXP10116,  LEGAL,2026-08-12,"1,349.88","split, see ticket"
+e204,EXP10117,  MARKETING,2026-04-26, 1491.04,
+e537,EXP10118,sales,2026-06-17,1544.62  ,
+e537,EXP10119,LEGAL ,2026-02-19,N/A,n/a
+e318,EXP10120,Engineering ,2026-03-22,1537.46,"follow up, per email"
+e422,EXP10121,  Support   ,2026-08-02, $616.55,approved by manager
+e318,EXP10122,  Engineering,2026-05-15,N/A,"split, see ticket"
+e318,EXP10123, LEGAL ,2026-05-28,2098.80,"follow up, per email"
+e101,EXP10124,FINANCE ,2026-06-08,1489.77  ,
+e537,EXP10125,Engineering ,2026-05-27," $2,487.82","follow up, per email"
+e640,EXP10126,LEGAL   ,2026-03-09,,"split, see ticket"
+e640,EXP10127,engineering   ,2026-05-04,$420.49,
+e537,EXP10128,Sales,2026-08-12,832.72,rush
+e204,EXP10129,Finance   ,2026-05-18,1726.91,
+e537,EXP10130,  Marketing,2026-02-19,563.17  ,
+e204,EXP10131,Finance,2026-03-11, 867.35,rush
+e640,EXP10132, LEGAL,2026-04-30, 2220.08,
+e640,EXP10133,Sales,2026-08-03, $1507.53,rush
+e537,EXP10134,Support,2026-07-10,$318.12,
+e101,EXP10135,SUPPORT,2026-05-13,"1,054.52",approved by manager
+e204,EXP10136,Sales   ,2026-06-21, 2126.64  ,"follow up, per email"
+e537,EXP10137, Support   ,2026-03-30,$892.25,
+e640,EXP10138,Sales,2026-08-05, $866.79  ,n/a
+e204,EXP10139,  ENGINEERING ,2026-05-28,452.59,approved by manager
+e537,EXP10140,FINANCE,2026-05-15,"1,289.93",n/a
+e640,EXP10141,legal ,2026-06-25," $2,426.11",n/a
+e204,EXP10142,Support,2026-04-20,561.70  ,"follow up, per email"
+e422,EXP10143,Engineering,2026-04-28,,rush
+e537,EXP10144,finance ,2026-02-21,2279.39  ,approved by manager
+e318,EXP10145,SALES   ,2026-07-28,$29.47,"split, see ticket"
+e422,EXP10146,legal,2026-05-18,1287.95,
+e422,EXP10147,Engineering ,2026-03-26, 65.23,n/a
+e640,EXP10148,SUPPORT,2026-04-28,873.13,
+e640,EXP10149,Legal   ,2026-07-30,$760.69  ,n/a
+e318,EXP10150,Sales ,2026-07-02,"1,157.68",rush
+e422,EXP10151,  Marketing,2026-03-04, 365.13  ,"split, see ticket"
+e318,EXP10152,Sales,2026-05-17,1773.17,
+e101,EXP10153,  Legal,2026-06-28,N/A,rush
+e422,EXP10154,  LEGAL,2026-05-15,576.38,
+e204,EXP10155, engineering   ,2026-02-16,$254.85,
+e204,EXP10040,support,2026-08-06, 890.97  ,n/a
+e101,EXP10156,engineering   ,2026-05-20,1826.09,n/a
+e318,EXP10157,LEGAL   ,2026-04-05,863.31,"split, see ticket"
+e101,EXP10158,SUPPORT,2026-02-19,,"follow up, per email"
+e537,EXP10159,  LEGAL,2026-05-03, $220.53,rush
+e640,EXP10160, engineering,2026-07-29,"2,208.66  ",approved by manager
+e537,EXP10161,Marketing   ,2026-03-04,923.60,approved by manager
+e204,EXP10129,Finance   ,2026-05-18,1726.91,
+e422,EXP10162,  marketing ,2026-06-30,N/A,"follow up, per email"
+e101,EXP10163,SUPPORT   ,2026-08-09, $764.15,
+e204,EXP10164,  support,2026-07-21,1273.18,rush
+e101,EXP10165,Support,2026-03-29, $42.46,
+e640,EXP10166,legal,2026-07-01, $1114.58  ,
+e204,EXP10167,engineering,2026-02-18,"2,180.01  ",
+e537,EXP10168,  Finance ,2026-06-29,680.74,rush
+e318,EXP10169,engineering,2026-03-28,435.45,
+e101,EXP10170, MARKETING,2026-03-21,1815.68,approved by manager
+e101,EXP10171,sales,2026-07-25,"$2,149.39  ",rush
+e640,EXP10091,Support,2026-05-23," 1,764.26",
+e422,EXP10172,SALES ,2026-04-04,$1292.89,"follow up, per email"
+e640,EXP10173,Sales,2026-08-02,"$1,928.47  ",rush
+e318,EXP10174, Finance ,2026-05-02, 1899.56  ,approved by manager
+e640,EXP10175,MARKETING,2026-04-10, $215.81  ,
+e537,EXP10176,engineering,2026-08-10, 1315.35,approved by manager
+e422,EXP10177,SUPPORT   ,2026-05-06,$798.41  ,"follow up, per email"
+e537,EXP10178,Finance,2026-06-28,"2,366.81",n/a
+e204,EXP10179, Engineering,2026-04-05, 831.71,
+e204,EXP10180, engineering ,2026-07-20,606.55,n/a
+e204,EXP10181,Support,2026-07-18," 2,490.23",approved by manager
+e537,EXP10182, Legal ,2026-07-13,1391.80  ,n/a
+e537,EXP10183, LEGAL ,2026-05-04, 566.71,"split, see ticket"
+e537,EXP10184,  Support,2026-04-28, 1681.93,approved by manager
+e640,EXP10185, MARKETING   ,2026-07-01,1427.95  ,
+e537,EXP10186,finance   ,2026-05-24,819.81  ,approved by manager
+e537,EXP10187,Sales,2026-06-14,1246.11,
+e204,EXP10188,  Engineering   ,2026-04-26,"$1,388.50",
+e204,EXP10189,support ,2026-08-04,1990.15  ,n/a
+e640,EXP10190, Legal,2026-03-19,269.24,n/a
+e422,EXP10154,  LEGAL,2026-05-15,576.38,
+e422,EXP10191,  LEGAL,2026-06-26,N/A,"split, see ticket"
+e422,EXP10192,Marketing,2026-04-03,"$1,736.80",approved by manager
+e101,EXP10193,Marketing,2026-06-12,"1,930.74",approved by manager
+e204,EXP10181,Support,2026-07-18," 2,490.23",approved by manager
+e422,EXP10194,  Engineering ,2026-04-21,$580.32,
+e101,EXP10195, ENGINEERING   ,2026-03-20, 214.81  ,approved by manager
+e640,EXP10196,ENGINEERING,2026-04-08,1089.14,
+e422,EXP10197,  SUPPORT ,2026-06-28," 1,082.36",
+e640,EXP10198,Engineering ,2026-07-24, $1143.45,"follow up, per email"
+e422,EXP10199,Engineering   ,2026-04-25, $1308.32,"split, see ticket"
+e537,EXP10200,Engineering ,2026-03-07,$106.86,"follow up, per email"
+e640,EXP10201, FINANCE   ,2026-05-22,1479.61  ,"follow up, per email"
+e204,EXP10202, sales,2026-02-20,$1389.27,
+e101,EXP10203,Marketing ,2026-05-01,830.43,rush
+e537,EXP10204,ENGINEERING   ,2026-02-21, 360.27,"follow up, per email"
+e318,EXP10205,engineering,2026-03-20, 1164.09  ,approved by manager
+e318,EXP10206,Legal   ,2026-04-09,$1775.35  ,
+e101,EXP10207,Engineering,2026-05-20,83.43,approved by manager
+e204,EXP10131,Finance,2026-03-11, 867.35,rush
+e537,EXP10208,engineering ,2026-04-28,965.04,approved by manager
+e204,EXP10209,MARKETING ,2026-06-02, 1159.21,approved by manager
+e640,EXP10210,Marketing   ,2026-05-24, 1592.04,
+e640,EXP10211,SALES   ,2026-03-27, 2400.23,"split, see ticket"
+e640,EXP10212,Sales ,2026-02-15, $371.20,"split, see ticket"
+e318,EXP10213,Marketing   ,2026-04-12,896.45,
+e640,EXP10214,legal   ,2026-03-08,921.46  ,
+e204,EXP10215,Support,2026-05-04,1851.29,
+e422,EXP10216,Marketing ,2026-05-28, 215.78,rush
+e318,EXP10217,Sales ,2026-02-15, $35.30,n/a
+e204,EXP10189,support ,2026-08-04,1990.15  ,n/a
+e204,EXP10218,ENGINEERING,2026-03-20,$414.58,"split, see ticket"
+e640,EXP10219,Sales   ,2026-08-10,1216.53  ,n/a
+e204,EXP10220,  Legal ,2026-04-23, 1548.2,"follow up, per email"
+e318,EXP10221,Legal ,2026-04-01,$865.67  ,
+e318,EXP10222, Marketing   ,2026-03-11, $782.54,"follow up, per email"
+e204,EXP10223,engineering   ,2026-06-21,601.17,n/a
+e204,EXP10224, finance ,2026-04-02,2494.22,"follow up, per email"
+e101,EXP10225,FINANCE   ,2026-07-23,2219.25  ,"split, see ticket"
+e318,EXP10226, Support,2026-08-08," 2,262.01  ",n/a
+e318,EXP10227,Engineering   ,2026-04-11,994.01  ,n/a
+e537,EXP10228,engineering,2026-05-03,1253.26,
+e422,EXP10229,  Finance,2026-02-27,866.52,
+e204,EXP10230,finance   ,2026-05-24, $361.49  ,n/a
+e537,EXP10231,Marketing,2026-03-20,"1,080.65",rush
+e422,EXP10232, sales ,2026-05-19,455.16,
+e204,EXP10233,  Marketing,2026-03-31,1870.39,"follow up, per email"
+e537,EXP10234, Sales ,2026-07-29,1695.57,"split, see ticket"
+e101,EXP10235,marketing   ,2026-08-09, $906.60,"split, see ticket"
+e204,EXP10236,engineering,2026-02-15, 1961.85,
+e537,EXP10237, sales,2026-03-28,$2238.54,
+e537,EXP10238,engineering   ,2026-05-03,"2,053.17  ",n/a
+e537,EXP10239, LEGAL,2026-05-18,$1786.27,"follow up, per email"
+e537,EXP10240,  finance,2026-02-18,1378.51,rush
+e640,EXP10241,sales,2026-04-04,2286.31,"follow up, per email"
+e318,EXP10242,  Legal ,2026-07-11,"2,011.24  ","split, see ticket"
+e422,EXP10243,ENGINEERING ,2026-08-08,411.70  ,
+e318,EXP10244, Legal,2026-04-18, 2427.96  ,"split, see ticket"
+e640,EXP10245,  ENGINEERING ,2026-02-25, 72.58,approved by manager
+e101,EXP10246,Support,2026-02-21,1242.06,
+e537,EXP10247, Support ,2026-05-28,2059.85,rush
+e101,EXP10094,Finance,2026-08-06,$254.96,"split, see ticket"
+e318,EXP10248,  FINANCE   ,2026-03-18, 2370.64,
+e204,EXP10249,  Finance,2026-04-07,209.54  ,approved by manager
+e101,EXP10250, FINANCE ,2026-07-04,$865.06  ,rush
+e204,EXP10251, Support ,2026-03-22,370.24  ,approved by manager
+e318,EXP10252,Finance,2026-07-15, 166.96,approved by manager
+e422,EXP10253,Engineering,2026-06-11,310.99  ,
+e204,EXP10254,Support,2026-06-19, $1211.81,rush
+e422,EXP10255,Finance,2026-06-26,$750.16,
+e318,EXP10256,Finance,2026-06-27,2356.57,rush
+e204,EXP10257, finance,2026-05-07,$618.38,
+e204,EXP10104,LEGAL,2026-06-07,675.33,"split, see ticket"
+e422,EXP10258,  LEGAL,2026-02-18, 1498.07,
+e318,EXP10259,Legal   ,2026-05-10,429.19,rush
+e204,EXP10260,sales,2026-07-31,1218.83  ,"follow up, per email"
+e422,EXP10261, Support   ,2026-02-27,N/A,"split, see ticket"
+e640,EXP10262,finance ,2026-06-05,"1,939.85",approved by manager
+e422,EXP10263,Sales,2026-07-09,2034.70,rush
+e101,EXP10264,  finance ,2026-05-03,"$1,939.13  ",rush
+e422,EXP10265,  Support   ,2026-05-27,"$2,265.37  ",approved by manager
+e204,EXP10266, LEGAL ,2026-08-13,"$1,894.79  ",n/a
+e101,EXP10267,Support ,2026-04-30,$794.10,approved by manager
+e640,EXP10268,SALES,2026-08-13,2281,rush
+e318,EXP10269,Marketing ,2026-04-24,$741.92  ,"split, see ticket"
+e204,EXP10270,legal,2026-04-26,2082.51  ,n/a
+e204,EXP10271,Support   ,2026-07-25,413.28  ,
+e640,EXP10272,support,2026-02-26,$134.58,rush
+e537,EXP10273,Legal   ,2026-02-25,85.14,
+e422,EXP10274,MARKETING,2026-07-13,1549.48  ,
+e204,EXP10275,  MARKETING   ,2026-08-14,$576.19,
+e422,EXP10276, Sales,2026-04-29,"$1,538.36",n/a
+e640,EXP10277,  SUPPORT,2026-06-22," $2,192.47","follow up, per email"
+e204,EXP10278,LEGAL,2026-07-19,6.85,n/a
+e204,EXP10279, Finance,2026-07-05,636.51,
+e318,EXP10280,SALES   ,2026-07-15, $2226.18,approved by manager
+e422,EXP10281,Sales ,2026-07-31,1502.03,"follow up, per email"
+e640,EXP10282,Support ,2026-05-20," $1,069.53  ",n/a
+e537,EXP10283, FINANCE,2026-05-31,$1359.30,
+e640,EXP10284,Support,2026-04-22,422.43,n/a
+e422,EXP10109,Legal   ,2026-06-22,$1781.80,approved by manager
+e640,EXP10285, LEGAL,2026-03-26,989.39  ,rush
+e422,EXP10042,Engineering,2026-03-18,2237.63,"split, see ticket"
+e640,EXP10286, Legal,2026-03-12,1107.86  ,n/a
+e318,EXP10287,  Legal,2026-05-19,N/A,rush
+e422,EXP10288,Sales,2026-05-05,929.86,
+e640,EXP10289,Marketing ,2026-07-07,754.47,approved by manager
+e101,EXP10290, Marketing ,2026-04-15,,"split, see ticket"
+e101,EXP10291,LEGAL,2026-07-14,1856.78,"split, see ticket"
+e537,EXP10186,finance   ,2026-05-24,819.81  ,approved by manager
+e422,EXP10292,MARKETING,2026-03-11,$822.82  ,
+e204,EXP10293,LEGAL,2026-04-03, $577.95,
+e422,EXP10294,FINANCE ,2026-04-21, 1168.05,
+e640,EXP10272,support,2026-02-26,$134.58,rush
+e640,EXP10295,sales ,2026-05-29," $2,306.14",approved by manager
+e537,EXP10296,Sales   ,2026-04-07,200.30  ,
+e204,EXP10297, engineering ,2026-05-24,1342.59,
+e537,EXP10298,SUPPORT ,2026-07-10,897.38,
+e537,EXP10299,Finance ,2026-02-25,528.69  ,n/a
+e640,EXP10300,  support,2026-07-06, 415.86,n/a
+e640,EXP10282,Support ,2026-05-20," $1,069.53  ",n/a
+e640,EXP10301,MARKETING,2026-02-19,"1,315.61",approved by manager
+e204,EXP10302, legal ,2026-04-29, 1911.86,"follow up, per email"
+e422,EXP10303, Engineering,2026-04-01,"2,371.77","follow up, per email"
+e640,EXP10241,sales,2026-04-04,2286.31,"follow up, per email"
+e101,EXP10304,Marketing ,2026-04-07," $1,508.59",n/a
+e422,EXP10305,  Support   ,2026-08-09,$147.76,
+e101,EXP10306,  Sales   ,2026-03-13, $1565.38,
+e101,EXP10304,Marketing ,2026-04-07," $1,508.59",n/a
+e640,EXP10307,  marketing,2026-07-06, 2195.42,
+e537,EXP10308, Marketing   ,2026-05-20, 443.48  ,approved by manager
+e318,EXP10309,Support,2026-03-09,$2300.79,approved by manager
+e318,EXP10310,  LEGAL   ,2026-03-02,1602.16  ,approved by manager
+e204,EXP10275,  MARKETING   ,2026-08-14,$576.19,
+e640,EXP10311,ENGINEERING   ,2026-07-31, 1555.49  ,approved by manager
+e640,EXP10312,Sales   ,2026-03-06,413.45  ,
+e318,EXP10313, MARKETING ,2026-02-25,693.3  ,
+e318,EXP10314,engineering ,2026-06-03,1386.71,rush
+e537,EXP10315,finance,2026-06-29,"$1,077.45  ",approved by manager
+e204,EXP10316,  Engineering   ,2026-05-05, $739.64,
+e101,EXP10317,Engineering,2026-06-14,797.34  ,n/a
+e640,EXP10318,ENGINEERING,2026-03-28,1128.24  ,
+e101,EXP10319,Support ,2026-02-20,993.68  ,
+e318,EXP10320,Finance,2026-07-27,556.22  ,approved by manager
+e640,EXP10321,sales   ,2026-04-18," 1,003.03  ",approved by manager
+e318,EXP10322,MARKETING,2026-04-19,1238.04,
+e101,EXP10323,finance,2026-06-01,$746.56  ,"split, see ticket"
+e422,EXP10324, ENGINEERING,2026-08-07,1851.51,
+e204,EXP10215,Support,2026-05-04,1851.29,
+e318,EXP10325,LEGAL ,2026-04-03,$69.44,approved by manager
+e204,EXP10302, legal ,2026-04-29, 1911.86,"follow up, per email"
+e537,EXP10326,  ENGINEERING,2026-05-18,$2376.32  ,n/a
+e537,EXP10327,  legal   ,2026-03-07, 566.46  ,
+e101,EXP10328,finance ,2026-03-26, $973.87  ,
+e537,EXP10329,support ,2026-03-18,N/A,rush
+e640,EXP10330,  sales,2026-06-17,136.35,n/a
+e318,EXP10269,Marketing ,2026-04-24,$741.92  ,"split, see ticket"
+e422,EXP10331,ENGINEERING   ,2026-07-13,"$1,748.67",
+e101,EXP10332,  Finance,2026-07-18, 1687.13,"follow up, per email"
+e422,EXP10333,  Engineering   ,2026-07-16,1374.83,
+e204,EXP10334,engineering,2026-08-06,1637.43,"follow up, per email"
+e640,EXP10335,  Legal,2026-03-09,$1269.10,approved by manager
+e204,EXP10336,  support,2026-02-25,269.38  ,"follow up, per email"
+e204,EXP10337, Engineering,2026-08-10,922.71,
+e537,EXP10327,  legal   ,2026-03-07, 566.46  ,
+e422,EXP10338,Finance ,2026-04-04,364.29,
+e204,EXP10339, Sales ,2026-06-06,1929.21  ,"split, see ticket"
+e101,EXP10340,Support   ,2026-05-21,957.12,
+e422,EXP10341, Legal ,2026-06-23,$801.66,"split, see ticket"
+e422,EXP10342,  finance,2026-04-26,,
+e101,EXP10343,Engineering ,2026-07-07,883.04,approved by manager
+e204,EXP10344, Finance   ,2026-06-05, 1094.25  ,rush
+e422,EXP10345, Marketing   ,2026-06-13,223.35  ,
+e204,EXP10346,SALES   ,2026-02-25, 1258.44  ,
+e422,EXP10347,Engineering,2026-06-25,2284.92  ,"split, see ticket"
+e640,EXP10348,  Legal,2026-08-09,"1,652.10",
+e537,EXP10349, Finance ,2026-06-16,885.09,
+e101,EXP10350, Engineering   ,2026-05-05,$2252.82,approved by manager
+e204,EXP10351,  Marketing ,2026-04-16,,approved by manager
+e537,EXP10352,FINANCE ,2026-03-07,1750.75,"follow up, per email"
+e422,EXP10353, Legal ,2026-04-04,$506.21  ,"split, see ticket"
+e101,EXP10354,Engineering   ,2026-05-08, 1980.49,"follow up, per email"
+e640,EXP10126,LEGAL   ,2026-03-09,,"split, see ticket"
+e537,EXP10355,SUPPORT,2026-02-16,"1,426.80","follow up, per email"
+e204,EXP10346,SALES   ,2026-02-25, 1258.44  ,
+e422,EXP10356, FINANCE,2026-06-26,,
+e204,EXP10357,Marketing ,2026-08-02,N/A,approved by manager
+e318,EXP10358,  support,2026-04-03," 1,462.56  ",n/a
+e422,EXP10359, MARKETING,2026-07-30," $2,144.33",n/a

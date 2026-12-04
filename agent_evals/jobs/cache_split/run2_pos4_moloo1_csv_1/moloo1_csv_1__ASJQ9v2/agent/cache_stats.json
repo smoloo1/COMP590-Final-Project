@@ -1,0 +1,11 @@
+{
+  "tools_at_start": [
+    "csv_date_group_amount_totals"
+  ],
+  "tools_run": [
+    "csv_date_group_amount_totals"
+  ],
+  "tools_saved": [],
+  "save_rejections": 0,
+  "finished": true
+}

@@ -1,0 +1,1 @@
+Created `/app/answer.json` with the cleaned supplier purchase totals and verified the output is valid JSON.

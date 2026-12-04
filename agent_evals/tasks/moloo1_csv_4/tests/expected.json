@@ -1,0 +1,25 @@
+{
+  "groups": {
+    "cary": {
+      "count": 16,
+      "total": 19702.31,
+      "mean": 1231.39
+    },
+    "chapel hill": {
+      "count": 19,
+      "total": 23734.55,
+      "mean": 1249.19
+    },
+    "durham": {
+      "count": 19,
+      "total": 30062.7,
+      "mean": 1582.25
+    },
+    "raleigh": {
+      "count": 11,
+      "total": 9821.67,
+      "mean": 892.88
+    }
+  },
+  "top_group": "durham"
+}

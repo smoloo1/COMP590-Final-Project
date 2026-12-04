@@ -1,0 +1,1 @@
+Created `/app/answer.json` with cleaned and aggregated department expense totals for the specified date range. The department with the largest total is `legal`.

@@ -1,0 +1,1 @@
+Created `/app/answer.json` with the cleaned, filtered city fare totals and identified `"durham"` as the top group.
