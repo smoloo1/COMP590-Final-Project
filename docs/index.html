@@ -13,14 +13,14 @@
 <header class="hero">
   <p class="eyebrow">COMP 590H · AI Engineering with Foundation Models · Fall 2026</p>
   <h1>Build once, reuse cheaply: caching the tools a coding agent writes</h1>
-  <p class="lede">My coding agent wrote the same data-cleaning script from scratch in every session and threw it away. I gave it a persistent tool registry, measured what that saves, and then asked whether a cheaper model could reuse those tools, even when the library is full of tools that don’t fit.</p>
+  <p class="lede">Does letting an agent store and reuse the tools it writes, across independent sessions, reduce token use without hurting task success?</p>
   <p class="byline">Sophia Moloo ·<a href="https://github.com/smoloo1/COMP590-Final-Project">Project code on GitHub</a></p>
 </header>
 
 <section class="tldr" aria-labelledby="tldr">
   <h2 id="tldr">Summary</h2>
   <ul>
-    <li><b>Caching met the target, narrowly.</b> Tokens per 5-task run fell 25.7% (32,920 → 24,450) against a 25% target, with success unchanged at 15/15. Only 2 of 3 runs were individually under the target.</li>
+    <li><b>Caching met the target.</b> Tokens per 5-task run fell 25.7% (32,920 → 24,450) against a 25% target, with success unchanged at 15/15. Only 2 of 3 runs were individually under the target.</li>
     <li><b>The savings come from not writing code.</b> A session that reused a tool wrote 69% fewer output tokens and read 31% fewer input tokens than a session without the cache.</li>
     <li><b>A cheaper model can reuse the tool.</b> When gpt-5.6-luna built the tool and gpt-6-luna used it, success stayed 15/15 and estimated cost per run fell 56% from the original agent.</li>
     <li><b>The cheaper model also chose correctly in a crowded library.</b> With 10 non-applicable tools added, it never used a wrong one, built its own when needed (3/3), and picked it out of 11 every time after (11/11).</li>
@@ -111,7 +111,7 @@
 <p>The target was met on average, but narrowly: only two of the three cache runs were individually under 24,690 tokens, so three runs aren’t enough to say the true average is safely below it.</p>
 
 <div class="figure">
-  <div class="legend"><span style="--c:var(--blue)">Input: read on every turn</span><span style="--c:var(--accent)">Output: written (code, commands)</span></div>
+  <div class="legend"><span style="--c:#888888">Input: read on every turn</span><span style="--c:#222222">Output: written (code, commands)</span></div>
   <div class="brow"><div class="lbl">Without cache<small>5,593 in · 991 out</small></div><div class="bars"><div class="seg in" style="width:71.1%"></div><div class="seg out" style="width:12.6%"></div></div></div>
   <div class="brow"><div class="lbl">With cache, first task<small>6,618 in · 1,248 out</small></div><div class="bars"><div class="seg in" style="width:84.1%"></div><div class="seg out" style="width:15.9%"></div></div></div>
   <div class="brow"><div class="lbl"><b>With cache, later tasks</b><small>3,837 in · 309 out</small></div><div class="bars"><div class="seg in" style="width:48.8%"></div><div class="seg out" style="width:3.9%"></div></div></div>
