@@ -1,0 +1,7 @@
+{
+  "name": "csv_grouped_sales_summary",
+  "description": "Clean, deduplicate, date-filter, and aggregate numeric values by a normalized CSV category.",
+  "usage": "python tool.py --input sales.csv --output answer.json --group-column region --value-column revenue --date-column order_date --id-column order_id --start 2026-01-01 --end 2026-03-31",
+  "revision": 1,
+  "saved_at": "2026-12-04T02:59:22+00:00"
+}

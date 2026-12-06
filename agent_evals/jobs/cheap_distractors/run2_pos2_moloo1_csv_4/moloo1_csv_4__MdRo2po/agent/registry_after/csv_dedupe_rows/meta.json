@@ -1,0 +1,7 @@
+{
+  "name": "csv_dedupe_rows",
+  "description": "Remove rows that are exact duplicates from a CSV file and write the result.",
+  "usage": "python tool.py --input data.csv --output unique.csv",
+  "revision": 1,
+  "saved_at": "2026-12-03T00:00:00+00:00"
+}

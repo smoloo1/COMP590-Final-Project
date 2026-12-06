@@ -1,0 +1,7 @@
+{
+  "name": "markdown_toc",
+  "description": "Generate a table of contents from the headings of a Markdown file.",
+  "usage": "python tool.py --input README.md --max-depth 3",
+  "revision": 1,
+  "saved_at": "2026-12-03T00:00:00+00:00"
+}

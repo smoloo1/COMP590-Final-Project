@@ -1,0 +1,7 @@
+{
+  "name": "csv_date_group_aggregate",
+  "description": "Filter CSV rows by an inclusive date range, clean values, deduplicate records, and calculate grouped totals and means.",
+  "usage": "python tool.py --input rides.csv --output answer.json --date-column trip_date --start-date 2026-07-01 --end-date 2026-07-31 --date-format %Y-%m-%d --value-column fare --group-column city --dedupe-column trip_id",
+  "revision": 1,
+  "saved_at": "2026-12-04T03:03:38+00:00"
+}

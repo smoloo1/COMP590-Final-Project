@@ -1,0 +1,7 @@
+{
+  "name": "csv_date_group_aggregate",
+  "description": "Clean a CSV value column, filter rows by an inclusive date range, deduplicate by ID, and aggregate count, total, and mean by normalized group.",
+  "usage": "python tool.py --input /app/data/orders.csv --output /app/answer.json --group-column category --date-column ordered --id-column line_id --value-column price --start 2026-10-01 --end 2026-11-15",
+  "revision": 1,
+  "saved_at": "2026-12-04T03:06:09+00:00"
+}

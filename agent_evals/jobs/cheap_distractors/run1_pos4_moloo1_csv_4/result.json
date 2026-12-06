@@ -1,0 +1,39 @@
+{
+    "id": "4873f3e8-c90f-4f48-b01e-538d3f7920a8",
+    "started_at": "2026-12-03T22:00:59.382310",
+    "updated_at": "2026-12-03T22:01:34.147551",
+    "finished_at": "2026-12-03T22:01:34.147551",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "local-cli-agent__gpt-6-luna__tasks": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 1.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "moloo1_csv_4__XQorqh5"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 9019,
+        "n_cache_tokens": 6853,
+        "n_output_tokens": 516,
+        "cost_usd": null
+    }
+}

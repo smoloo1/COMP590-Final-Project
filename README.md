@@ -2,9 +2,14 @@
 
 COMP 590H final project (AI Engineering with Foundation Models, Fall 2026).
 
-**Question.** Does letting an agent store and reuse the tools it writes, across
-independent sessions, reduce token use without hurting task success? And can a
-cheaper model reuse tools built by the model you already use?
+**Questions.** The project follows one line of inquiry in three steps:
+
+1. Does letting an agent store and reuse the tools it writes, across
+   independent sessions, reduce token use without hurting task success?
+2. Can a cheaper model reuse tools built by the model you already use?
+3. When the tool library also holds tools that don't fit, can the cheaper model
+   still tell whether a tool is needed and which one, and what does reading the
+   longer list cost?
 
 **Inspiration.** Cai, Wang, Ma, Chen & Zhou, *Large Language Models as Tool
 Makers* (ICLR 2024): a strong model makes a reusable tool once, a cheaper model
@@ -34,6 +39,15 @@ Language Models*.
 - gpt-6-luna reused gpt-5.6-luna's tool in 15/15 sessions without failures.
   Its saving shows up in dollars rather than tokens: extra checking turns are
   cheap input, the code-writing they replace was expensive output.
+- **Question 3: a library full of tools.** Started with 10 working but non-applicable tools
+  (7 unrelated, 3 near-miss CSV tools), gpt-6-luna built its own tool when none
+  fit (3/3), then picked its own tool out of 11 on every later task (11/11). It
+  never ran or even inspected a distractor. The longer tool list raised tokens
+  per run by 41% (32,384 → 45,518) but lowered estimated cost by 18%
+  ($0.0034 → $0.0028), because the unchanging list at the start of the prompt
+  is served from the gateway's prompt cache (77% of input cached vs. about 40%).
+  14/15 passed; the one failure was a network error after the first turn. The
+  empty-registry reference has 2 runs (`jobs/cheap_cache`, runs 1–2).
 - Costs are estimates at public list prices per 1M tokens (gpt-5.6-luna $0.20
   input / $0.02 cached / $1.20 output; gpt-6-luna $0.10 / $0.01 / $0.50); the
   UNC gateway may bill differently. The "builds / reuses" row combines each
@@ -55,6 +69,7 @@ agent_evals/     Harbor tasks, adapter, scripts and results
   scripts/gen_csv_tasks.py       regenerates the CSV tasks and their reference answers
   scripts/gen_graph_tasks.py     regenerates the graph tasks
   scripts/run_cache_eval.sh      runs one trial at a time, rotated order, fresh registry per run
+  scripts/make_distractor_registry.py  builds the 10-tool distractor registry (registry/seeds/)
   scripts/summarize_jobs.py      success, tokens, time, reuse and estimated cost per trial/run
   jobs/                          Harbor output of every run (trajectories included)
   registry/                      the tool registries each run ended with
@@ -138,18 +153,25 @@ the virtual environment's `.pth` files).
 | `cache_csv` | `sophia_cache`, gpt-5.6-luna, 15 trials | yes |
 | `cheap_with_luna_tools` | `sophia_cache`, gpt-6-luna, registry seeded with `cache_csv` tools | yes |
 | `cheap_alone` | `sophia`, gpt-6-luna | reference only |
+| `cheap_distractors` | `sophia_cache`, gpt-6-luna, registry seeded with 10 non-applicable tools | yes (question 3) |
 | `dev1`, `dev2` | dev-task runs used to tune the prompt before freezing | no (development) |
 | `2026-11-29__20-43-50`, `__20-44-39` | CSV task oracle / no-op validation | validation |
 | `2026-12-03__11-16-29`, `__11-17-13` | graph task oracle / no-op validation | validation |
 | `cache_split` | exploratory run with gpt-5.6-terra as tool maker; one trial hit a network error | no: out of scope (more expensive model) |
-| `cheap_cache` | gpt-6-luna making its own tools; stopped partway | no: stopped, not the question |
+| `cheap_cache` | gpt-6-luna making its own tools; stopped partway | runs 1–2 only, as the reference for `cheap_distractors` |
 
 ## Limitations and next steps
 
+- The tool list doesn't scale as built: every saved tool's description is
+  re-sent on every turn (10 tools already added 41% more tokens). It was
+  cheaper only because the gateway cached the unchanged list; saving a new tool
+  changes the list and misses the cache, caches expire, and hundreds of tools
+  would crowd the context and make choosing harder. Searching the registry for
+  a few relevant tools, instead of listing all of them, is the likely fix.
 - One task family, designed to repeat: close to the best case for caching.
-- Each registry held a single tool, so the agent never had to choose between
-  tools (LATM's dispatcher does). Running the CSV and graph families with a
-  shared registry would test that.
+- Tool choice was tested only against clearly described, non-applicable tools.
+  Several *applicable* tools (e.g. the CSV and graph families sharing one
+  registry) or vaguely described tools would be a harder test.
 - Three runs per condition with a wide spread; costs are list-price estimates.
 - The tool check only runs `--help`; LATM verifies tools on held-out examples.
 - More reuses per tool: a gpt-5.6-luna tool pays for itself after about 10

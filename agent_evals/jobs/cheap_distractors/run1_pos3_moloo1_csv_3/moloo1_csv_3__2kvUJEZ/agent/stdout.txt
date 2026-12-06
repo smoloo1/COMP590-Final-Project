@@ -1,0 +1,1 @@
+Computed the donation totals and saved the result to `/app/answer.json`. It contains 4 campaign groups; `library` has the largest total.

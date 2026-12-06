@@ -1,0 +1,1 @@
+Computed the campaign donation totals and saved the result to `/app/answer.json`. The JSON is valid, and `library` has the largest total.

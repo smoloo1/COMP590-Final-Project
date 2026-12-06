@@ -1,0 +1,19 @@
+{
+    "task": {
+        "path": "tasks/moloo1_csv_2",
+        "source": "tasks"
+    },
+    "trial_name": "moloo1_csv_2__A7ckiS2",
+    "trials_dir": "jobs/cheap_distractors/run2_pos5_moloo1_csv_2",
+    "agent": {
+        "name": "eval_adapters.local:LocalCliAgent",
+        "model_name": "openai/gpt-6-luna",
+        "kwargs": {
+            "agent": "sophia_cache",
+            "package_path": "../590_agents",
+            "env_file": "../590_agents/.env",
+            "registry_dir": "registry/cheap_distractors/run2"
+        }
+    },
+    "job_id": "c6e2195f-e6c8-42b8-94e3-f595fa939de1"
+}

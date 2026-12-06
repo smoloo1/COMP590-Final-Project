@@ -1,0 +1,1 @@
+Computed the department totals and saved the result to `/app/answer.json`. The department with the largest total is `legal`.

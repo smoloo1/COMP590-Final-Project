@@ -1,0 +1,1 @@
+Computed the department totals for the requested date range and saved the result to `/app/answer.json`. The output contains six groups; the top group is `legal`.

@@ -1,0 +1,7 @@
+{
+  "name": "word_frequencies",
+  "description": "List the most frequent words in a plain-text document, ignoring stop words.",
+  "usage": "python tool.py --input essay.txt --top 20",
+  "revision": 1,
+  "saved_at": "2026-12-03T00:00:00+00:00"
+}

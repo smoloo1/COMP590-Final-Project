@@ -1,0 +1,1 @@
+Computed the department expense totals and wrote the result to `/app/answer.json`. Verified the JSON contains six groups; the largest total is for **legal**.

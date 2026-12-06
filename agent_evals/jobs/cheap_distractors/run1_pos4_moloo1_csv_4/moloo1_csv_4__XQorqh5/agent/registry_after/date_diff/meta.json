@@ -1,0 +1,7 @@
+{
+  "name": "date_diff",
+  "description": "Compute the number of days and business days between two dates.",
+  "usage": "python tool.py --start 2026-01-01 --end 2026-03-31",
+  "revision": 1,
+  "saved_at": "2026-12-03T00:00:00+00:00"
+}

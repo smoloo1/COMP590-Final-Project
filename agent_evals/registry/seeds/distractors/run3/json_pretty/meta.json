@@ -1,0 +1,7 @@
+{
+  "name": "json_pretty",
+  "description": "Validate a JSON file and rewrite it with sorted keys and indentation.",
+  "usage": "python tool.py --input data.json --output pretty.json --indent 2",
+  "revision": 1,
+  "saved_at": "2026-12-03T00:00:00+00:00"
+}

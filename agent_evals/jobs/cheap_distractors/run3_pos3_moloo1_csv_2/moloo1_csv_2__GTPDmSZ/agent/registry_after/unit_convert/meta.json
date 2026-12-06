@@ -1,0 +1,7 @@
+{
+  "name": "unit_convert",
+  "description": "Convert a value between units: km/mi, kg/lb, and Celsius/Fahrenheit.",
+  "usage": "python tool.py --value 10 --from km --to mi",
+  "revision": 1,
+  "saved_at": "2026-12-03T00:00:00+00:00"
+}

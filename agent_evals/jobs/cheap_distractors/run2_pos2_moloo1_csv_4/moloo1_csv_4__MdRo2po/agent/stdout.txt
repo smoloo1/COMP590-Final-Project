@@ -1,0 +1,1 @@
+Wrote the cleaned, date-filtered fare totals to `/app/answer.json`. The top group is `durham`. The JSON file was verified.

@@ -1,0 +1,1 @@
+Computed the regional sales totals and wrote the result to `/app/answer.json`. Verified the JSON structure and that `central` has the largest total.

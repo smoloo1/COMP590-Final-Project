@@ -1,0 +1,7 @@
+{
+  "name": "csv_to_json",
+  "description": "Convert a CSV file into a JSON array of row objects.",
+  "usage": "python tool.py --input data.csv --output data.json",
+  "revision": 1,
+  "saved_at": "2026-12-03T00:00:00+00:00"
+}

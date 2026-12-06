@@ -1,0 +1,7 @@
+{
+  "name": "csv_column_stats",
+  "description": "Report min, max, mean and median of one numeric CSV column (no grouping, no cleaning).",
+  "usage": "python tool.py --input data.csv --column price",
+  "revision": 1,
+  "saved_at": "2026-12-03T00:00:00+00:00"
+}

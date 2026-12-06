@@ -1,0 +1,7 @@
+{
+  "name": "log_level_counts",
+  "description": "Count lines per log level (ERROR, WARN, INFO, DEBUG) in an application log.",
+  "usage": "python tool.py --input app.log",
+  "revision": 1,
+  "saved_at": "2026-12-03T00:00:00+00:00"
+}

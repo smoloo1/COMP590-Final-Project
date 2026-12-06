@@ -1,0 +1,21 @@
+{
+  "tools_at_start": [
+    "csv_column_stats",
+    "csv_date_group_aggregate",
+    "csv_dedupe_rows",
+    "csv_to_json",
+    "date_diff",
+    "image_resize",
+    "json_pretty",
+    "log_level_counts",
+    "markdown_toc",
+    "unit_convert",
+    "word_frequencies"
+  ],
+  "tools_run": [
+    "csv_date_group_aggregate"
+  ],
+  "tools_saved": [],
+  "save_rejections": 0,
+  "finished": true
+}

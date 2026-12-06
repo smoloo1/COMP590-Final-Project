@@ -1,0 +1,340 @@
+--- run 1 starts with: csv_column_stats csv_dedupe_rows csv_to_json date_diff image_resize json_pretty log_level_counts markdown_toc unit_convert word_frequencies 
+=== run1_pos1_moloo1_csv_1 (openai/gpt-6-luna)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:40 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 40s
+Results written to jobs/cheap_distractors/run1_pos1_moloo1_csv_1/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run1_pos1_moloo1_csv_1`
+
+=== run1_pos2_moloo1_csv_2 (openai/gpt-6-luna)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:33 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 33s
+Results written to jobs/cheap_distractors/run1_pos2_moloo1_csv_2/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run1_pos2_moloo1_csv_2`
+
+=== run1_pos3_moloo1_csv_3 (openai/gpt-6-luna)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:39 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 39s
+Results written to jobs/cheap_distractors/run1_pos3_moloo1_csv_3/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run1_pos3_moloo1_csv_3`
+
+=== run1_pos4_moloo1_csv_4 (openai/gpt-6-luna)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:34 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 34s
+Results written to jobs/cheap_distractors/run1_pos4_moloo1_csv_4/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run1_pos4_moloo1_csv_4`
+
+=== run1_pos5_moloo1_csv_5 (openai/gpt-6-luna)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:35 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 35s
+Results written to jobs/cheap_distractors/run1_pos5_moloo1_csv_5/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run1_pos5_moloo1_csv_5`
+
+--- run 2 starts with: csv_column_stats csv_dedupe_rows csv_to_json date_diff image_resize json_pretty log_level_counts markdown_toc unit_convert word_frequencies 
+=== run2_pos1_moloo1_csv_3 (openai/gpt-6-luna)
+  1/1 Mean: 0.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:47 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          1 │ 0.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 0.0    │     1 │
+└────────┴───────┘
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━┓
+┃ Exception                 ┃ Count ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━┩
+│ NonZeroAgentExitCodeError │     1 │
+└───────────────────────────┴───────┘
+
+Job Info
+Total runtime: 47s
+Results written to jobs/cheap_distractors/run2_pos1_moloo1_csv_3/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run2_pos1_moloo1_csv_3`
+
+=== run2_pos2_moloo1_csv_4 (openai/gpt-6-luna)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:50 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 50s
+Results written to jobs/cheap_distractors/run2_pos2_moloo1_csv_4/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run2_pos2_moloo1_csv_4`
+
+=== run2_pos3_moloo1_csv_5 (openai/gpt-6-luna)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:32 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 32s
+Results written to jobs/cheap_distractors/run2_pos3_moloo1_csv_5/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run2_pos3_moloo1_csv_5`
+
+=== run2_pos4_moloo1_csv_1 (openai/gpt-6-luna)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:33 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 33s
+Results written to jobs/cheap_distractors/run2_pos4_moloo1_csv_1/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run2_pos4_moloo1_csv_1`
+
+=== run2_pos5_moloo1_csv_2 (openai/gpt-6-luna)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:29 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 29s
+Results written to jobs/cheap_distractors/run2_pos5_moloo1_csv_2/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run2_pos5_moloo1_csv_2`
+
+--- run 3 starts with: csv_column_stats csv_dedupe_rows csv_to_json date_diff image_resize json_pretty log_level_counts markdown_toc unit_convert word_frequencies 
+=== run3_pos1_moloo1_csv_5 (openai/gpt-6-luna)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:42 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 42s
+Results written to jobs/cheap_distractors/run3_pos1_moloo1_csv_5/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run3_pos1_moloo1_csv_5`
+
+=== run3_pos2_moloo1_csv_1 (openai/gpt-6-luna)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:34 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 34s
+Results written to jobs/cheap_distractors/run3_pos2_moloo1_csv_1/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run3_pos2_moloo1_csv_1`
+
+=== run3_pos3_moloo1_csv_2 (openai/gpt-6-luna)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:29 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 30s
+Results written to jobs/cheap_distractors/run3_pos3_moloo1_csv_2/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run3_pos3_moloo1_csv_2`
+
+=== run3_pos4_moloo1_csv_3 (openai/gpt-6-luna)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:28 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 28s
+Results written to jobs/cheap_distractors/run3_pos4_moloo1_csv_3/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run3_pos4_moloo1_csv_3`
+
+=== run3_pos5_moloo1_csv_4 (openai/gpt-6-luna)
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:35 0:00:00
+tasks • local-cli-agent • gpt-6-luna
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 35s
+Results written to jobs/cheap_distractors/run3_pos5_moloo1_csv_4/result.json
+Inspect results by running `harbor view jobs/cheap_distractors`
+Share results by running `harbor upload 
+jobs/cheap_distractors/run3_pos5_moloo1_csv_4`
+
+Done. Summarize with: uv run python scripts/summarize_jobs.py jobs/cheap_distractors/*

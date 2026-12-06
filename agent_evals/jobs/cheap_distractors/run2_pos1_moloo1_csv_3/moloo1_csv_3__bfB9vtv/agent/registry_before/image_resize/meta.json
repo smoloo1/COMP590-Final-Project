@@ -1,0 +1,7 @@
+{
+  "name": "image_resize",
+  "description": "Resize a PNG or JPEG image to a target width, keeping its aspect ratio.",
+  "usage": "python tool.py --input photo.png --output small.png --width 640",
+  "revision": 1,
+  "saved_at": "2026-12-03T00:00:00+00:00"
+}
