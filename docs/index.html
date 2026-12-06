@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tool Caching for a Coding Agent</title>
+<meta name="description" content="COMP 590H final project: can a coding agent cache the tools it writes across sessions, and can a cheaper model reuse them?">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+<header class="hero">
+  <p class="eyebrow">COMP 590H · AI Engineering with Foundation Models · Fall 2026</p>
+  <h1>Build once, reuse cheaply: caching the tools a coding agent writes</h1>
+  <p class="lede">My coding agent wrote the same data-cleaning script from scratch in every session and threw it away. I gave it a persistent tool registry, measured what that saves, and then asked whether a cheaper model could reuse those tools, even when the library is full of tools that don’t fit.</p>
+  <p class="byline">Sophia Moloo ·<a href="https://github.com/smoloo1/COMP590-Final-Project">Project code on GitHub</a></p>
+</header>
+
+<section class="tldr" aria-labelledby="tldr">
+  <h2 id="tldr">Summary</h2>
+  <ul>
+    <li><b>Caching met the target, narrowly.</b> Tokens per 5-task run fell 25.7% (32,920 → 24,450) against a 25% target, with success unchanged at 15/15. Only 2 of 3 runs were individually under the target.</li>
+    <li><b>The savings come from not writing code.</b> A session that reused a tool wrote 69% fewer output tokens and read 31% fewer input tokens than a session without the cache.</li>
+    <li><b>A cheaper model can reuse the tool.</b> When gpt-5.6-luna built the tool and gpt-6-luna used it, success stayed 15/15 and estimated cost per run fell 56% from the original agent.</li>
+    <li><b>The cheaper model also chose correctly in a crowded library.</b> With 10 non-applicable tools added, it never used a wrong one, built its own when needed (3/3), and picked it out of 11 every time after (11/11).</li>
+    <li><b>The main limitation is scale.</b> Every tool description is re-sent on every turn; the longer list was cheap only because the API cached it.</li>
+  </ul>
+</section>
+
+<h2 id="question">1. Question, hypothesis, target</h2>
+<p>The project follows one line of inquiry in three steps:</p>
+<ol>
+  <li><b>Does letting an agent store and reuse the tools it writes, across independent sessions, reduce token use without hurting task success?</b></li>
+  <li>Can a cheaper model reuse tools built by the model you already use?</li>
+  <li>When the tool library also holds tools that don’t fit, can the cheaper model still tell whether a tool is needed and which one, and what does reading the longer list cost?</li>
+</ol>
+<p><b>Hypothesis.</b> A persistent tool registry will reduce token use on functionally similar tasks, because later sessions can run a saved tool instead of exploring the data and generating the same code again.</p>
+<p><b>Target.</b> At least 25% fewer total tokens per 5-task run than the baseline (≤ 24,690), with task success no lower than the baseline’s 15/15, averaged over 3 runs.</p>
+
+<h2 id="background">2. Background: the motivating study</h2>
+<p>The idea comes from <i>Large Language Models as Tool Makers</i> (LATM; Cai et al., 2024), which I reached through the assigned survey on agentic reasoning (Wei et al., 2026). LATM splits work between two models: a strong <b>tool maker</b> (GPT-4) writes a reusable Python function from a few examples, verifies it, and wraps it with usage examples; a cheaper <b>tool user</b> (GPT-3.5) then applies that tool to every similar request. A third, lightweight <b>dispatcher</b> decides whether an incoming request matches an existing tool.</p>
+<p>LATM calls this a <b>functional cache</b>: instead of caching an answer, which only helps when the exact question repeats, it caches the function that produces answers, so every question of the same kind is a hit. With GPT-4’s tools, GPT-3.5 matched GPT-4 on the paper’s tasks; on meeting scheduling it went from 18.9% to 100%.</p>
+<p>Two findings suggested this could help my agent. First, my agent already wrote a general script in nearly every session and discarded it, which is the cost LATM avoids. Second, LATM showed a tool transfers to a weaker model better than a reasoning trace does, which motivated questions 2 and 3.</p>
+
+<h2 id="harness">3. Harness choice</h2>
+<p>I worked individually and extended my own course agent, <code>sophia</code>, evaluated with the course’s Harbor setup. It was a good base for a controlled comparison:</p>
+<ul>
+  <li><b>Simple and inspectable:</b> one shell tool, one model loop, and a turn cap, so any change in behaviour can be traced to the cache.</li>
+  <li><b>Existing patterns to reuse:</b> it already listed Agent Skills in its prompt by name and description; the tool registry uses the same progressive-disclosure pattern.</li>
+  <li><b>Full trajectories:</b> it records every turn, command and token count, which made the turn-by-turn analysis below possible.</li>
+</ul>
+<p>The cache is a separate agent, <code>sophia_cache</code>, so the baseline stayed unchanged. The only change made to <code>sophia</code> itself was raising its turn cap from 5 to 15, <em>before</em> recording the baseline, so multi-step tasks weren’t cut off.</p>
+
+<h2 id="baseline">4. Baseline</h2>
+<div class="stats">
+  <div class="stat"><div class="n blue">15/15</div><div class="l">tasks passed (5 tasks × 3 runs)</div></div>
+  <div class="stat"><div class="n">32,920</div><div class="l">tokens per 5-task run (range 29,536–37,185)</div></div>
+  <div class="stat"><div class="n">15 → 0</div><div class="l">sessions that wrote a solution from scratch → reused one</div></div>
+</div>
+<p>The baseline already succeeds, so the comparison is about efficiency. In every session the agent explored the CSV for 1–3 turns, wrote the full cleaning-and-aggregation program (saved as a script file in 14 sessions, run inline in one), ran it, and finished. Each new session repeated all of it.</p>
+
+<h2 id="change">5. What I changed</h2>
+<div class="flow" role="img" aria-label="Session 1 writes a tool and saves it to the registry; the registry lists it in the next session's prompt; session 2 runs it.">
+  <div class="node"><b>Session 1</b>No tool fits, so it writes a general script and calls <code>save_tool</code>.</div>
+  <div class="arrow">save_tool →</div>
+  <div class="node store"><b>Registry (a folder)</b>
+    <div class="tree">csv_group_amounts/<br>&nbsp;&nbsp;tool.py <span style="color:var(--muted)">the code</span><br>&nbsp;&nbsp;meta.json<br>&nbsp;&nbsp;&nbsp;&nbsp;name <span class="p">→ prompt</span><br>&nbsp;&nbsp;&nbsp;&nbsp;description <span class="p">→ prompt</span><br>&nbsp;&nbsp;&nbsp;&nbsp;usage <span class="p">→ prompt</span><br>&nbsp;&nbsp;&nbsp;&nbsp;saved_at</div></div>
+  <div class="arrow">listed in prompt →</div>
+  <div class="node"><b>Session 2+</b>Sees the summary, decides the tool fits, and runs it with the new file’s columns.</div>
+</div>
+<ol>
+  <li><b>Save.</b> A new function, <code>save_tool(name, description, usage, code)</code>, stores a tool as a folder with <code>tool.py</code> and <code>meta.json</code>. The harness keeps it only if <code>python tool.py --help</code> runs. Saving under an existing name replaces the tool and increments its revision.</li>
+  <li><b>Carry.</b> Each Harbor trial runs in a fresh container, which is why the baseline’s scripts disappeared. The adapter uploads the registry folder before the agent starts and downloads it afterwards, even if the agent fails, and keeps a before/after copy in the trial’s logs.</li>
+  <li><b>List.</b> At the start of each session, only each tool’s name, description and usage line (about 600 characters) go into the system prompt. The code (about 2,600 characters) never enters the context.</li>
+  <li><b>Reuse.</b> The model reads the list, decides whether a tool fits, and runs it from the shell. Python executes it, and only the output comes back.</li>
+</ol>
+<p>The prompt tells the agent to check the registry first, to write any new tool as a general command-line script with every task-specific value as a flag, to name tools by the general problem they solve, and to fix or generalize a tool that almost fits. Everything else (model, loop, shell tool, 15-turn cap) is identical to the baseline.</p>
+<p>The model itself remembers nothing between sessions; the memory is the folder. This is unrelated to the API’s <i>prompt caching</i>, which discounts repeated prompt text and appears separately in the cost results.</p>
+
+<h2 id="evaluation">6. Evaluation design</h2>
+<h3>Tasks</h3>
+<p>I chose spreadsheet analysis because it is work that repeats: monthly sales reports, expense roll-ups, donations by campaign. Each task gives the agent a messy CSV (298–426 rows) and asks for the count, total and mean of a value column per group within a date range, plus the top group, written to <code>answer.json</code>. The data is messy on purpose: inconsistent capitalization and spacing in group names, <code>$</code> and comma-formatted numbers, <code>N/A</code> and blank values, duplicate IDs, out-of-range dates, irrelevant columns and quoted commas. The instruction states the cleaning rules; the agent is not told which rows are affected.</p>
+<p>The five held-out tasks (sales, expenses, donations, rides, orders) are the same job on different data. Two separate development tasks were used only to tune the prompt, then the agent was frozen; file hashes of the frozen code are in <code>results/frozen_agent.txt</code>.</p>
+<h3>Scoring</h3>
+<p>A pytest verifier in Harbor scores each task pass (1) or fail (0): group names and counts exact, totals and means within ±0.01, top group exact. I generated each spreadsheet clean first, computed the reference answer from the clean values, and only then added noise, so the reference does not depend on my own solution. I checked that skipping any single cleaning rule produces a wrong answer, that a reference solution scores 1, and that a no-op agent scores 0. Accuracy (pass rate) and cost follow the measures LATM reports; I also record tokens, turns and time per task.</p>
+<h3>Controls and budget</h3>
+<ul>
+  <li>Same model for the harness comparison: <b>gpt-5.6-luna</b> via the UNC Azure gateway. The cheaper-model follow-ups use <b>gpt-6-luna</b>.</li>
+  <li>Budget per task: at most 15 model turns, 30 s per shell command, 600 s wall clock. No token cap; tokens are measured.</li>
+  <li>Fresh container per trial; trials run one at a time; 3 runs per setup.</li>
+  <li>Cache runs start each run from an empty registry and rotate the task order (run 1 starts at task 1, run 2 at task 3, run 3 at task 5), so savings aren’t tied to one easy task.</li>
+  <li>Costs are estimated from OpenAI’s list prices per 1M tokens: gpt-5.6-luna $0.20 input, $0.02 cached input, $1.20 output; gpt-6-luna $0.10, $0.01, $0.50. The UNC gateway may bill differently.</li>
+</ul>
+
+<h2 id="results">7. Results</h2>
+<h3>Question 1: does caching save tokens?</h3>
+<div class="stats">
+  <div class="stat"><div class="n">−25.7%</div><div class="l">tokens per run (target −25%)</div></div>
+  <div class="stat"><div class="n blue">15/15</div><div class="l">success, unchanged</div></div>
+  <div class="stat"><div class="n">12/12</div><div class="l">later tasks that reused the saved tool</div></div>
+</div>
+<div class="table-wrap"><table>
+  <tr><th>gpt-5.6-luna, 5 tasks × 3 runs</th><th class="num">Baseline</th><th class="num">With cache</th><th class="num">Change</th></tr>
+  <tr><td>Tokens per run</td><td class="num">32,920</td><td class="num">24,450</td><td class="num">−25.7%</td></tr>
+  <tr><td>Range across runs</td><td class="num">29,536–37,185</td><td class="num">19,639–30,768</td><td class="num"></td></tr>
+  <tr><td>Success</td><td class="num">15/15</td><td class="num">15/15</td><td class="num">same</td></tr>
+  <tr><td>Agent time per task</td><td class="num">10.5 s</td><td class="num">8.1 s</td><td class="num">−23%</td></tr>
+  <tr><td>Est. cost per run</td><td class="num">$0.0100</td><td class="num">$0.0061</td><td class="num">−39%</td></tr>
+</table></div>
+<p>The target was met on average, but narrowly: only two of the three cache runs were individually under 24,690 tokens, so three runs aren’t enough to say the true average is safely below it.</p>
+
+<div class="figure">
+  <div class="legend"><span style="--c:var(--blue)">Input: read on every turn</span><span style="--c:var(--accent)">Output: written (code, commands)</span></div>
+  <div class="brow"><div class="lbl">Without cache<small>5,593 in · 991 out</small></div><div class="bars"><div class="seg in" style="width:71.1%"></div><div class="seg out" style="width:12.6%"></div></div></div>
+  <div class="brow"><div class="lbl">With cache, first task<small>6,618 in · 1,248 out</small></div><div class="bars"><div class="seg in" style="width:84.1%"></div><div class="seg out" style="width:15.9%"></div></div></div>
+  <div class="brow"><div class="lbl"><b>With cache, later tasks</b><small>3,837 in · 309 out</small></div><div class="bars"><div class="seg in" style="width:48.8%"></div><div class="seg out" style="width:3.9%"></div></div></div>
+  <p class="cap">Mean tokens per task. The first task of a run costs 31% more than an average baseline task, because writing a general tool is more work than a one-off script. Every later task writes 69% less (no code to generate) and reads 31% less (fewer turns, so less history to re-send).</p>
+</div>
+<p><b>Why input dominates.</b> The model has no memory, so every turn re-sends the instructions and the whole conversation so far. Input is about 85% of tokens. Output is only about 15% of tokens but, at six times the price, about 60% of the cost, which is why the cost savings exceed the token savings.</p>
+<p><b>Where the turns went.</b> Sorting every turn by what the agent did: without the cache, a session spent about 1.7 turns exploring the data and one writing code (4.0 turns on average). Reuse sessions removed the code-writing turn and most exploration (0.5 turns), but added about 1.3 turns reading the tool’s help or source, for 3.0 turns on average (range 2–4).</p>
+
+<h3>Question 2: can a cheaper model reuse the tool?</h3>
+<p>I gave gpt-6-luna each run’s saved gpt-5.6-luna tool and had it complete all five tasks. It reused the other model’s tool in 15 of 15 sessions, never wrote its own, and passed every task. Combining each gpt-5.6-luna session that built a tool with the four gpt-6-luna sessions that used it on the other tasks:</p>
+<div class="figure">
+  <div class="brow"><div class="lbl">gpt-5.6-luna, no cache<small>15/15 · 32,920 tokens</small></div><div class="bars"><div class="seg in one" style="width:100%"></div></div></div>
+  <div class="brow"><div class="lbl">gpt-5.6-luna, with cache<small>15/15 · 24,450 tokens · −39%</small></div><div class="bars"><div class="seg in one" style="width:60.5%"></div></div></div>
+  <div class="brow"><div class="lbl"><b>5.6 builds, 6-luna reuses</b><small>15/15 · 30,346 tokens · −56%</small></div><div class="bars"><div class="seg out" style="width:44.4%"></div></div></div>
+  <p class="cap">Estimated cost per 5-task run: $0.0100, $0.0061, $0.0044. Caching and a cheaper model stack: the tool removes the expensive code-writing, and the cheaper model handles the rest. Tokens barely fell (−8%) because gpt-6-luna spent extra turns checking the tool’s output; those are cheap input tokens.</p>
+</div>
+
+<h3>Question 3: can the cheaper model choose among many tools?</h3>
+<p>Each run started with 10 working tools that don’t solve the task: seven unrelated (image resizing, unit conversion, word frequencies, and so on) and three near-misses that work on CSV files but do the wrong job (column statistics without grouping, exact-duplicate removal, CSV-to-JSON). gpt-6-luna had to decide whether any fit.</p>
+<div class="stats">
+  <div class="stat"><div class="n">0</div><div class="l">times it ran, or even opened, a wrong tool</div></div>
+  <div class="stat"><div class="n blue">3/3</div><div class="l">built its own tool when none fit</div></div>
+  <div class="stat"><div class="n blue">11/11</div><div class="l">picked its own tool from 11 on later tasks</div></div>
+  <div class="stat"><div class="n">+41% · −18%</div><div class="l">tokens vs. estimated cost</div></div>
+</div>
+<p>It ruled out all ten from their descriptions alone. The ten extra descriptions add about 950 tokens to every turn, so tokens per run rose from 32,384 to 45,518. Estimated cost still fell 18% ($0.0034 → $0.0028), because the list sits unchanged at the start of the prompt and the API served it from its prompt cache (77% of input cached vs. about 40%). Billed at the normal input price, that run would have cost about 71% more instead. 14 of 15 tasks passed; the one failure was a network error after the first turn. The comparison uses the two complete runs of gpt-6-luna with an empty registry.</p>
+
+<h3>Every model with every harness</h3>
+<div class="table-wrap"><table>
+  <tr><th>Setup</th><th class="num">Runs</th><th class="num">Success</th><th class="num">Tokens / run</th><th class="num">Est. cost / run</th><th class="num">Time / task</th></tr>
+  <tr><td>gpt-5.6-luna, baseline</td><td class="num">3</td><td class="num">15/15</td><td class="num">32,920</td><td class="num">$0.0100</td><td class="num">10.5 s</td></tr>
+  <tr><td>gpt-5.6-luna, cache</td><td class="num">3</td><td class="num">15/15</td><td class="num">24,450</td><td class="num">$0.0061</td><td class="num">8.1 s</td></tr>
+  <tr><td>gpt-6-luna, baseline</td><td class="num">3</td><td class="num">15/15</td><td class="num">26,870</td><td class="num">$0.0038</td><td class="num">14.4 s</td></tr>
+  <tr><td>gpt-6-luna, cache (empty registry)</td><td class="num">2</td><td class="num">10/10</td><td class="num">32,384</td><td class="num">$0.0034</td><td class="num">11.9 s</td></tr>
+  <tr class="hl"><td>gpt-6-luna, reusing gpt-5.6-luna’s tools</td><td class="num">3</td><td class="num">15/15</td><td class="num">26,733</td><td class="num">$0.0025</td><td class="num">9.6 s</td></tr>
+  <tr><td>gpt-6-luna, cache + 10 distractor tools</td><td class="num">3</td><td class="num">14/15*</td><td class="num">45,518</td><td class="num">$0.0028</td><td class="num">12.8 s</td></tr>
+  <caption>*The one failure was a network error. gpt-6-luna’s cache-from-empty run was stopped after two complete runs. Costs exclude reusing a tool built in an earlier run.</caption>
+</table></div>
+<p>One result here runs against the main finding. For gpt-6-luna, building its own tools from an empty registry <em>increased</em> tokens per run by 21% compared with its baseline, while lowering cost by 11%. Its baseline sessions are already lean (about 5,400 tokens per task), so over only five tasks the extra cost of writing a general tool on the first task outweighed the token savings of four reuses. Caching pays off only when a tool is reused enough times to repay building it, and that number depends on the model. With only two runs, this result is tentative.</p>
+
+<h2 id="trace">8. Execution trace</h2>
+<p>Two consecutive dev-task sessions with the frozen agent, on different spreadsheets with different column names. Each line is one model turn, with the input tokens sent and output tokens written on that turn.</p>
+<pre>Session 1 · purchases.csv · registry empty
+ turn 1  in   684  out    69  head -5 purchases.csv &amp;&amp; wc -l purchases.csv
+ turn 2  in   884  out 1,065  save_tool csv_group_amounts   (writes the whole tool)
+ turn 3  in 1,981  out    97  python …/csv_group_amounts/tool.py --input purchases.csv
+                                --group-column supplier --amount-column amount …
+ turn 4  in 2,253  out   276  final answer                      total 7,309 tokens
+
+Session 2 · refunds.csv · registry holds csv_group_amounts
+ turn 1  in   825  out   105  head -5 refunds.csv ; tool.py --help
+ turn 2  in 1,206  out    98  python …/csv_group_amounts/tool.py --input refunds.csv
+                                --group-column store --amount-column refund_amount …
+ turn 3  in 1,514  out   273  python check of answer.json
+ turn 4  in 1,817  out    36  final answer                      total 5,874 tokens</pre>
+<p>Session 2 never writes code; output falls from 1,507 to 512 tokens. The trace also shows why input dominates: each turn’s input includes everything before it, so it grows from 825 to 1,817 tokens. And it shows the remaining waste: turn 3 re-checks an answer the saved tool already produced. In the main evaluation, the same tool took 2 turns in the cheapest reuse (look at the data and run the tool in one command, then finish; about 2,200 tokens) and 4 in the most expensive, which also printed the tool’s entire source (about 6,400 tokens).</p>
+<p>The dev runs also shaped the final prompt. In the first dev run the agent wrote its code to a file and then a second time inside <code>save_tool</code>, and named the tool after the task (<code>supplier_purchase_totals</code>). I changed the prompt to write tools once, through <code>save_tool</code>, and to name them by the general problem, then froze the agent. The first-task cost fell from 11,589 to 7,309 tokens.</p>
+
+<h2 id="discussion">9. Discussion and trade-offs</h2>
+<ul>
+  <li><b>Upfront cost vs. reuse.</b> A general tool costs more to write than a one-off script (+31% on the first task). The savings depend on how many times it is reused, and on how lean the model already is.</li>
+  <li><b>The model decides how many turns to take.</b> The remaining variation came from caution: reading the tool’s source or re-checking its output. Every extra turn re-sends the whole conversation, so caution is expensive.</li>
+  <li><b>Tokens and dollars diverge.</b> Output tokens cost six times more than input, and cached input costs a tenth. Changes that remove code-writing or keep the prompt prefix stable save more money than their token counts suggest.</li>
+  <li><b>Tools transfer.</b> A tool written by one model was used reliably by a cheaper one, consistent with LATM’s finding that tools transfer to weaker models.</li>
+  <li><b>Compared with LATM.</b> The agent is its own dispatcher, choosing from the tool list in its prompt; tools are made during real tasks rather than in a separate phase; they persist across independent sessions; and they are checked only for running, not for correctness. LATM also found that GPT-4 as a tool user did worse than GPT-3.5 on one task because it altered the input instead of just running the tool; my agents’ habit of re-checking and re-reading is a similar over-cautiousness, paid for in tokens rather than accuracy.</li>
+</ul>
+
+<h2 id="limitations">10. Limitations</h2>
+<ul>
+  <li><b>The tool list doesn’t scale as built.</b> Every saved tool’s description is re-sent on every turn; ten tools already added 41% more tokens. It was cheaper only because the API cached the unchanged list. Saving a new tool changes the list and misses the cache, caches expire, and hundreds of tools would crowd the context and make choosing harder.</li>
+  <li><b>Built to repeat.</b> One task family whose instructions spell out the cleaning rules: close to the best case for caching. Real spreadsheets don’t come with a list of their problems.</li>
+  <li><b>Thin evidence.</b> Three runs per setup (two for one reference), with a wide run-to-run spread, and estimated rather than billed costs. gpt-6-luna also bills cache writes at 1.25× input, which the API doesn’t report separately; including them would raise its costs by at most about 10% and changes no comparison.</li>
+  <li><b>Weak tool check.</b> A tool is saved if it runs <code>--help</code>; a buggy tool would be reused silently. LATM verifies tools on held-out examples.</li>
+  <li><b>Easy choices.</b> Each run needed only one useful tool, and the distractors were clearly described. Choosing between several useful or vaguely described tools is untested, and so is tweaking a tool that almost fits (the mechanism exists, but no tool was ever revised).</li>
+</ul>
+
+<h2 id="next">11. Next steps</h2>
+<ul>
+  <li><b>Search instead of listing.</b> Retrieve a few relevant tools for each task instead of putting the whole library in the prompt.</li>
+  <li><b>Test tools before saving.</b> Require a small test case with a known answer, and re-run it when a tool is revised.</li>
+  <li><b>Near-miss tasks.</b> Tasks that need a tool tweaked (median instead of mean, a different date format, two grouping columns), to measure whether the agent revises, rebuilds, or misuses a tool.</li>
+  <li><b>Several useful tools.</b> Run the CSV tasks and the graph shortest-path tasks (already built and validated) with a shared registry.</li>
+  <li><b>More reuse per tool and more runs.</b> Savings should grow with the number of reuses; more runs would narrow the uncertainty around the 25% target.</li>
+  <li><b>Less redundant checking.</b> Encourage running a trusted tool and stopping, which the cheapest reuses already did.</li>
+</ul>
+
+<h2 id="reproduce">12. Reproducing the results</h2>
+<p>The <a href="https://github.com/smoloo1/COMP590-Final-Project">repository</a> contains both agents, the Harbor adapter, the task generators, the evaluation and summary scripts, the Harbor output of every run (including trajectories), the saved registries, and per-trial result CSVs. The <a href="https://github.com/smoloo1/COMP590-Final-Project#readme">README</a> lists the exact commands for each experiment.</p>
+
+<h2 id="references">References</h2>
+<ol class="refs">
+  <li>Tianle Cai, Xuezhi Wang, Tengyu Ma, Xinyun Chen, Denny Zhou. <i>Large Language Models as Tool Makers.</i> ICLR 2024. <a href="https://arxiv.org/abs/2305.17126">arXiv:2305.17126</a></li>
+  <li>Wei et al. <i>Agentic Reasoning for Large Language Models.</i> 2026. (Course-assigned survey.)</li>
+  <li>OpenAI API pricing for GPT-5.6 Luna and GPT-6 Luna, accessed December 2026.</li>
+</ol>
+
+<footer>COMP 590H final project · Source for this page: <code>docs/</code> in the project repository.</footer>
+</main>
+</body>
+</html>

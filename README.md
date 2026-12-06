@@ -34,7 +34,7 @@ Language Models*.
   later tasks.
 - Run-to-run spread is wide (19,639–30,768 tokens per cache run); only 2 of 3
   runs were individually under the target. Traces show why: the same reused
-  tool cost 2 turns in one session and 5 in another, when the agent re-read the
+  tool cost 2 turns in one session and 4 in another, when the agent re-read the
   tool's source and re-checked its output.
 - gpt-6-luna reused gpt-5.6-luna's tool in 15/15 sessions without failures.
   Its saving shows up in dollars rather than tokens: extra checking turns are
